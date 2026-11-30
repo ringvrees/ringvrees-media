@@ -302,3 +302,16 @@ main .rb{max-width:none;padding:0;margin:0 0 56px}
    Anders legt hij glas over de content. Daarom blijft de zwarte Satire-balk vast bovenin staan. */
 .strip{position:sticky;top:0;z-index:900}
 html{scroll-padding-top:34px}
+
+/* Homepagina: de drie stukken onder het hoofdartikel horen bij hetzelfde blok (30 nov) */
+.hero{padding-bottom:32px}
+.grid.kop3{column-gap:52px;padding:28px 0 32px}
+.grid.kop3 .card{position:relative}
+.grid.kop3 .card+.card::before{content:'';position:absolute;left:-26px;top:0;bottom:0;border-left:1px solid var(--line)}
+.grid.kop3 .card .beeld{aspect-ratio:16/9;display:block;margin-bottom:14px}
+.grid.kop3 .card .beeld.foto img{width:100%;aspect-ratio:16/9;border:0;box-shadow:none;transform:none}
+.grid.kop3 .card .beeld.foto:hover img{transform:none}
+.grid.kop3 .card{display:flex;flex-direction:column}
+.grid.kop3 .card .meta{margin-top:auto;padding-top:10px}
+.grid.kop3 .card .kick{background:none;color:var(--red);padding:0;align-self:flex-start}
+.e-lijst .kick{background:none;color:var(--red);padding:0}

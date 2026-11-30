@@ -456,7 +456,7 @@ def home(alle, vandaag):
     if nieuws:
         delen.append(kaart(nieuws[0], groot=True))
     if nieuws[1:]:
-        delen.append("<div class='alleen-breed'><div class='sec' id='nieuws'><h2 class='h'>Meer nieuws</h2><span class='meta'>Elke dag vers</span></div><div class='grid'>"
+        delen.append("<div class='alleen-breed'><div class='grid kop3' id='nieuws'>"
                      + "".join(kaart(a, kort=True) for a in nieuws[1:4]) + "</div></div>")
         # mobiel: alles na het hoofdartikel in de lijst; op desktop staan de eerste drie al als kaart
         delen.append(eerder(nieuws[1:], dubbel=3))
