@@ -34,5 +34,9 @@
  "Natuur": {
   "intro": "Nieuws over de groene kant van Amsterdam: het Bos, de parken, de spreeuwen en alles wat er groeit, graast of overwintert. De feiten kloppen. De blik is die van iemand die een kamerplant als buitenleven beschouwt.",
   "omschrijving": "Satirisch nieuws over natuur in en rond Amsterdam: het Amsterdamse Bos, parken en dieren. Echte feiten met de droge blik van binnen de ring A10."
+ },
+ "Energie": {
+  "intro": "Nieuws over de stroom, het gas en het overvolle net van Amsterdam. De feiten kloppen. De blik is die van iemand die een kaarsje aansteekt en het dan sfeer noemt.",
+  "omschrijving": "Satirisch nieuws over energie in Amsterdam: het stroomnet, storingen en noodpakketten. Echte feiten met de droge blik van binnen de ring A10."
  }
 }
