@@ -1,0 +1,28 @@
+{
+  "slug": "2026-11-30-restafval-amsterdam-30-kilo-minder",
+  "datum": "2026-11-30",
+  "tijd": "08:00",
+  "type": "nieuws",
+  "rubriek": "Stad",
+  "titel": "Amsterdammer gooit 30 kilo minder restafval weg dan tien jaar geleden: er past niets meer in huis",
+  "seo_titel": "Amsterdammer gooit 30 kilo minder restafval weg",
+  "lede": "De gemiddelde Amsterdammer gooide vorig jaar 291 kilo restafval weg, 30 kilo minder dan tien jaar geleden. Binnen de ring noemen we dat geen afvalbeleid maar een woningmarkt.",
+  "beeld": "/img/artikelen/2026-11-30-restafval-amsterdam-30-kilo-minder.jpg",
+  "beeld_alt": "Ondergrondse afvalcontainers voor restafval en papier op een plein in Amsterdam-Noord, met herfstbomen en woonblokken op de achtergrond",
+  "beeld_bron": "Foto: Marion Golsteijn via Wikimedia Commons (CC BY 4.0, bewerkt)",
+  "doorstuur": "Stuur door naar die huisgenoot die de vuilniszak al drie dagen ‘even’ bij de voordeur laat staan.",
+  "blokken": [
+    {"p": "In een portiek in De Pijp staat een vuilniszak te wachten tot iemand hem naar de container brengt. Hij staat er sinds donderdag. Hij is wel een stuk kleiner dan de zak die daar tien jaar geleden stond."},
+    {"p": "Dat blijkt nu ook uit de cijfers. Een Amsterdammer gooide vorig jaar gemiddeld 291 kilo restafval weg, meldt het AD op basis van nieuwe cijfers van het CBS. Dat is 30 kilo minder dan tien jaar geleden. Het Rijk wil naar 100 kilo restafval per inwoner. Volgens het CBS gaat 16 procent van het Amsterdamse restafval achteraf nog naar een sorteerinstallatie, waar het alsnog wordt gescheiden."},
+    {"getal": "30", "tekst": "kilo minder restafval per Amsterdammer dan tien jaar geleden. Ruwweg een omafiets met twee volle fietstassen."},
+    {"tussenkop": "Waarom gooit Amsterdam minder weg?"},
+    {"p": "Het CBS geeft er geen verklaring bij. Wie hier woont, weet het wel: er staat minder in huis. Wie in een etage van 38 vierkante meter woont, koopt geen wafelijzer, geen tweede kapstok en geen yogamat die drie jaar later toch weer de deur uit moet. Wie bovendien op de wachtlijst voor een <a href=\"/nieuws/2026-11-28-parkeervergunning-aanvragen-amsterdam/\">parkeervergunning</a> staat, rijdt ook niet even met een volle achterbak naar het grofvuil."},
+    {"p": "Ook de krant scheelt. In heel Nederland zakt de hoeveelheid oud papier al bijna twintig jaar, omdat steeds meer mensen het nieuws online lezen. Daar voelen wij ons eerlijk gezegd een beetje schuldig over."},
+    {"tussenkop": "Amsterdam tegenover de rest van het land"},
+    {"tabel": {"kop": ["", "Amsterdam", "Gemiddelde Nederlander"], "rijen": [["Restafval per inwoner", "291 kilo", "179 kilo"], ["Doel van het Rijk", "100 kilo", "100 kilo"], ["Plek voor de gft-bak", "op het aanrecht", "in de achtertuin"], ["Wie scheidt het afval", "een machine, achteraf", "de bewoner zelf"]]}},
+    {"p": "Landelijk gaat er per persoon 179 kilo restafval de container in. Amsterdam zit daar nog altijd 112 kilo boven. Buiten de ring heeft men dan ook een schuur voor drie kliko's en een achtertuin waar de schillen heen kunnen. In de hoofdstad is de gft-bak een plastic bakje op het aanrecht dat na drie dagen zelf naar buiten wil."},
+    {"tussenkop": "Wanneer haalt Amsterdam de 100 kilo?"},
+    {"p": "Wie het tempo van de afgelopen tien jaar doortrekt, komt uit op drie kilo per jaar. Dan duurt het nog ruim zestig jaar voordat Amsterdam op 100 kilo zit, ergens rond 2089. Het is de eerste Amsterdamse wachtlijst die nog langer is dan die voor een sociale huurwoning."},
+    {"p": "Tot die tijd blijft de sorteerinstallatie het geheime wapen. Wat de Amsterdammer zelf niet scheidt, haalt een machine er achteraf alsnog uit. Ook dat is heel Amsterdams: het zelf niet doen, maar wel iemand hebben die het voor je doet."}
+  ]
+}
