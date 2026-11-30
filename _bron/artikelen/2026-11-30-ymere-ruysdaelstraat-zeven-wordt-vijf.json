@@ -4,26 +4,52 @@
   "tijd": "19:00",
   "type": "nieuws",
   "rubriek": "Vastgoed",
-  "titel": "Ymere krijgt gelijk in Zuid: zeven goedkope woningen worden er vijf en dat helpt tegen de wooncrisis",
-  "seo_titel": "Ymere mag huurcontract Ruysdaelstraat beëindigen",
-  "lede": "Woningcorporatie Ymere mag het huurcontract van tien bewoners in de Ruysdaelstraat beëindigen om zeven woonunits te verbouwen tot vijf appartementen. Volgens Amsterdamse rekenkunde is zeven min twee een oplossing.",
+  "titel": "Amsterdamse huurder na 43 jaar officieel gerelativeerd",
+  "seo_titel": "Ymere mag huurcontract zittende huurders beëindigen",
+  "lede": "Woningcorporatie Ymere mag het huurcontract van zittende huurders in de Ruysdaelstraat beëindigen om te renoveren. Hun belang moet volgens het gerechtshof worden 'gerelativeerd'. In Amsterdam relativeer je je woonsituatie normaal pas na de derde bezichtiging.",
   "beeld": "/img/artikelen/2026-11-30-ymere-ruysdaelstraat-zeven-wordt-vijf.jpg",
   "beeld_alt": "Bakstenen woonblokken in de Ruysdaelstraat in Amsterdam-Zuid met fietsen langs de stoep",
   "beeld_bron": "Foto: Alf van Beem via Wikimedia Commons",
-  "doorstuur": "Stuur door naar die vriend die zijn kamer 'eigenlijk best ruim' noemt.",
+  "doorstuur": "Stuur door naar die vriend die al twintig jaar 'tijdelijk' in hetzelfde huis woont.",
   "bron": "Het Parool",
   "bron_url": "https://www.parool.nl/amsterdam/baanbrekend-woningcorporatie-mag-huurcontract-van-zittende-huurders-beeindigen~b6901d27/",
   "blokken": [
-    {"p": "Zeven. Zo veel goedkope woonunits zitten er nu in een paar panden aan de Ruysdaelstraat in Zuid. Straks zijn het er vijf. In elke andere stad heet dat minder woningen. In Amsterdam heet het baanbrekend."},
-    {"p": "Het gerechtshof heeft bepaald dat woningcorporatie Ymere het huurcontract van de zittende bewoners mag beëindigen, meldt Het Parool. Het gaat om tien mensen in vijf huishoudens. De panden werden begin jaren tachtig gekraakt, in de tijd dat Amsterdammers lege gebouwen zelf in bezit namen omdat er geen huizen te krijgen waren. In 1983 kregen de bewoners een huurcontract. Ymere wil nu renoveren en er vijf zelfstandige driekamerappartementen van maken."},
-    {"getal": "7 → 5", "tekst": "goedkope woonunits na de renovatie. Binnen de ring noemen we dat geen krimp maar een upgrade naar driekamer."},
-    {"tussenkop": "Waarom mag Ymere het huurcontract beëindigen?"},
-    {"p": "Volgens het hof weegt het algemeen belang zwaarder dan het belang van de bewoners. Die belangen moeten worden 'gerelativeerd'. De renovatie zou de kwaliteit en duurzaamheid van de woningvoorraad flink verbeteren en dient een 'volkshuisvestelijk doel'. Het hof leunt op een arrest van de Hoge Raad uit 2023: een huurcontract mag eindigen als sloop of nieuwbouw bijdraagt aan zulke doelen. De bewoners vonden de renovatie niet nodig en wezen erop dat er twee goedkope woningen verdwijnen. Dat argument verloren ze."},
-    {"p": "Ymere noemt de uitspraak 'baanbrekend'. Een woordvoerder zegt tegen Het Parool dat 'het bijdragen aan het oplossen van de wooncrisis' op de achtergrond een belangrijke rol speelt. Het is de eerste aanpak van de woningnood die je gewoon kunt natellen. Op je vingers."},
-    {"tussenkop": "Wat krijgen de bewoners?"},
-    {"p": "Helemaal vogelvrij zijn de bewoners niet. Een corporatie moet passende vervangende woonruimte aanbieden, met een verhuisvergoeding en een 'voorgeschreven participatietraject'. Ymere bood al verschillende alternatieve woningen aan. De bewoners vonden die niet passend. Van hen verwacht het hof 'enige inschikkelijkheid'. In Zuid betekent dat vooral: inschikken van zeven naar vijf."},
-    {"p": "Het contract loopt af per eind 2027. Voor een Amsterdamse renovatie is dat ongeveer overmorgen."},
-    {"tussenkop": "Wat betekent de uitspraak voor de rest van de stad?"},
-    {"p": "Volgens Ymere kunnen renovaties en verduurzaming voortaan sneller, nu rechters meer oog hebben voor 'volkshuisvestelijke doelstellingen'. Eerder dit jaar mocht de corporatie al contracten opzeggen van sociale huurders die ook een of meer koopwoningen bezaten. De richting is duidelijk. In Amsterdam los je het woningtekort voortaan op met een rekenmachine waar de plustoets van ontbreekt."}
+    {
+      "p": "In 1983 kregen ze een huurcontract. Ruim veertig jaar later zegt het gerechtshof dat hun belang 'gerelativeerd' moet worden. Woningcorporatie Ymere noemt dat baanbrekend. Het is in elk geval het eerste in Amsterdam dat sneller gaat dan een renovatie."
+    },
+    {
+      "p": "Ymere mag van het gerechtshof het huurcontract van zittende huurders in de Ruysdaelstraat in Zuid beëindigen, meldt Het Parool. Het algemeen belang weegt volgens de rechters zwaarder dan het belang van de bewoners. Het gaat om een paar panden die begin jaren tachtig werden gekraakt, in de tijd dat Amsterdammers lege gebouwen zelf in bezit namen omdat er geen huizen te krijgen waren. Nu wonen er tien mensen in vijf huishoudens, verdeeld over zeven woonunits die onderling verbonden zijn."
+    },
+    {
+      "p": "Ymere wil renoveren en er vijf zelfstandige driekamerappartementen van maken. Volgens de huurders was dat niet nodig, ook niet voor de fundering. De renovatie de kwaliteit en duurzaamheid van de woningvoorraad flink verbeteren en een 'volkshuisvestelijk doel' dienen, oordeelt het hof. Het contract eindigt per eind 2027."
+    },
+    {
+      "getal": "1983",
+      "tekst": "kregen de bewoners hun huurcontract. Wie toen een huis vond, staat in Amsterdam nu ongeveer bovenaan de wachtlijst."
+    },
+    {
+      "tussenkop": "Waarom noemt Ymere de uitspraak baanbrekend?"
+    },
+    {
+      "p": "Als basis dient een arrest van de Hoge Raad uit 2023: een huurcontract mag eindigen als sloop of nieuwbouw bijdraagt aan volkshuisvestelijke doelen. Volgens een woordvoerder van Ymere geeft de rechter corporaties zo 'meer ruimte' en kunnen renovaties en verduurzaming voortaan sneller worden afgerond. Zulke projecten lopen volgens Ymere vaak 'langdurige vertraging' op door weerstand van een kleine groep huurders."
+    },
+    {
+      "p": "Binnen de ring noemen we dat geen uitspraak maar een nieuw woord voor de woningmarkt. Iedereen hier heeft zijn wensen al eens gerelativeerd. Eerst de tuin, dan de tweede slaapkamer, dan het idee dat er een raam in de badkamer hoort."
+    },
+    {
+      "tussenkop": "Wat krijgen de huurders?"
+    },
+    {
+      "p": "Vogelvrij zijn ze niet, benadrukt Ymere. Een corporatie moet passende vervangende woonruimte aanbieden, met een verhuisvergoeding en een 'voorgeschreven participatietraject'. Ymere bood al verschillende woningen aan. Niets daarvan vonden ze passend. Van hen wordt 'enige inschikkelijkheid' verwacht, aldus het hof. In een stad waar half Oud-West op 38 vierkante meter woont, is inschikken geen eis maar een levensstijl."
+    },
+    {
+      "tussenkop": "Wat betekent dit voor de rest van Amsterdam?"
+    },
+    {
+      "p": "Volgens Ymere staat de zaak niet op zichzelf. De corporatie wijst naar de Tweebosbuurt in Rotterdam, waar de rechter het slopen van oude sociale huurwoningen ook liet voorgaan. Eerder dit jaar mocht Ymere al huurcontracten opzeggen van sociale huurders die ook koopwoningen bezaten."
+    },
+    {
+      "p": "Wie in Amsterdam lang genoeg ergens woont, wordt dus vanzelf een obstakel voor de volkshuisvesting. In de Ruysdaelstraat heeft men nog tot eind 2027 om het te relativeren."
+    }
   ]
 }
