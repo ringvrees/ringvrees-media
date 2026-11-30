@@ -315,3 +315,16 @@ html{scroll-padding-top:34px}
 .grid.kop3 .card .meta{margin-top:auto;padding-top:10px}
 .grid.kop3 .card .kick{background:none;color:var(--red);padding:0;align-self:flex-start}
 .e-lijst .kick{background:none;color:var(--red);padding:0}
+/* Overal hetzelfde rustige raster als op de homepagina (30 nov): rechte foto's, rustige labels, datums op één lijn */
+.grid{column-gap:52px;row-gap:48px}
+.grid .card{position:relative;display:flex;flex-direction:column}
+.grid .card:not(:nth-child(3n+1))::before{content:'';position:absolute;left:-26px;top:0;bottom:0;border-left:1px solid var(--line)}
+.grid .card .beeld.foto{aspect-ratio:16/9;display:block;margin-bottom:14px}
+.grid .card .beeld.foto img{width:100%;aspect-ratio:16/9;border:0;box-shadow:none;transform:none}
+.grid .card .beeld.foto:hover img{transform:none}
+.card .kick{background:none;color:var(--red);padding:0;align-self:flex-start}
+.card .meta{margin-top:auto;padding-top:10px}
+.card a.kick:hover,.e-lijst a.kick:hover{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:820px){.grid .card::before{display:none}}
+.card .beeld.foto img{width:100%;aspect-ratio:16/9;border:0;box-shadow:none;transform:none}
+.card .beeld.foto:hover img,.card .beeld:not(.foto):hover img{transform:none}
