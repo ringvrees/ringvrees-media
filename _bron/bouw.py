@@ -69,6 +69,8 @@ def rslug(s):
 
 
 def rubriek_url(r):
+    if r == "Telbureau":
+        return "/telbureau/"
     return f"/rubriek/{rslug(r)}/"
 
 
@@ -137,9 +139,9 @@ def balk(vandaag, home=False):
 </div></dialog>
 <header class="top"><div class="wrap">
   {logo}
-  <nav class="nav"><a class="hide" href="/#nieuws">Nieuws</a><a class="hide" href="/#handboek">Handboek</a><a class="hide" href="/rubrieken/">Rubrieken</a><a class="hide" href="/over/">Over</a><a class="ig" href="/test/#vragen">Doe de test →</a>
+  <nav class="nav"><a class="hide" href="/#nieuws">Nieuws</a><a class="hide" href="/#handboek">Handboek</a><a class="hide" href="/telbureau/">Telbureau</a><a class="hide" href="/rubrieken/">Rubrieken</a><a class="hide" href="/over/">Over</a><a class="ig" href="/test/#vragen">Doe de test →</a>
   <details class="menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary>
-   <div class="menu-paneel" onclick="this.parentNode.removeAttribute('open')"><a href="/#nieuws">Nieuws</a><a href="/#handboek">Handboek</a><a href="/rubrieken/">Rubrieken</a><a href="/over/">Over Ringvrees</a><a href="/test/#vragen">Heb jij ringvrees? De test</a><a href="/afstand/">Ringcheck</a><a href="{IG}">Instagram</a><a href="{FB}">Facebook</a><a class="app-knop" href="#app" onclick="event.preventDefault();ringvreesApp()">Ringvrees als app</a><a class="meld-knop" href="#meldingen" hidden onclick="event.preventDefault();ringvreesMeld()">Meldingen aan</a></div>
+   <div class="menu-paneel" onclick="this.parentNode.removeAttribute('open')"><a href="/#nieuws">Nieuws</a><a href="/#handboek">Handboek</a><a href="/telbureau/">Het Telbureau</a><a href="/rubrieken/">Rubrieken</a><a href="/over/">Over Ringvrees</a><a href="/test/#vragen">Heb jij ringvrees? De test</a><a href="/afstand/">Ringcheck</a><a href="{IG}">Instagram</a><a href="{FB}">Facebook</a><a class="app-knop" href="#app" onclick="event.preventDefault();ringvreesApp()">Ringvrees als app</a><a class="meld-knop" href="#meldingen" hidden onclick="event.preventDefault();ringvreesMeld()">Meldingen aan</a></div>
   </details></nav>
 </div></header>"""
 
@@ -440,6 +442,7 @@ def artikel_pagina(a, alle, vandaag):
   <h1 class="h">{esc(a['titel'])}</h1>
   <p class="lede">{esc(a['lede'])}</p>
   <div class="meta">{meta} · <a href="/over/#redactie" rel="author">Redactie Ringvrees</a></div>
+  {tb_badge(a)}
 </article>
 <figure class="kopbeeld"><div class="kb">{img(a, "(max-width:1040px) 100vw, 1000px", 'fetchpriority="high"')}</div>{beeldbron}</figure>
 <article class="art body">
@@ -450,6 +453,108 @@ def artikel_pagina(a, alle, vandaag):
 </article>
 {RINGBERICHT}
 """ + meer_html + band("Morgen weer vers nieuws van binnen de ring.") + VOET)
+
+
+def tb_badge(a):
+    """Stempel bovenaan elk Telbureau-artikel: maakt van elke index een deel van de reeks."""
+    ix = a.get("index")
+    if not ix:
+        return ""
+    return (f"<a class='tb-badge' href='/telbureau/'><span class='tb-b-merk'>Het Ringvrees Telbureau</span>"
+            f"<b>Meting nr. {ix['nr']:02d}</b><span class='tb-b-uit'>Volkomen onwetenschappelijk · alle indexen →</span></a>")
+
+
+TB_ICONEN = {
+ "Turflijst": "<svg viewBox='0 0 64 64'><g stroke='currentColor' stroke-width='4.5' stroke-linecap='round'><path d='M12 14v36M22 14v36M32 14v36M42 14v36M6 44L50 18'/></g></svg>",
+ "Stopwatch": "<svg viewBox='0 0 64 64' fill='none' stroke='currentColor' stroke-width='4.5' stroke-linecap='round'><circle cx='32' cy='36' r='20'/><path d='M32 36V24M26 8h12M32 8v8M48 18l4-4'/></svg>",
+ "Thermosfles": "<svg viewBox='0 0 64 64' fill='none' stroke='currentColor' stroke-width='4.5' stroke-linejoin='round'><rect x='20' y='16' width='24' height='42' rx='6'/><rect x='24' y='6' width='16' height='10' rx='3'/><path d='M20 30h24' /></svg>",
+ "Echte cijfers": "<svg viewBox='0 0 64 64' fill='none' stroke='currentColor' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6h26l10 10v42H14z'/><path d='M40 6v10h10M22 46V36M32 46V28M42 46V40'/></svg>",
+}
+
+
+def telbureau(alle, vandaag):
+    """De verzamelpagina /telbureau/: alle indexen, de laatste meting, de meetkalender en de werkwijze."""
+    ix = [a for a in alle if a.get("index")]
+    ix.sort(key=lambda a: a["index"]["nr"], reverse=True)
+    namen = {a["index"]["naam"] for a in ix}
+    cfg = json.loads((ROOT / "_bron" / "telbureau.json").read_text(encoding="utf-8"))
+    komend = [k for k in cfg["kalender"] if k["naam"] not in namen and k["datum"] >= vandaag.isoformat()]
+    buurten = {b for a in ix for b, _ in a["index"].get("ranglijst", [])}
+    getal = lambda x: float(str(x).replace(",", "."))
+
+    def balken(a, n=7):
+        rl = a["index"].get("ranglijst", [])[:n]
+        return "<ol class='tb-balken'>" + "".join(
+            f"<li{' class=win' if i == 0 else ''}><span class='tb-pl'>{i + 1}</span><span class='tb-bu'>{esc(b)}</span>"
+            f"<span class='tb-bar'><i style='width:{getal(c) * 10:.0f}%'></i></span><span class='tb-c h'>{esc(c)}</span></li>"
+            for i, (b, c) in enumerate(rl)) + "</ol>"
+
+    def datum_kort(d):
+        d = datetime.date.fromisoformat(d)
+        return f"<span class='tb-dag'>{['ma','di','wo','do','vr','za','zo'][d.weekday()]}</span><span class='tb-dnr'>{d.day}</span><span class='tb-mnd'>{nl_datum(d).split()[-1][:3]}</span>"
+
+    delen = []
+    if ix:
+        a = ix[0]; r = a["index"]
+        win, wc = r["ranglijst"][0]
+        delen.append(f"""<section class="tb-laatst">
+  <div class="tb-sec"><span class="tb-label">Laatste meting</span><span class="meta">Nr. {r['nr']:02d} · {nl_datum(datetime.date.fromisoformat(a['datum']), True)}</span></div>
+  <div class="tb-laatst-in">
+    <a class="tb-foto" href="{url_van(a)}">{img(a, "(max-width:820px) 100vw, 520px", 'loading="lazy" decoding="async"')}<span class="tb-win"><b class="h">{esc(wc)}</b><span>{esc(win)}</span></span></a>
+    <div class="tb-rapport">
+      <p class="tb-naam">{esc(r['naam'])}</p>
+      <a href="{url_van(a)}"><h2 class="h">{esc(a['titel'])}</h2></a>
+      <p class="tb-eenheid">Eenheid: {esc(r['eenheid'])}</p>
+      {balken(a)}
+      <a class="tb-lees" href="{url_van(a)}">Lees het meetrapport →</a>
+    </div>
+  </div>
+</section>""")
+    else:
+        delen.append("<section class='tb-laatst'><div class='tb-sec'><span class='tb-label'>Eerste meting</span></div>"
+                     "<p class='tb-leeg h'>De eerste index verschijnt woensdag om 12:00. De turflijst ligt klaar, de thermosfles is gevuld.</p></section>")
+    if len(ix) > 1:
+        delen.append("<section><div class='tb-sec'><span class='tb-label'>Alle indexen</span><span class='meta'>Het archief van het Telbureau</span></div><div class='tb-archief'>" + "".join(
+            f"""<a class="tb-kaart" href="{url_van(a)}"><span class="tb-nr">Nr. {a['index']['nr']:02d}</span>
+  <span class="tb-kn">{esc(a['index']['naam'])}</span>
+  <span class="tb-kw"><b class="h">{esc(a['index']['ranglijst'][0][1])}</b>{esc(a['index']['ranglijst'][0][0])}</span>
+  <span class="tb-kl">Laatste: {esc(a['index']['ranglijst'][-1][0])} {esc(a['index']['ranglijst'][-1][1])}</span>
+  <span class="meta">{nl_datum(datetime.date.fromisoformat(a['datum']))} {a['datum'][:4]}</span></a>""" for a in ix) + "</div></section>")
+    if komend:
+        delen.append("<section><div class='tb-sec'><span class='tb-label'>Meetkalender</span><span class='meta'>Elke woensdag om 12:00</span></div><ol class='tb-kalender'>" + "".join(
+            f"""<li><div class="tb-datum">{datum_kort(k['datum'])}</div><div><p class="tb-kn h">{esc(k['naam'])}</p><p class="tb-vraag">{esc(k['vraag'])}</p></div>
+  <div class="tb-instr"><span>Instrument</span><b>{esc(k['instrument'])}</b></div><span class="tb-status">In voorbereiding</span></li>""" for k in komend[:6]) + "</ol></section>")
+    werk = [("Turflijst", "We staan er zelf bij. Om 08:20 bij het schoolhek, om 07:45 bij de pont, op het drukste moment van de dag."),
+            ("Stopwatch", "Wachten meten we in minuten en seconden, niet in gevoel. Het gevoel komt er daarna vanzelf bij."),
+            ("Echte cijfers", "Bestaan er echte cijfers van de gemeente, makelaars of het CBS, dan gebruiken we die en zeggen we waar ze vandaan komen."),
+            ("Thermosfles", "Meten is wachten. Zonder koffie geen index. De thermosfles is daarom ons belangrijkste meetinstrument.")]
+    delen.append("<section class='tb-werk'><div class='tb-sec'><span class='tb-label'>Werkwijze</span><span class='meta'>Hoe het Telbureau meet</span></div><div class='tb-werk-in'>" + "".join(
+        f"<div><span class='tb-ic'>{TB_ICONEN[t]}</span><h3 class='h'>{t}</h3><p>{x}</p></div>" for t, x in werk) +
+        "</div><p class='tb-regel h'>Echte cijfers noemen we echt. Geschat is geschat. De conclusie is altijd satire.</p></section>")
+    delen.append("""<section class="tb-mee"><div><span class="tb-label">Meet mee</span><h2 class="h">Moet er in jouw buurt iets geteld worden?</h2>
+<p>Labradoodles per park, rolkoffers per uur, of de keren dat iemand ‘ik woon hier al twintig jaar’ zegt op een buurtavond. Tip het Telbureau. Wij komen kijken, met de thermosfles.</p></div>
+<a class="tb-knop" id="tbm" href="/over/#contact">Tip een index →</a></section>
+<script>(function(){var a=document.getElementById("tbm"),e="hallo"+"@"+["ringvrees","nl"].join(".");a.href="mai"+"lto:"+e+"?subject=Tip%20voor%20het%20Telbureau";})();</script>""")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Het Ringvrees Telbureau", "url": SITE + "/telbureau/",
+          "inLanguage": "nl-NL", "genre": "satire", "isPartOf": {"@id": SITE + "/#site"}, "publisher": ORG,
+          "description": "Het satirische meetinstituut van Ringvrees: elke woensdag een nieuwe index over Amsterdam binnen de ring.",
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + url_van(a), "name": a["index"]["naam"]} for i, a in enumerate(ix)]}}
+    extra = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    n = len(ix)
+    html = (kop("Het Ringvrees Telbureau: de indexen van Amsterdam | Ringvrees",
+                "Het Ringvrees Telbureau telt wat niemand telt: bakfietsen, havercappuccino's, bouwhekken en wachtrijen in Amsterdam. Elke woensdag een nieuwe index.",
+                "/telbureau/", ix[0]["beeld"] if ix else None, extra) + balk(vandaag) + f"""
+<section class="tb-kop"><div class="wrap tb-kop-in">
+  <div class="tb-merk"><span>Het Ringvrees Telbureau</span><span>Opgericht 2026 · Gevestigd binnen de A10</span></div>
+  <h1 class="h">Wij tellen wat niemand telt.</h1>
+  <p class="tb-lede">Het CBS telt inwoners, banen en huizen. Wij tellen bakfietsen, havercappuccino’s en bouwhekken. Elke woensdag om 12:00 publiceert het Telbureau een nieuwe index, gemeten binnen de ring met een turflijst, een stopwatch en een thermosfles.</p>
+  <div class="tb-stempel">Volkomen<br>onweten&shy;schappelijk</div>
+  <dl class="tb-cijfers"><div><dt class="h">{n}</dt><dd>{'index' if n == 1 else 'indexen'} gepubliceerd</dd></div><div><dt class="h">{len(buurten)}</dt><dd>buurten gemeten</dd></div><div><dt class="h">0</dt><dd>keer buiten de ring geweest</dd></div><div><dt class="h">1</dt><dd>thermosfles</dd></div></dl>
+</div></section>
+<main class="wrap tb">{''.join(delen)}</main>""" + band("Liever ook nooit de ring uit?<br>Volg het nieuws waar je het al leest.") + VOET)
+    d = ROOT / "telbureau"; d.mkdir(exist_ok=True)
+    (d / "index.html").write_text(html, encoding="utf-8")
+    return ["/telbureau/"]
 
 
 def home(alle, vandaag):
@@ -644,6 +749,8 @@ def rubrieken(alle, vandaag):
     for a in alle:
         per.setdefault(a["rubriek"], []).append(a)
     for r, arts in per.items():
+        if r == "Telbureau":
+            continue
         d = ROOT / "rubriek" / rslug(r); d.mkdir(parents=True, exist_ok=True)
         grid = "<div class='grid'>" + "".join(kaart(a) for a in arts) + "</div>"
         info = RUBRIEKEN.get(r, {})
@@ -660,7 +767,7 @@ def rubrieken(alle, vandaag):
     (d / "index.html").write_text(lijst_pagina("Rubrieken", "Alle onderwerpen van binnen de A10 op een rij.", "/rubrieken/", tegels, vandaag,
         seo_titel="Alle rubrieken: satirisch nieuws uit Amsterdam | Ringvrees",
         seo_beschrijving=f"Alle rubrieken van Ringvrees op een rij: {opsomming}. Satirisch nieuws uit Amsterdam, gezien van binnen de ring A10."[:158]), encoding="utf-8")
-    return ["/rubrieken/"] + [rubriek_url(r) for r in per]
+    return ["/rubrieken/"] + [rubriek_url(r) for r in per if r != "Telbureau"]
 
 
 KOMMA_EN = re.compile(r"[,;]\s+en\b|\ben\s*,", re.I)
@@ -730,7 +837,7 @@ def main():
         d = ROOT / "nieuws" / a["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(artikel_pagina(a, alle, vandaag), encoding="utf-8")
-    extra = rubrieken(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
+    extra = rubrieken(alle, vandaag) + telbureau(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
     beelden = {url_van(a): [a["beeld"]] for a in alle}
     beelden["/"] = [a["beeld"] for a in alle[:10]]
     pagina_404(vandaag)

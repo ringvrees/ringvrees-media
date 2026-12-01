@@ -1,0 +1,40 @@
+{
+ "kalender": [
+  {
+   "datum": "2026-12-02",
+   "naam": "Bakfietsindex",
+   "vraag": "Welke buurt heeft de meeste bakfietsen bij het schoolhek?",
+   "instrument": "Turflijst"
+  },
+  {
+   "datum": "2026-12-09",
+   "naam": "Havercappuccino-index",
+   "vraag": "Wat kost een havercappuccino in jouw buurt?",
+   "instrument": "Menukaarten"
+  },
+  {
+   "datum": "2026-12-16",
+   "naam": "Overbiedindex",
+   "vraag": "Hoeveel moet je per buurt boven de vraagprijs bieden?",
+   "instrument": "Makelaarscijfers"
+  },
+  {
+   "datum": "2026-12-23",
+   "naam": "Bouwhekindex",
+   "vraag": "Waar ligt de stad het meest open?",
+   "instrument": "Werkzaamhedenkaart gemeente"
+  },
+  {
+   "datum": "2026-12-30",
+   "naam": "Wachtrij-index",
+   "vraag": "Waar staat Amsterdam het langst in de rij: de pont, het museum of de oliebollenkraam?",
+   "instrument": "Stopwatch"
+  },
+  {
+   "datum": "2027-01-01",
+   "naam": "Vuurwerkindex",
+   "vraag": "Special: hoe stil was het eerste oud en nieuw met een landelijk verbod, per buurt?",
+   "instrument": "Decibelmeter en oordoppen"
+  }
+ ]
+}

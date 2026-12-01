@@ -38,5 +38,9 @@
  "Energie": {
   "intro": "Nieuws over de stroom, het gas en het overvolle net van Amsterdam. De blik is die van iemand die een kaarsje aansteekt en het dan sfeer noemt.",
   "omschrijving": "Nieuws over energie in Amsterdam: het stroomnet, wachtlijsten voor een aansluiting, storingen en noodpakketten die nog in de winkelmand liggen."
+ },
+ "Telbureau": {
+  "intro": "Het Ringvrees Telbureau telt wat niemand telt.",
+  "omschrijving": "De indexen van het Ringvrees Telbureau: bakfietsen, havercappuccino's, bouwhekken en wachtrijen in Amsterdam."
  }
 }

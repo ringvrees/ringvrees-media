@@ -3,8 +3,8 @@
  "datum": "2026-12-02",
  "tijd": "12:00",
  "ingepland": true,
- "type": "tijdloos",
- "rubriek": "Stad",
+ "type": "nieuws",
+ "rubriek": "Telbureau",
  "titel": "De Bakfietsindex 2026: Oud-Zuid wint met overmacht, Centrum heeft de bakfiets in de gang staan",
  "seo_titel": "Bakfietsindex Amsterdam: welke buurt heeft de meeste bakfietsen?",
  "seo_beschrijving": "Welke buurt in Amsterdam heeft de meeste bakfietsen? Ringvrees telde bij de schoolhekken: Oud-Zuid wint, De Pijp is tweede en Centrum heeft er geen plek voor.",
@@ -124,5 +124,40 @@
   {
    "p": "Volgend jaar meten we weer. Staat jouw buurt er niet bij of klopt er iets niet aan onze telling? Mail het naar hallo@ringvrees.nl. We komen kijken, met de thermosfles."
   }
- ]
+ ],
+ "index": {
+  "naam": "Bakfietsindex",
+  "nr": 1,
+  "eenheid": "bakfietsen per schoolhek om 08:20, gedeeld door de vrije stoeptegels",
+  "ranglijst": [
+   [
+    "Oud-Zuid",
+    "9,6"
+   ],
+   [
+    "De Pijp",
+    "8,7"
+   ],
+   [
+    "Watergraafsmeer",
+    "8,2"
+   ],
+   [
+    "Oud-West",
+    "7,9"
+   ],
+   [
+    "Westerpark",
+    "7,4"
+   ],
+   [
+    "Noord",
+    "6,8"
+   ],
+   [
+    "Centrum",
+    "2,1"
+   ]
+  ]
+ }
 }
