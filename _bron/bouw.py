@@ -307,7 +307,7 @@ def blok(b):
 
 def kaart(a, groot=False, kort=False):
     d = datetime.date.fromisoformat(a["datum"])
-    meta = ("Bijgewerkt " + nl_datum(datetime.date.fromisoformat(a.get("bijgewerkt") or a["datum"])) + " " + (a.get("bijgewerkt") or a["datum"])[:4]) if a["type"] == "tijdloos" else nl_datum(d)
+    meta = ("Bijgewerkt " + nl_datum(datetime.date.fromisoformat(a.get("bijgewerkt") or a["datum"])) + " " + (a.get("bijgewerkt") or a["datum"])[:4]) if a["type"] == "tijdloos" else (nl_datum(d) + (f", {a['tijd']}" if a.get("tijd") else ""))
     if groot:
         return f"""<div class="hero">
     <a class="heroimg" href="{url_van(a)}">{img(a, "(max-width:760px) 100vw, 640px", 'fetchpriority="high"')}</a>
