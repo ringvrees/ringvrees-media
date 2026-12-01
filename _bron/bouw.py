@@ -337,7 +337,7 @@ def img(a, sizes, attrs):
     if not v.exists():
         return tag
     b = f"/img/artikelen/v/{a['slug']}"
-    return f"<picture><source type=\"image/webp\" srcset=\"{b}-800.webp?v={h} 800w, {b}-1600.webp?v={h} 1600w\" sizes=\"{sizes}\">{tag}</picture>"
+    return f"<picture><source type=\"image/webp\" srcset=\"{b}-800.webp?v={h} 800w, {b}-1200.webp?v={h} 1200w, {b}-1600.webp?v={h} 1600w\" sizes=\"{sizes}\">{tag}</picture>"
 
 
 def leestijd(a):
@@ -401,7 +401,7 @@ def artikel_pagina(a, alle, vandaag):
     tijd = a.get("tijd") or "12:00"
     pub = datetime.datetime.fromisoformat(f"{a['datum']}T{tijd}").replace(tzinfo=ZoneInfo("Europe/Amsterdam")).isoformat()
     ld = {"@context": "https://schema.org", "@type": ["NewsArticle", "SatiricalArticle"], "headline": a["titel"][:110],
-          "description": a["lede"], "image": [SITE + a["beeld"]], "datePublished": pub, "dateModified": (a.get("bijgewerkt") + "T12:00:00+01:00") if a.get("bijgewerkt") else pub,
+          "description": a["lede"], "image": [SITE + a["beeld"]] + [SITE + f"/img/artikelen/r/{a['slug']}-{r}.jpg" for r in ("4x3", "1x1") if (ROOT / "img" / "artikelen" / "r" / f"{a['slug']}-{r}.jpg").exists()], "datePublished": pub, "dateModified": (a.get("bijgewerkt") + "T12:00:00+01:00") if a.get("bijgewerkt") else pub,
           "inLanguage": "nl-NL", "genre": "satire", "articleSection": a["rubriek"], "url": SITE + url,
           "mainEntityOfPage": SITE + url, "isAccessibleForFree": True,
           "contentLocation": {"@type": "Place", "name": "Amsterdam"},
