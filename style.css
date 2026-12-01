@@ -433,7 +433,6 @@ html{scroll-padding-top:34px}
 .tb-kalender li.geheim .tb-status{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 
 /* het rode cijfer bovenaan pulseert zachtjes: het Telbureau telt live */
-@keyframes tb-puls{0%,100%{opacity:1;text-shadow:0 0 0 rgba(225,37,27,0)}50%{opacity:.45;text-shadow:0 0 26px rgba(225,37,27,.55)}}
-.tb-cijfers div:first-child dt{animation:tb-puls 2.4s ease-in-out infinite}
+@keyframes tb-puls{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(225,37,27,.6)}50%{opacity:.55;box-shadow:0 0 0 6px rgba(225,37,27,0)}}
 .tb-cijfers div:first-child dd::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px;animation:tb-puls 2.4s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){.tb-cijfers div:first-child dt,.tb-cijfers div:first-child dd::before{animation:none}}
+@media (prefers-reduced-motion:reduce){.tb-cijfers div:first-child dd::before{animation:none}}
