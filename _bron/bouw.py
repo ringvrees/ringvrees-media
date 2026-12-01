@@ -52,7 +52,7 @@ MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augu
 DAGEN = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
 IG = "https://www.instagram.com/ringvrees/"
 FB = "https://www.facebook.com/Ringvrees"
-ORG = {"@type": "NewsMediaOrganization", "name": "Ringvrees", "alternateName": ["@ringvrees", "Ringvrees.nl"],
+ORG = {"@type": "NewsMediaOrganization", "publishingPrinciples": "https://ringvrees.nl/over/#werkwijze", "correctionsPolicy": "https://ringvrees.nl/over/#contact", "masthead": "https://ringvrees.nl/over/#redactie", "name": "Ringvrees", "alternateName": ["@ringvrees", "Ringvrees.nl"],
        "url": "https://ringvrees.nl/", "logo": {"@type": "ImageObject", "url": "https://ringvrees.nl/icon-512.png", "width": 512, "height": 512},
        "description": "Satirisch nieuwsplatform uit Amsterdam. Dagelijks echt Amsterdams nieuws, maar dan zoals het écht voelt binnen de ring A10.",
        "email": "hallo@ringvrees.nl", "areaServed": "Amsterdam", "sameAs": [IG, FB]}
@@ -423,13 +423,13 @@ def artikel_pagina(a, alle, vandaag):
     if meer:
         meer_html = "<div class='wrap'><div class='sec'><h2 class='h'>Lees ook</h2></div><div class='grid'>" + "".join(kaart(x) for x in meer) + "</div></div>"
     beeldbron = f"<figcaption>{esc(a['beeld_bron'])}</figcaption>" if a.get("beeld_bron") else ""
-    meta = ("Bijgewerkt op " + nl_datum(datetime.date.fromisoformat(a.get("bijgewerkt") or a["datum"])) + " " + (a.get("bijgewerkt") or a["datum"])[:4]) if a["type"] == "tijdloos" else nl_datum(d, True)
+    meta = ("Bijgewerkt op " + nl_datum(datetime.date.fromisoformat(a.get("bijgewerkt") or a["datum"])) + " " + (a.get("bijgewerkt") or a["datum"])[:4]) if a["type"] == "tijdloos" else (f'<time datetime="{datetime.datetime.fromisoformat(a["datum"] + "T" + (a.get("tijd") or "12:00")).replace(tzinfo=__import__("zoneinfo").ZoneInfo("Europe/Amsterdam")).isoformat()}">' + nl_datum(d, True) + f" {d.year}" + (f", {a['tijd']}" if a.get("tijd") else "") + "</time>")
     return (kop(seo_met_merk(a["seo_titel"]) if a.get("seo_titel") else google_titel(a["titel"]), a.get("seo_beschrijving") or a["lede"], url, a["beeld"], extra, deel=DEEL.pad(a)) + balk(vandaag) + f"""
 <article class="art">
   <a class="kick" href="{rubriek_url(a['rubriek'])}">{esc(a['rubriek'])}</a>
   <h1 class="h">{esc(a['titel'])}</h1>
   <p class="lede">{esc(a['lede'])}</p>
-  <div class="meta">{meta} · Redactie Ringvrees</div>
+  <div class="meta">{meta} · <a href="/over/#redactie" rel="author">Redactie Ringvrees</a></div>
 </article>
 <figure class="kopbeeld"><div class="kb">{img(a, "(max-width:1040px) 100vw, 1000px", 'fetchpriority="high"')}</div>{beeldbron}</figure>
 <article class="art body">
@@ -519,15 +519,15 @@ def over(vandaag):
   <h2 class="h">Het woord</h2>
   <p><b>ringvrees</b> (de; v.) is de aanhoudende angst om de Amsterdamse ring A10 te verlaten. Het treft vooral mensen die binnen de ring wonen en alles wat ze nodig hebben op fietsafstand hebben. Amstelveen voelt als buitenland, Almere als een expeditie. Er bestaat geen zalfje voor en de meeste patiënten willen er ook niet van af.</p>
   <p>Herkent u zichzelf? Lees dan <a href="/nieuws/symptomen-van-ringvrees/">de bijsluiter met alle symptomen</a>.</p>
-  <h2 class="h">Het platform</h2>
-  <p>Ringvrees neemt elke dag het grootste Amsterdamse nieuws en vertelt het zoals het binnen de A10 voelt. De feiten kloppen: elk nieuwsstuk begint bij echt Amsterdams nieuws. We schrijven alles in eigen woorden, nemen geen teksten over en gebruiken alleen rechtenvrije foto’s. De rest is satire. Verzonnen bronnen zijn altijd anoniem en echte mensen leggen we nooit woorden in de mond.</p>
+  <h2 class="h" id="werkwijze">Het platform</h2>
+  <p>Ringvrees neemt elke dag het grootste Amsterdamse nieuws en vertelt het zoals het binnen de A10 voelt. Elk nieuwsstuk begint bij echt Amsterdams nieuws. We schrijven alles in eigen woorden, nemen geen teksten over en gebruiken alleen rechtenvrije foto’s. De rest is satire. Verzonnen bronnen zijn altijd anoniem en echte mensen leggen we nooit woorden in de mond.</p>
   <p>Je vindt Ringvrees op <a href="{IG}">Instagram (@ringvrees)</a>, op <a href="{FB}">Facebook</a> en hier op ringvrees.nl, met elke dag nieuwe verhalen.</p>
   <h2 class="h" id="redactie">De redactie</h2>
   <p>Ringvrees wordt gemaakt door een kleine redactie die vergadert in een bakfiets ergens aan de gracht, veilig binnen de ring. In de bak passen precies drie redacteuren, dus groter dan dit worden we nooit. Elke ochtend begint met koffie van het tentje op de hoek en de vraag of iemand vandaag écht naar Noord moet. Het antwoord is altijd nee, maar voor de zekerheid volgen we de dienstregeling van de pont alsof het beurskoersen zijn. Onze verslaggevers komen nooit verder dan de A10 en een trip naar Sloterdijk geldt als dienstreis met gevarentoeslag. Alles wat we schrijven gaat langs een eindredacteur die Amstelveen nog steeds een verzonnen plaats noemt. Wel zo netjes: bij nieuws van één medium zetten we de bron eronder.</p>
   <p>Gemaakt met hulp van software, eindredactie Ringvrees.</p>
   <h2 class="h" id="privacy">Privacy</h2>
   <p>We tellen hoeveel mensen Ringvrees lezen met de bezoekersteller van Metricool. Die werkt zonder cookies, slaat niets op je apparaat op en volgt je niet over andere sites. Daarom zie je hier ook geen cookiebanner. Meld je je aan voor Het Ringbericht, dan bewaart EmailOctopus je mailadres om je de nieuwsbrief te sturen. Afmelden kan in elke mail. De Ringcheck vraagt alleen om je locatie als je zelf op de knop drukt en bewaart niets. Zet je Ringvrees als app op je beginscherm, dan bewaart je telefoon de laatst gelezen pagina’s zodat ze ook zonder bereik openen. Dat blijft op je eigen toestel en gaat nergens heen. Zet je in de app op je telefoon meldingen aan, dan bewaart OneSignal een abonnement voor je toestel zodat we je een seintje kunnen sturen. Daar hoort geen naam of mailadres bij. Uitzetten kan in het menu van de app of in de instellingen van je telefoon.</p>
-  <h2 class="h">Contact</h2>
+  <h2 class="h" id="contact">Contact</h2>
   <p>Tip, klacht of een buurman die nooit de ring uit gaat? Mail naar <a id="m2" href="#">hallo [at] ringvrees [punt] nl</a>. Zit er een fout in de feiten waar een stuk mee begint? Dan zetten we het recht, sneller dan de gemeente een brug repareert.</p>
 </article>
 <script>(function(){{var a=document.getElementById("m2"),e="hallo"+"@"+["ringvrees","nl"].join(".");a.textContent=e;a.href="mai"+"lto:"+e;}})();</script>
