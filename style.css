@@ -332,7 +332,10 @@ html{scroll-padding-top:34px}
 .grid .card .beeld,.grid .card .beeld.foto{aspect-ratio:16/9;margin:0 0 14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .grid .card .beeld:not(.foto) img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
 
-/* ===== Het Ringvrees Telbureau ===== */
+/* ===== Het Ringvrees Telbureau =====
+   Lijnen, drie soorten en verder niets: (1) sectie: 2px inkt boven elk blok (.tb-sec);
+   (2) rijen: 1px var(--line) tussen rijen, niet boven de eerste of onder de laatste;
+   (3) objecten (datum, kaart, meet-mee, stempel): 2px inkt rand. Geen gestippelde of dikkere lijnen. */
 .tb-kop{background:var(--ink);color:var(--paper);position:relative;overflow:hidden;border-bottom:6px solid var(--red)}
 .tb-kop::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(242,236,225,.06) 0 2px,transparent 2px 56px),repeating-linear-gradient(180deg,rgba(242,236,225,.06) 0 2px,transparent 2px 56px);pointer-events:none}
 .tb-kop-in{position:relative;padding:56px 24px 52px}
@@ -360,7 +363,7 @@ html{scroll-padding-top:34px}
 .tb-naam{font:900 13px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
 .tb-rapport h2{font-size:36px;margin:10px 0 10px}
 .tb-eenheid{font:500 15px/1.5 Inter;color:var(--mute);margin-bottom:18px}
-.tb-balken{list-style:none;border-top:2px solid var(--line)}
+.tb-balken{list-style:none}
 .tb-balken li{display:grid;grid-template-columns:26px 150px 1fr 54px;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font:700 15px Inter}
 .tb-pl{color:var(--mute);font:800 13px Inter}
 .tb-bar{height:16px;background:rgba(17,16,18,.06)}
@@ -368,19 +371,21 @@ html{scroll-padding-top:34px}
 .tb-balken .win .tb-bar i{background:var(--red)}
 .tb-c{font-size:26px;text-align:right;font-weight:400}
 .tb-balken .win .tb-c{color:var(--red)}
-.tb-lees{display:inline-block;margin-top:20px;font:800 14px Inter;letter-spacing:.12em;text-transform:uppercase;border-bottom:3px solid var(--red);padding-bottom:4px}
+.tb-lees{display:inline-block;margin-top:20px;font:800 14px Inter;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid var(--red);padding-bottom:4px}
 .tb-leeg{font-size:34px;max-width:760px}
 .tb-archief{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.tb-kaart{display:flex;flex-direction:column;gap:10px;background:#fff;border:3px solid var(--ink);padding:22px 22px 20px;box-shadow:8px 8px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.tb-kaart{display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid var(--ink);padding:22px 22px 20px;box-shadow:8px 8px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .tb-kaart:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--red)}
 .tb-nr{font:900 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .tb-kn{font-family:"DM Serif Display",Georgia,serif;font-size:28px;line-height:1.05}
-.tb-kw{display:flex;align-items:baseline;gap:12px;font:800 13px Inter;letter-spacing:.12em;text-transform:uppercase;border-top:2px dashed var(--line);padding-top:12px}
+.tb-kw{display:flex;align-items:baseline;gap:12px;font:800 13px Inter;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:12px}
 .tb-kw b{font-size:54px;color:var(--red);font-weight:400;letter-spacing:0}
 .tb-kl{font:600 14px Inter;color:var(--mute)}
-.tb-kalender{list-style:none;border-top:2px solid var(--ink)}
+.tb-kalender{list-style:none}
 .tb-kalender li{display:grid;grid-template-columns:86px 1fr 190px 150px;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
-.tb-datum{display:flex;flex-direction:column;align-items:center;border:3px solid var(--ink);background:#fff;padding:6px 0 8px;width:78px}
+.tb-kalender li:first-child{padding-top:4px}
+.tb-kalender li:last-child{border-bottom:none}
+.tb-datum{display:flex;flex-direction:column;align-items:center;border:2px solid var(--ink);background:#fff;padding:6px 0 8px;width:78px}
 .tb-dag{font:900 11px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
 .tb-dnr{font:400 38px/1 "DM Serif Display",Georgia,serif}
 .tb-mnd{font:800 11px Inter;letter-spacing:.16em;text-transform:uppercase}
@@ -396,12 +401,12 @@ html{scroll-padding-top:34px}
 .tb-ic svg{width:100%;height:100%}
 .tb-werk h3{font-size:26px;margin-bottom:8px}
 .tb-werk p{font:400 16px/1.55 Inter;color:#2b2a2e}
-.tb-werk .tb-regel{font:400 30px/1.2 "DM Serif Display",Georgia,serif;color:var(--ink);margin-top:36px;padding:24px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);text-align:center}
-.tb-mee{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:#fff;border:3px solid var(--ink);padding:38px 40px;margin-bottom:64px}
+.tb-werk .tb-regel{font:400 34px/1.2 "DM Serif Display",Georgia,serif;color:var(--red);margin-top:48px;text-align:center}
+.tb-mee{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:#fff;border:2px solid var(--ink);padding:38px 40px;margin-bottom:64px}
 .tb-mee h2{font-size:40px;margin:12px 0 12px;max-width:640px}
 .tb-mee p{font:400 17px/1.55 Inter;max-width:620px;color:#2b2a2e}
 .tb-knop{background:var(--red);color:#fff;font:800 17px Inter;padding:18px 24px;transform:rotate(-2deg);box-shadow:0 6px 0 rgba(17,16,18,.25);white-space:nowrap}
-.tb-badge{display:inline-grid;grid-template-columns:auto auto;gap:4px 14px;align-items:center;margin:6px 0 21px;border:3px solid var(--ink);background:#fff;padding:10px 14px;transform:rotate(-1deg);box-shadow:5px 5px 0 var(--red)}
+.tb-badge{display:inline-grid;grid-template-columns:auto auto;gap:4px 14px;align-items:center;margin:6px 0 21px;border:2px solid var(--ink);background:#fff;padding:10px 14px;transform:rotate(-1deg);box-shadow:5px 5px 0 var(--red)}
 .tb-b-merk{font:900 11px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
 .tb-badge b{font:400 20px "DM Serif Display",Georgia,serif;justify-self:end}
 .tb-b-uit{grid-column:1/3;font:600 12px Inter;color:var(--mute)}
@@ -423,3 +428,6 @@ html{scroll-padding-top:34px}
 .tb-balken li{grid-template-columns:22px 118px 1fr 46px}
 }
 @media (max-width:520px){.tb-werk-in{grid-template-columns:1fr}.tb-kop h1{font-size:48px}}
+.tb-balken li:last-child{border-bottom:none}
+.tb-kalender li.geheim .tb-kn{letter-spacing:.02em}
+.tb-kalender li.geheim .tb-status{background:var(--ink);border-color:var(--ink);color:var(--paper);transform:rotate(3deg)}

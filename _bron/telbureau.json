@@ -34,7 +34,12 @@
    "datum": "2027-01-01",
    "naam": "Vuurwerkindex",
    "vraag": "Special: hoe stil was het eerste oud en nieuw met een landelijk verbod, per buurt?",
-   "instrument": "Decibelmeter en oordoppen"
+   "instrument": "Decibelmeter en oordoppen",
+   "geheim": {
+    "naam": "Special: ██████████",
+    "vraag": "Wat we gaan tellen, zeggen we nog niet. Alleen dit: neem oordoppen mee.",
+    "instrument": "Geheim"
+   }
   }
  ]
 }

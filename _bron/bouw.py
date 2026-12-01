@@ -522,8 +522,8 @@ def telbureau(alle, vandaag):
   <span class="meta">{nl_datum(datetime.date.fromisoformat(a['datum']))} {a['datum'][:4]}</span></a>""" for a in ix) + "</div></section>")
     if komend:
         delen.append("<section><div class='tb-sec'><span class='tb-label'>Meetkalender</span><span class='meta'>Elke woensdag om 12:00</span></div><ol class='tb-kalender'>" + "".join(
-            f"""<li><div class="tb-datum">{datum_kort(k['datum'])}</div><div><p class="tb-kn h">{esc(k['naam'])}</p><p class="tb-vraag">{esc(k['vraag'])}</p></div>
-  <div class="tb-instr"><span>Instrument</span><b>{esc(k['instrument'])}</b></div><span class="tb-status">In voorbereiding</span></li>""" for k in komend[:6]) + "</ol></section>")
+            f"""<li{' class="geheim"' if k.get('geheim') else ''}><div class="tb-datum">{datum_kort(k['datum'])}</div><div><p class="tb-kn h">{esc((k.get('geheim') or k)['naam'])}</p><p class="tb-vraag">{esc((k.get('geheim') or k)['vraag'])}</p></div>
+  <div class="tb-instr"><span>Instrument</span><b>{esc((k.get('geheim') or k)['instrument'])}</b></div><span class="tb-status">{'Topgeheim' if k.get('geheim') else 'In voorbereiding'}</span></li>""" for k in komend[:6]) + "</ol></section>")
     werk = [("Turflijst", "We staan er zelf bij. Om 08:20 bij het schoolhek, om 07:45 bij de pont, op het drukste moment van de dag."),
             ("Stopwatch", "Wachten meten we in minuten en seconden, niet in gevoel. Het gevoel komt er daarna vanzelf bij."),
             ("Echte cijfers", "Bestaan er echte cijfers van de gemeente, makelaars of het CBS, dan gebruiken we die en zeggen we waar ze vandaan komen."),
