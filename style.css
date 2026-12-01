@@ -382,7 +382,7 @@ html{scroll-padding-top:34px}
 .tb-kw b{font-size:54px;color:var(--red);font-weight:400;letter-spacing:0}
 .tb-kl{font:600 14px Inter;color:var(--mute)}
 .tb-kalender{list-style:none}
-.tb-kalender li{display:grid;grid-template-columns:86px 1fr 190px 150px;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.tb-kalender li{display:grid;grid-template-columns:86px 1fr 190px 178px;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
 .tb-kalender li:first-child{padding-top:4px}
 .tb-kalender li:last-child{border-bottom:none}
 .tb-datum{display:flex;flex-direction:column;align-items:center;border:2px solid var(--ink);background:#fff;padding:6px 0 8px;width:78px}
@@ -394,14 +394,14 @@ html{scroll-padding-top:34px}
 .tb-instr{display:flex;flex-direction:column;gap:3px}
 .tb-instr span{font:800 11px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .tb-instr b{font:700 15px Inter}
-.tb-status{justify-self:end;font:800 11px Inter;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);padding:7px 10px;transform:rotate(-2deg);white-space:nowrap}
+.tb-status{justify-self:stretch;text-align:center;font:800 11px Inter;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);padding:7px 10px;transform:rotate(-2deg);white-space:nowrap}
 .tb-kalender li:first-child .tb-status{background:var(--red);border-color:var(--red);color:#fff}
 .tb-werk-in{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .tb-ic{display:flex;width:64px;height:64px;color:var(--red);margin-bottom:14px}
 .tb-ic svg{width:100%;height:100%}
 .tb-werk h3{font-size:26px;margin-bottom:8px}
 .tb-werk p{font:400 16px/1.55 Inter;color:#2b2a2e}
-.tb-werk .tb-regel{font:400 34px/1.2 "DM Serif Display",Georgia,serif;color:var(--red);margin-top:48px;text-align:center}
+.tb-werk .tb-regel{font:400 32px/1.2 "DM Serif Display",Georgia,serif;color:var(--ink);margin-top:48px;text-align:center;text-wrap:balance}
 .tb-mee{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:#fff;border:2px solid var(--ink);padding:38px 40px;margin-bottom:64px}
 .tb-mee h2{font-size:40px;margin:12px 0 12px;max-width:640px}
 .tb-mee p{font:400 17px/1.55 Inter;max-width:620px;color:#2b2a2e}
@@ -430,4 +430,10 @@ html{scroll-padding-top:34px}
 @media (max-width:520px){.tb-werk-in{grid-template-columns:1fr}.tb-kop h1{font-size:48px}}
 .tb-balken li:last-child{border-bottom:none}
 .tb-kalender li.geheim .tb-kn{letter-spacing:.02em}
-.tb-kalender li.geheim .tb-status{background:var(--ink);border-color:var(--ink);color:var(--paper);transform:rotate(3deg)}
+.tb-kalender li.geheim .tb-status{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* het rode cijfer bovenaan pulseert zachtjes: het Telbureau telt live */
+@keyframes tb-puls{0%,100%{opacity:1;text-shadow:0 0 0 rgba(225,37,27,0)}50%{opacity:.45;text-shadow:0 0 26px rgba(225,37,27,.55)}}
+.tb-cijfers div:first-child dt{animation:tb-puls 2.4s ease-in-out infinite}
+.tb-cijfers div:first-child dd::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px;animation:tb-puls 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.tb-cijfers div:first-child dt,.tb-cijfers div:first-child dd::before{animation:none}}

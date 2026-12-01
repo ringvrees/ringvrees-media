@@ -549,7 +549,7 @@ def telbureau(alle, vandaag):
   <h1 class="h">Wij tellen wat niemand telt.</h1>
   <p class="tb-lede">Het CBS telt inwoners, banen en huizen. Wij tellen bakfietsen, havercappuccino’s en bouwhekken. Elke woensdag om 12:00 publiceert het Telbureau een nieuwe index, gemeten binnen de ring met een turflijst, een stopwatch en een thermosfles.</p>
   <div class="tb-stempel">Volkomen<br>onweten&shy;schappelijk</div>
-  <dl class="tb-cijfers"><div><dt class="h">{n}</dt><dd>{'index' if n == 1 else 'indexen'} gepubliceerd</dd></div><div><dt class="h">{len(buurten)}</dt><dd>buurten gemeten</dd></div><div><dt class="h">0</dt><dd>keer buiten de ring geweest</dd></div><div><dt class="h">1</dt><dd>thermosfles</dd></div></dl>
+  <dl class="tb-cijfers"><div><dt class="h">{n}</dt><dd>{'index' if n == 1 else 'indexen'} gepubliceerd</dd></div><div><dt class="h">{len(buurten)}</dt><dd>buurten gemeten</dd></div><div><dt class="h">0</dt><dd>keer buiten de ring geweest</dd></div><div><dt class="h">{max(1, n)}</dt><dd>{'thermosfles' if max(1, n) == 1 else 'thermosflessen'} leeggedronken</dd></div></dl>
 </div></section>
 <main class="wrap tb">{''.join(delen)}</main>""" + band("Liever ook nooit de ring uit?<br>Volg het nieuws waar je het al leest.") + VOET)
     d = ROOT / "telbureau"; d.mkdir(exist_ok=True)
