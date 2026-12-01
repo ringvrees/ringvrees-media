@@ -81,6 +81,7 @@ def kop(titel, beschrijving, url, beeld=None, extra="", deel=None):
         img = f'\n<meta property="og:image" content="{SITE}{deel}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:type" content="image/jpeg">'
     else:
         img = f'\n<meta property="og:image" content="{SITE}{beeld}">\n<meta property="og:image:width" content="1600">\n<meta property="og:image:height" content="900">\n<meta property="og:image:type" content="image/jpeg">' if beeld else f'\n<meta property="og:image" content="{SITE}/img/deel/ringvrees.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:type" content="image/jpeg">'
+    beschrijving = kort(beschrijving)
     return f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -325,6 +326,15 @@ def kaart(a, groot=False, kort=False):
       {'' if kort else '<p>' + esc(a['lede']) + '</p>'}</a>
       <div class="meta">{meta}</div>
     </div>"""
+
+
+def kort(t, n=160):
+    """Zoekresultaat-beschrijving: Google toont zo'n 155-160 tekens. Afkappen op een hele zin, anders op een woord."""
+    t = " ".join(str(t).split())
+    if len(t) <= n: return t
+    z = t[:n]; i = max(z.rfind(". "), z.rfind("? "), z.rfind("! "))
+    if i >= 70: return z[:i + 1]
+    return z[:z.rfind(" ")].rstrip(",;:") + "…"
 
 
 def img(a, sizes, attrs):
