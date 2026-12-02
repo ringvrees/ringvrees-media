@@ -1,163 +1,162 @@
 {
- "slug": "2026-12-02-bakfietsindex-amsterdam",
- "datum": "2026-12-02",
- "tijd": "12:00",
- "ingepland": true,
- "type": "nieuws",
- "rubriek": "Telbureau",
- "titel": "De Bakfietsindex 2026: Oud-Zuid wint met overmacht, Centrum heeft de bakfiets in de gang staan",
- "seo_titel": "Bakfietsindex Amsterdam: welke buurt heeft de meeste bakfietsen?",
- "seo_beschrijving": "Welke buurt in Amsterdam heeft de meeste bakfietsen? Ringvrees telde bij de schoolhekken: Oud-Zuid wint, De Pijp is tweede en Centrum heeft er geen plek voor.",
- "lede": "The Economist heeft de Big Mac-index. Amsterdam heeft vanaf vandaag de Bakfietsindex. Ringvrees telde om 08:20 bij de schoolhekken binnen de ring hoeveel bakfietsen er staan en deelde dat door het aantal vrije stoeptegels. Oud-Zuid wint ruim. Over de nummer laatst hebben we het nog.",
- "beeld": "/img/artikelen/2026-12-02-bakfietsindex-amsterdam.jpg",
- "beeld_alt": "Twee ouders met kinderen in bakfietsen wachten voor een rood fietspad op een kruispunt in Amsterdam, met herenhuizen en kale bomen erachter",
- "beeld_bron": "Foto: Fons Heijnsbroek via Unsplash",
- "doorstuur": "Stuur door naar die vriend die zweert dat hij nooit een bakfiets neemt. Hij heeft er volgend voorjaar twee.",
- "blokken": [
-  {
-   "p": "Elke stad meet zichzelf op zijn eigen manier. Economen kijken naar de prijs van een hamburger, Parijs telt sterren van de Michelingids en Amsterdam heeft tot vandaag eigenlijk nooit iets gemeten wat er echt toe doet. Daarom deed de redactie het zelf. Op een doordeweekse ochtend stonden we om 08:20 bij de schoolhekken van zeven buurten binnen de ring met een turflijst en een thermosfles. We telden de bakfietsen en deelden dat door het aantal stoeptegels waar je nog op kon staan. Het resultaat is de Bakfietsindex: een cijfer van 0 tot 10 dat meer over een buurt zegt dan een makelaar ooit zal toegeven."
-  },
-  {
-   "p": "Een eerlijke waarschuwing vooraf: deze telling is volkomen onwetenschappelijk. Het Centraal Bureau voor de Statistiek houdt geen bakfietsen per buurt bij en de gemeente ook niet, dus iemand moest het doen. Wij hadden tijd."
-  },
-  {
-   "tussenkop": "Welke buurt in Amsterdam heeft de meeste bakfietsen?"
-  },
-  {
-   "tabel": {
-    "kop": [
-     "",
-     "Buurt",
-     "Index",
-     "Wat we zagen"
-    ],
-    "rijen": [
-     [
-      "1",
-      "Oud-Zuid",
-      "9,6",
-      "Teak, regentent, labradoodle"
-     ],
-     [
-      "2",
-      "De Pijp",
-      "8,7",
-      "Kind, hond, naturel wijn"
-     ],
-     [
-      "3",
-      "Watergraafsmeer",
-      "8,2",
-      "Tweeling. Vader zegt dat het ‘scheelt’"
-     ],
-     [
-      "4",
-      "Oud-West",
-      "7,9",
-      "Biologisch. Kind loopt ernaast"
-     ],
-     [
-      "5",
-      "Westerpark",
-      "7,4",
-      "Kind, racefiets, plant"
-     ],
-     [
-      "6",
-      "Noord",
-      "6,8",
-      "Plus 2,1 sinds vorig jaar"
-     ],
-     [
-      "7",
-      "Centrum",
-      "2,1",
-      "Staat binnen, in de gang"
-     ]
+  "slug": "2026-12-02-bakfietsindex-amsterdam",
+  "datum": "2026-12-02",
+  "tijd": "12:00",
+  "type": "nieuws",
+  "rubriek": "Telbureau",
+  "titel": "De Bakfietsindex 2026: Oud-Zuid wint met overmacht, Centrum heeft de bakfiets in de gang staan",
+  "seo_titel": "Bakfietsindex Amsterdam: welke buurt heeft de meeste bakfietsen?",
+  "seo_beschrijving": "Welke buurt in Amsterdam heeft de meeste bakfietsen? Ringvrees telde bij de schoolhekken: Oud-Zuid wint, De Pijp is tweede en Centrum heeft er geen plek voor.",
+  "lede": "The Economist heeft de Big Mac-index. Amsterdam heeft vanaf vandaag de Bakfietsindex. Ringvrees telde om 08:20 bij de schoolhekken binnen de ring hoeveel bakfietsen er staan en deelde dat door het aantal vrije stoeptegels. Oud-Zuid wint ruim. Over de nummer laatst hebben we het nog.",
+  "beeld": "/img/artikelen/2026-12-02-bakfietsindex-amsterdam.jpg",
+  "beeld_alt": "Twee ouders met kinderen in bakfietsen wachten voor een rood fietspad op een kruispunt in Amsterdam, met herenhuizen en kale bomen erachter",
+  "beeld_bron": "Foto: Fons Heijnsbroek via Unsplash",
+  "doorstuur": "Stuur door naar die vriend die zweert dat hij nooit een bakfiets neemt. Hij heeft er volgend voorjaar twee.",
+  "blokken": [
+    {
+      "p": "Elke stad meet zichzelf op zijn eigen manier. Economen kijken naar de prijs van een hamburger, Parijs telt sterren van de Michelingids en Amsterdam heeft tot vandaag eigenlijk nooit iets gemeten wat er echt toe doet. Daarom deed de redactie het zelf. Op een doordeweekse ochtend stonden we om 08:20 bij de schoolhekken van zeven buurten binnen de ring met een turflijst en een thermosfles. We telden de bakfietsen en deelden dat door het aantal stoeptegels waar je nog op kon staan. Het resultaat is de Bakfietsindex: een cijfer van 0 tot 10 dat meer over een buurt zegt dan een makelaar ooit zal toegeven."
+    },
+    {
+      "p": "Een eerlijke waarschuwing vooraf: deze telling is volkomen onwetenschappelijk. Het Centraal Bureau voor de Statistiek houdt geen bakfietsen per buurt bij en de gemeente ook niet, dus iemand moest het doen. Wij hadden tijd."
+    },
+    {
+      "tussenkop": "Welke buurt in Amsterdam heeft de meeste bakfietsen?"
+    },
+    {
+      "tabel": {
+        "kop": [
+          "",
+          "Buurt",
+          "Index",
+          "Wat we zagen"
+        ],
+        "rijen": [
+          [
+            "1",
+            "Oud-Zuid",
+            "9,6",
+            "Teak, regentent, labradoodle"
+          ],
+          [
+            "2",
+            "De Pijp",
+            "8,7",
+            "Kind, hond, naturel wijn"
+          ],
+          [
+            "3",
+            "Watergraafsmeer",
+            "8,2",
+            "Tweeling. Vader zegt dat het ‘scheelt’"
+          ],
+          [
+            "4",
+            "Oud-West",
+            "7,9",
+            "Biologisch. Kind loopt ernaast"
+          ],
+          [
+            "5",
+            "Westerpark",
+            "7,4",
+            "Kind, racefiets, plant"
+          ],
+          [
+            "6",
+            "Noord",
+            "6,8",
+            "Plus 2,1 sinds vorig jaar"
+          ],
+          [
+            "7",
+            "Centrum",
+            "2,1",
+            "Staat binnen, in de gang"
+          ]
+        ]
+      }
+    },
+    {
+      "getal": "9,6",
+      "tekst": "scoort Oud-Zuid op de Bakfietsindex. Op één stoep aan de Johannes Verhulststraat telden we meer bakfietsen dan vrije tegels. Er stonden er een paar dubbel geparkeerd."
+    },
+    {
+      "p": "In Oud-Zuid is de bakfiets geen vervoermiddel meer. Het is een tweede woonkamer met een regentent erop. Wie hier om kwart over acht zonder bakfiets bij school aankomt, wordt niet raar aangekeken, maar wel heel vriendelijk gevraagd of alles goed gaat thuis. De Pijp volgt op ruime afstand. Daar wordt de bak opvallend vaak gedeeld door een kind en een hond. In de praktijk wint de hond."
+    },
+    {
+      "interview": {
+        "wie": "Floor V. (38)",
+        "waar": "Johannes Verhulststraat"
+      }
+    },
+    {
+      "p": "Floor V. heeft twee kinderen en sinds dit jaar ook twee bakfietsen. ‘De eerste was voor de kinderen. De tweede is eerlijk gezegd voor de eerste bakfiets, want die moest ergens staan als de andere in onderhoud was. Dat klinkt raar als je het zo zegt.’"
+    },
+    {
+      "p": "Toen we haar de uitslag lieten zien, was ze vooral opgelucht. ‘Ik dacht echt dat de Watergraafsmeer ons ging inhalen. Die mensen hebben tuinen. Daar kun je er gewoon drie kwijt.’ Ze kijkt even naar de stoep, waar haar buurman probeert te keren. ‘Negen komma zes is mooi, maar een tien is niet haalbaar. Dan moet je de stoep breder maken en daar is de gemeente nooit voor te porren.’"
+    },
+    {
+      "citaat": "De tweede bakfiets is eerlijk gezegd voor de eerste bakfiets.",
+      "door": "Floor V. (38), Johannes Verhulststraat"
+    },
+    {
+      "tussenkop": "Waarom Centrum laatste staat"
+    },
+    {
+      "p": "Centrum eindigt met 2,1 onderaan, maar dat ligt niet aan de wil. De grachtengordel wil heus een bakfiets. Er is alleen geen stoep. De bakfietsen die we in de binnenstad zagen, stonden in de gang, waar ze ook de meterkast en de fietsen van de bovenburen blokkeren. Een bewoner aan de Leliegracht zei ons dat hij de zijne ‘vooral heeft om naar te kijken’. Noord is intussen de stijger van het jaar. Elke nieuwe bakfiets op de pont is daar een vlag die zegt: wij wonen hier nu ook."
+    },
+    {
+      "tussenkop": "Wat zegt de gemeente over bakfietsen?"
+    },
+    {
+      "p": "De gemeente meet niets, maar regelt wel veel. Volgens de regels voor deelbakfietsen van dit jaar krijgt een gewone Amsterdammer zonder winstoogmerk hooguit één vergunning voor maximaal vijf deelbakfietsen. Bedrijven krijgen er minimaal vijftig en maximaal honderd. In Oud-Zuid wordt die vijf eerder als richtlijn gelezen voor een gemiddeld gezin."
+    },
+    {
+      "p": "Daarnaast wil Amsterdam de zware elektrische bakfiets van het fietspad naar de rijbaan sturen. Wethouder Melanie van der Horst wil daarvoor meer mogelijkheden van het Rijk. In Oud-Zuid wordt dat niet als straf gezien maar als promotie. Een proef met vier gemeentelijke bakfietsen om grofvuil mee weg te brengen stond bij vier van de zeven afvalpunten. Eén bakfiets werd gestolen. Toch wil de gemeente er meer. Het waren de enige bakfietsen in de stad die ooit iets anders vervoerden dan een kind met een rijstwafel."
+    },
+    {
+      "tussenkop": "En buiten de ring?"
+    },
+    {
+      "p": "We hebben ook in Amstelveen willen meten, maar onze turflijst kwam niet verder dan de A10. Volgens een collega die er familie heeft, staan daar om 08:20 vooral auto's voor de school. Die nemen weliswaar meer ruimte in, maar daar zit dan wel een stuur aan de goede kant. We geven Amstelveen daarom geen cijfer, maar een ‘n.v.t.’, wat daar volgens ons ook prima voelt."
+    },
+    {
+      "p": "Volgend jaar meten we weer. Staat jouw buurt er niet bij of klopt er iets niet aan onze telling? Mail het naar hallo@ringvrees.nl. We komen kijken, met de thermosfles."
+    }
+  ],
+  "index": {
+    "naam": "Bakfietsindex",
+    "nr": 1,
+    "eenheid": "bakfietsen per schoolhek om 08:20, gedeeld door de vrije stoeptegels",
+    "ranglijst": [
+      [
+        "Oud-Zuid",
+        "9,6"
+      ],
+      [
+        "De Pijp",
+        "8,7"
+      ],
+      [
+        "Watergraafsmeer",
+        "8,2"
+      ],
+      [
+        "Oud-West",
+        "7,9"
+      ],
+      [
+        "Westerpark",
+        "7,4"
+      ],
+      [
+        "Noord",
+        "6,8"
+      ],
+      [
+        "Centrum",
+        "2,1"
+      ]
     ]
-   }
-  },
-  {
-   "getal": "9,6",
-   "tekst": "scoort Oud-Zuid op de Bakfietsindex. Op één stoep aan de Johannes Verhulststraat telden we meer bakfietsen dan vrije tegels. Er stonden er een paar dubbel geparkeerd."
-  },
-  {
-   "p": "In Oud-Zuid is de bakfiets geen vervoermiddel meer. Het is een tweede woonkamer met een regentent erop. Wie hier om kwart over acht zonder bakfiets bij school aankomt, wordt niet raar aangekeken, maar wel heel vriendelijk gevraagd of alles goed gaat thuis. De Pijp volgt op ruime afstand. Daar wordt de bak opvallend vaak gedeeld door een kind en een hond. In de praktijk wint de hond."
-  },
-  {
-   "interview": {
-    "wie": "Floor V. (38)",
-    "waar": "Johannes Verhulststraat"
-   }
-  },
-  {
-   "p": "Floor V. heeft twee kinderen en sinds dit jaar ook twee bakfietsen. ‘De eerste was voor de kinderen. De tweede is eerlijk gezegd voor de eerste bakfiets, want die moest ergens staan als de andere in onderhoud was. Dat klinkt raar als je het zo zegt.’"
-  },
-  {
-   "p": "Toen we haar de uitslag lieten zien, was ze vooral opgelucht. ‘Ik dacht echt dat de Watergraafsmeer ons ging inhalen. Die mensen hebben tuinen. Daar kun je er gewoon drie kwijt.’ Ze kijkt even naar de stoep, waar haar buurman probeert te keren. ‘Negen komma zes is mooi, maar een tien is niet haalbaar. Dan moet je de stoep breder maken en daar is de gemeente nooit voor te porren.’"
-  },
-  {
-   "citaat": "De tweede bakfiets is eerlijk gezegd voor de eerste bakfiets.",
-   "door": "Floor V. (38), Johannes Verhulststraat"
-  },
-  {
-   "tussenkop": "Waarom Centrum laatste staat"
-  },
-  {
-   "p": "Centrum eindigt met 2,1 onderaan, maar dat ligt niet aan de wil. De grachtengordel wil heus een bakfiets. Er is alleen geen stoep. De bakfietsen die we in de binnenstad zagen, stonden in de gang, waar ze ook de meterkast en de fietsen van de bovenburen blokkeren. Een bewoner aan de Leliegracht zei ons dat hij de zijne ‘vooral heeft om naar te kijken’. Noord is intussen de stijger van het jaar. Elke nieuwe bakfiets op de pont is daar een vlag die zegt: wij wonen hier nu ook."
-  },
-  {
-   "tussenkop": "Wat zegt de gemeente over bakfietsen?"
-  },
-  {
-   "p": "De gemeente meet niets, maar regelt wel veel. Volgens de regels voor deelbakfietsen van dit jaar krijgt een gewone Amsterdammer zonder winstoogmerk hooguit één vergunning voor maximaal vijf deelbakfietsen. Bedrijven krijgen er minimaal vijftig en maximaal honderd. In Oud-Zuid wordt die vijf eerder als richtlijn gelezen voor een gemiddeld gezin."
-  },
-  {
-   "p": "Daarnaast wil Amsterdam de zware elektrische bakfiets van het fietspad naar de rijbaan sturen. Wethouder Melanie van der Horst wil daarvoor meer mogelijkheden van het Rijk. In Oud-Zuid wordt dat niet als straf gezien maar als promotie. Een proef met vier gemeentelijke bakfietsen om grofvuil mee weg te brengen stond bij vier van de zeven afvalpunten. Eén bakfiets werd gestolen. Toch wil de gemeente er meer. Het waren de enige bakfietsen in de stad die ooit iets anders vervoerden dan een kind met een rijstwafel."
-  },
-  {
-   "tussenkop": "En buiten de ring?"
-  },
-  {
-   "p": "We hebben ook in Amstelveen willen meten, maar onze turflijst kwam niet verder dan de A10. Volgens een collega die er familie heeft, staan daar om 08:20 vooral auto's voor de school. Die nemen weliswaar meer ruimte in, maar daar zit dan wel een stuur aan de goede kant. We geven Amstelveen daarom geen cijfer, maar een ‘n.v.t.’, wat daar volgens ons ook prima voelt."
-  },
-  {
-   "p": "Volgend jaar meten we weer. Staat jouw buurt er niet bij of klopt er iets niet aan onze telling? Mail het naar hallo@ringvrees.nl. We komen kijken, met de thermosfles."
   }
- ],
- "index": {
-  "naam": "Bakfietsindex",
-  "nr": 1,
-  "eenheid": "bakfietsen per schoolhek om 08:20, gedeeld door de vrije stoeptegels",
-  "ranglijst": [
-   [
-    "Oud-Zuid",
-    "9,6"
-   ],
-   [
-    "De Pijp",
-    "8,7"
-   ],
-   [
-    "Watergraafsmeer",
-    "8,2"
-   ],
-   [
-    "Oud-West",
-    "7,9"
-   ],
-   [
-    "Westerpark",
-    "7,4"
-   ],
-   [
-    "Noord",
-    "6,8"
-   ],
-   [
-    "Centrum",
-    "2,1"
-   ]
-  ]
- }
 }
