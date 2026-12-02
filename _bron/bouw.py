@@ -304,7 +304,8 @@ def blok(b):
         wie = f"<b>{esc(b['wie'])}:</b> " if b.get("wie") else ""
         return f"<p class='iv-a'>{wie}{b['antwoord']}</p>"
     if "beeld" in b:
-        return f"<figure><img src='{b['beeld']}' alt='{esc(b.get('alt', ''))}' loading='lazy'></figure>"
+        bijschrift = f"<figcaption>{esc(b['onderschrift'])}</figcaption>" if b.get("onderschrift") else ""
+        return f"<figure><img src='{b['beeld']}' alt='{esc(b.get('alt', ''))}' loading='lazy'>{bijschrift}</figure>"
     raise ValueError(f"onbekend blok: {b}")
 
 
