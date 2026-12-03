@@ -558,6 +558,28 @@ def telbureau(alle, vandaag):
     return ["/telbureau/"]
 
 
+def dubbele_kopfotos(alle):
+    """Twee artikelen met dezelfde (of bijna dezelfde) kopfoto mag niet: de bouw stopt met een FOUT.
+    Vergelijkt een kleine grijswaarde-afdruk (16x9) van elke kopfoto; tot 6 verschillende vakjes geldt als dezelfde foto."""
+    from PIL import Image
+    afdruk = {}
+    for a in alle:
+        p = ROOT / a["beeld"].lstrip("/")
+        if not p.exists():
+            continue
+        g = Image.open(p).convert("L").resize((16, 9))
+        px = list(g.get_flattened_data() if hasattr(g, "get_flattened_data") else g.getdata()); m = sum(px) / len(px)
+        afdruk[a["slug"]] = [x > m for x in px]
+    fout = []
+    s = sorted(afdruk)
+    for i in range(len(s)):
+        for j in range(i + 1, len(s)):
+            if sum(x != y for x, y in zip(afdruk[s[i]], afdruk[s[j]])) <= 6:
+                fout.append(f"FOUT: dubbele kopfoto: {s[i]} en {s[j]} gebruiken dezelfde foto. Kies voor het nieuwste artikel een andere foto (zie tools/gebruikte_fotos.txt).")
+    if fout:
+        print("\n".join(fout)); _sys.exit(1)
+
+
 def home(alle, vandaag):
     nieuws = [a for a in alle if a["type"] == "nieuws"]
     tijdloos = [a for a in alle if a["type"] == "tijdloos"]
@@ -838,6 +860,7 @@ def main():
         d = ROOT / "nieuws" / a["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(artikel_pagina(a, alle, vandaag), encoding="utf-8")
+    dubbele_kopfotos(alle)
     extra = rubrieken(alle, vandaag) + telbureau(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
     beelden = {url_van(a): [a["beeld"]] for a in alle}
     beelden["/"] = [a["beeld"] for a in alle[:10]]

@@ -1,27 +1,50 @@
 {
-  "slug": "2026-12-03-stadhuis-acht-cafes-een-horecazaak",
-  "datum": "2026-12-03",
-  "tijd": "08:00",
-  "type": "nieuws",
-  "rubriek": "Stad",
-  "titel": "Amsterdams stadhuis krijgt acht nieuwe horecazaken en telt ze voor het gemak als één",
-  "seo_titel": "Ondernemer vecht acht horecazaken in stadhuis aan",
-  "lede": "In het Amsterdamse stadhuis komen acht nieuwe horecazaken die in de vergunning samen als één locatie tellen. Een koffieondernemer van het Waterlooplein vecht dat aan. Binnen de ring noemen we dat geen horecaconcentratie maar efficiënt vergunnen.",
-  "beeld": "/img/artikelen/2026-12-03-stadhuis-acht-cafes-een-horecazaak.jpg",
-  "beeld_alt": "De Amstel met aan de overkant de witte gevel van het stadhuis en het Muziektheater, op de voorgrond geparkeerde auto's en fietsers langs de kade",
-  "beeld_bron": "Foto: Fons Heijnsbroek via Wikimedia Commons",
-  "doorstuur": "Stuur door naar die vriend die al een jaar wacht op een vergunning voor zijn koffietentje en nu hoort dat het stadhuis er acht voor de prijs van één heeft.",
-  "blokken": [
-    {"p": "Wie in Amsterdam een café wil openen, leert eerst tellen. Hoeveel zaken zitten er al in de straat? Hoeveel mogen er nog bij? Hoe lang duurt de vergunning? In het stadhuis aan het Waterlooplein blijkt tellen een stuk eenvoudiger te gaan."},
-    {"p": "Koffieondernemer Thijs Boon, eigenaar van Screaming Beans aan het Waterlooplein, procedeert tegen de komst van acht nieuwe horecazaken in Amstel 1, de nieuwe markthal in het stadhuis. Dat meldt Het Parool. Boon ontdekte dat de vergunning voor de verbouwing uit 2020 alle nieuwe zaken samen als één locatie telt. Volgens hem wordt zo een grens van twee nieuwe horecabedrijven omzeild. Hij maakte bezwaar. 'Ik dacht: ja jongens, dat kan toch niet zomaar?', zegt hij tegen de krant."},
-    {"getal": "8", "tekst": "nieuwe horecazaken in het stadhuis die op papier samen één zaak zijn. Zo telt een Amsterdamse huisjesmelker ook zijn bewoners."},
-    {"tussenkop": "Een markthal naar voorbeeld van Lissabon"},
-    {"p": "Amstel 1 was ruim tien jaar geleden een idee van oud-burgemeester Eberhard van der Laan. In de passage waar ook het Stadsloket zit, kwam ruimte voor 25 zaken van 20 tot 400 vierkante meter, met markthallen in Berlijn en Lissabon als voorbeeld. Er is plek voor een versmarkt en onder het stadhuis komt een evenementenlocatie. Een oude historische gymzaal onder het pand moest ervoor wijken."},
-    {"p": "Daarmee is het stadhuis de enige plek in de stad waar je in dezelfde gang een paspoort aanvraagt en een flat white bestelt. Binnen de ring is men vooral blij dat het wachten op een nieuw rijbewijs eindelijk een lunchkaart heeft."},
-    {"tussenkop": "Te laat om nog om te keren"},
-    {"p": "Boon heeft meer bezwaren. Volgens hem zijn de afspraken over het openblijven in de avond niet te handhaven. Ook zou de vrijdagmarkt bereid eten verkopen terwijl dat niet mag. Andere ondernemers en buurtbewoners klagen volgens de krant ook. Niet iedereen in Amstel 1 is blij met de procedure: sommige ondernemers die er al zitten vinden dat hij kleine zaken raakt die hun vergunning netjes hebben gekregen."},
-    {"p": "De gemeente zegt dat het te laat is om nog van koers te veranderen. Elke Amsterdamse ondernemer kent dat antwoord. Alleen hoort hij het meestal van de andere kant van het loket."},
-    {"p": "Het afval van de acht nieuwe zaken wordt in elk geval geen probleem van het stadhuis. Deze week besloot de gemeente al dat ze <a href=\"/nieuws/2026-12-02-gemeente-stopt-bedrijfsafval-ophalen/\">geen bedrijfsafval meer ophaalt</a>. De zaken mogen straks zelf een inzamelaar bellen. Volgens de vergunning hoeft dat maar één keer."},
-    {"p": "Het stadhuis heeft het vergunnen dus toch versneld. Alleen voor het eigen gebouw."}
-  ]
+ "slug": "2026-12-03-stadhuis-acht-cafes-een-horecazaak",
+ "datum": "2026-12-03",
+ "tijd": "08:00",
+ "type": "nieuws",
+ "rubriek": "Stad",
+ "titel": "Amsterdams stadhuis krijgt acht nieuwe horecazaken en telt ze voor het gemak als één",
+ "seo_titel": "Ondernemer vecht acht horecazaken in stadhuis aan",
+ "lede": "In het Amsterdamse stadhuis komen acht nieuwe horecazaken die in de vergunning samen als één locatie tellen. Een koffieondernemer van het Waterlooplein vecht dat aan. Binnen de ring noemen we dat geen horecaconcentratie maar efficiënt vergunnen.",
+ "beeld": "/img/artikelen/2026-12-03-stadhuis-acht-cafes-een-horecazaak.jpg",
+ "beeld_alt": "Het stadhuis en Nationale Opera & Ballet aan het Waterlooplein in Amsterdam, gezien vanaf de Blauwbrug, met voetgangers, geparkeerde fietsen en scooters op de voorgrond",
+ "beeld_bron": "Foto: Fons Heijnsbroek via Wikimedia Commons",
+ "doorstuur": "Stuur door naar die vriend die al een jaar wacht op een vergunning voor zijn koffietentje en nu hoort dat het stadhuis er acht voor de prijs van één heeft.",
+ "blokken": [
+  {
+   "p": "Wie in Amsterdam een café wil openen, leert eerst tellen. Hoeveel zaken zitten er al in de straat? Hoeveel mogen er nog bij? Hoe lang duurt de vergunning? In het stadhuis aan het Waterlooplein blijkt tellen een stuk eenvoudiger te gaan."
+  },
+  {
+   "p": "Koffieondernemer Thijs Boon, eigenaar van Screaming Beans aan het Waterlooplein, procedeert tegen de komst van acht nieuwe horecazaken in Amstel 1, de nieuwe markthal in het stadhuis. Dat meldt Het Parool. Boon ontdekte dat de vergunning voor de verbouwing uit 2020 alle nieuwe zaken samen als één locatie telt. Volgens hem wordt zo een grens van twee nieuwe horecabedrijven omzeild. Hij maakte bezwaar. 'Ik dacht: ja jongens, dat kan toch niet zomaar?', zegt hij tegen de krant."
+  },
+  {
+   "getal": "8",
+   "tekst": "nieuwe horecazaken in het stadhuis die op papier samen één zaak zijn. Zo telt een Amsterdamse huisjesmelker ook zijn bewoners."
+  },
+  {
+   "tussenkop": "Een markthal naar voorbeeld van Lissabon"
+  },
+  {
+   "p": "Amstel 1 was ruim tien jaar geleden een idee van oud-burgemeester Eberhard van der Laan. In de passage waar ook het Stadsloket zit, kwam ruimte voor 25 zaken van 20 tot 400 vierkante meter, met markthallen in Berlijn en Lissabon als voorbeeld. Er is plek voor een versmarkt en onder het stadhuis komt een evenementenlocatie. Een oude historische gymzaal onder het pand moest ervoor wijken."
+  },
+  {
+   "p": "Daarmee is het stadhuis de enige plek in de stad waar je in dezelfde gang een paspoort aanvraagt en een flat white bestelt. Binnen de ring is men vooral blij dat het wachten op een nieuw rijbewijs eindelijk een lunchkaart heeft."
+  },
+  {
+   "tussenkop": "Te laat om nog om te keren"
+  },
+  {
+   "p": "Boon heeft meer bezwaren. Volgens hem zijn de afspraken over het openblijven in de avond niet te handhaven. Ook zou de vrijdagmarkt bereid eten verkopen terwijl dat niet mag. Andere ondernemers en buurtbewoners klagen volgens de krant ook. Niet iedereen in Amstel 1 is blij met de procedure: sommige ondernemers die er al zitten vinden dat hij kleine zaken raakt die hun vergunning netjes hebben gekregen."
+  },
+  {
+   "p": "De gemeente zegt dat het te laat is om nog van koers te veranderen. Elke Amsterdamse ondernemer kent dat antwoord. Alleen hoort hij het meestal van de andere kant van het loket."
+  },
+  {
+   "p": "Het afval van de acht nieuwe zaken wordt in elk geval geen probleem van het stadhuis. Deze week besloot de gemeente al dat ze <a href=\"/nieuws/2026-12-02-gemeente-stopt-bedrijfsafval-ophalen/\">geen bedrijfsafval meer ophaalt</a>. De zaken mogen straks zelf een inzamelaar bellen. Volgens de vergunning hoeft dat maar één keer."
+  },
+  {
+   "p": "Het stadhuis heeft het vergunnen dus toch versneld. Alleen voor het eigen gebouw."
+  }
+ ]
 }
