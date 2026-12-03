@@ -1,10 +1,14 @@
 {
  "/": [
-  "310acad605d0",
+  "5c42ccb702c7",
   "2026-12-03"
  ],
  "/rubrieken/": [
-  "7bc2a24b53bd",
+  "4946e37852db",
+  "2026-12-03"
+ ],
+ "/rubriek/vastgoed/": [
+  "258e89ad8c26",
   "2026-12-03"
  ],
  "/rubriek/stad/": [
@@ -14,10 +18,6 @@
  "/rubriek/verkeer/": [
   "75ffb13b512e",
   "2026-12-02"
- ],
- "/rubriek/vastgoed/": [
-  "74184cb345a6",
-  "2026-12-01"
  ],
  "/rubriek/energie/": [
   "a3500d6a2858",
