@@ -1,10 +1,14 @@
 {
  "/": [
-  "3670c9dfb209",
+  "218a27515199",
   "2026-12-05"
  ],
  "/rubrieken/": [
-  "29955db5fc85",
+  "a27bd64ddcd6",
+  "2026-12-05"
+ ],
+ "/rubriek/cultuur/": [
+  "4de5ef80f276",
   "2026-12-05"
  ],
  "/rubriek/gids/": [
@@ -37,10 +41,6 @@
  ],
  "/rubriek/wallen/": [
   "50b11a40f0a5",
-  "2026-12-01"
- ],
- "/rubriek/cultuur/": [
-  "c87727b78240",
   "2026-12-01"
  ],
  "/rubriek/bijsluiter/": [
