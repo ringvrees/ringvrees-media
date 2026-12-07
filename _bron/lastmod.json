@@ -1,10 +1,14 @@
 {
  "/": [
-  "0191e7bc293c",
+  "bd9bd74a08db",
   "2026-12-07"
  ],
  "/rubrieken/": [
-  "a4cde4f4d852",
+  "7815d9237860",
+  "2026-12-07"
+ ],
+ "/rubriek/verkeer/": [
+  "ee2d28572a12",
   "2026-12-07"
  ],
  "/rubriek/stad/": [
@@ -22,10 +26,6 @@
  "/rubriek/gids/": [
   "90af4762e419",
   "2026-12-05"
- ],
- "/rubriek/verkeer/": [
-  "59c1ec623d47",
-  "2026-12-04"
  ],
  "/rubriek/vastgoed/": [
   "258e89ad8c26",

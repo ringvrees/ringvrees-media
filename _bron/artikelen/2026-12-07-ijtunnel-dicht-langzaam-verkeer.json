@@ -1,0 +1,35 @@
+{
+  "slug": "2026-12-07-ijtunnel-dicht-langzaam-verkeer",
+  "datum": "2026-12-07",
+  "tijd": "12:00",
+  "type": "nieuws",
+  "rubriek": "Verkeer",
+  "titel": "IJtunnel dicht omdat systeem voor langzaam verkeer kapot is, schade ontdekt in Amsterdams tempo",
+  "seo_titel": "IJtunnel dicht: systeem voor langzaam verkeer kapot",
+  "lede": "De IJtunnel is sinds vanochtend in beide richtingen dicht omdat het systeem dat langzaam rijdende voertuigen moet opmerken het niet doet. De schade zat er vermoedelijk al sinds 20 november in. Zeventien dagen om iets traags op te merken heet in deze stad geen vertraging maar een levertijd.",
+  "beeld": "/img/artikelen/2026-12-07-ijtunnel-dicht-langzaam-verkeer.jpg",
+  "beeld_alt": "Uitzicht over het Oosterdok met woonboten aan de steigers, met erachter de weg en het groene dak bij de toegang tot de IJtunnel",
+  "beeld_bron": "Foto: Fons Heijnsbroek via Wikimedia Commons",
+  "doorstuur": "Stuur door naar die collega uit Noord die elke ochtend zegt dat hij er met de auto in tien minuten is.",
+  "blokken": [
+    {"p": "Wie vanochtend met de auto vanuit de binnenstad naar Noord wilde, kwam niet verder dan de afsluiting. De IJtunnel is in beide richtingen dicht, meldt NH Nieuws. Het systeem dat langzaam rijdende voertuigen in de tunnel moet opmerken, werkt niet. Omdat het belangrijk is voor de veiligheid, mag er niemand door tot het gerepareerd is. Hoelang dat duurt, is nog onduidelijk."},
+    {"tussenkop": "Waarom is de IJtunnel dicht?"},
+    {"p": "Afgelopen nacht werd er in de tunnel gewerkt tijdens het gewone onderhoud, dat ongeveer elke twee weken plaatsvindt. Daarbij bleek het systeem voor langzaam verkeer stuk. Volgens de gemeente is de schade waarschijnlijk al op 20 november ontstaan. Bij werkzaamheden aan de Dijksgracht in Oost, waar de bedieningsruimte van de tunnel zit, werd toen een elektriciteitskabel geraakt. De spanningspiek die volgde beschadigde de installaties flink. De tunnel was daarna <a href=\"/nieuws/2026-11-21-ijtunnel-dicht-noord-buitenland/\">twee dagen dicht</a>."},
+    {"getal": "17", "tekst": "dagen zat de schade in het systeem dat traag verkeer moet opmerken, voordat iemand het opmerkte"},
+    {"p": "Een systeem dat traagheid moet zien, had dus zelf zeventien dagen nodig voordat iemand zag dat het kapot was. Dat is ongeveer de tijd die een gemelde kapotte lantaarnpaal in je straat nodig heeft om op een lijst te komen. Die lantaarnpaal hoeft dan ook geen auto's in de gaten te houden."},
+    {"tussenkop": "Hoe vaak was de IJtunnel dit jaar dicht?"},
+    {"p": "Wie in Noord woont kent het antwoord: vaak. Een greep uit de meldingen van dit jaar."},
+    {"tabel": {"kop": ["Datum", "Wat er niet werkte"], "rijen": [
+      ["18 februari", "De omroepinstallatie (alleen de oostbuis dicht)"],
+      ["5 mei", "Het camerasysteem"],
+      ["19 juni", "Niets: spoedwerk aan de verouderde bediening"],
+      ["23 juni", "Weer de omroepinstallatie"],
+      ["20 november", "Een geraakte stroomkabel, twee dagen dicht"],
+      ["7 december", "Het systeem voor langzaam verkeer"]
+    ]}},
+    {"p": "In juni noemde de gemeente de bediening van de IJtunnel zo verouderd dat die bij storingen niet meer te repareren was. Daarom ging de tunnel die vrijdag bijna de hele dag dicht om de bediening met spoed te vervangen. Sindsdien ging hij nog minstens drie keer dicht. De gemeente kijkt bij elke storing goed wat er mis is, vermoedelijk tot er niets meer over is om te vervangen."},
+    {"tussenkop": "Hoe kom je nu naar Noord?"},
+    {"p": "Automobilisten moeten omrijden via de Coentunnel of de Zeeburgertunnel. Voor fietsers verandert er niets. Die mochten de IJtunnel nooit in en staan zoals altijd bij <a href=\"/nieuws/de-pont-naar-noord-amsterdam/\">de pont</a> te wachten."},
+    {"p": "Zeker is alleen dat er over twee weken weer nachtelijk onderhoud is. Dan wordt er gekeken wat het volgende is dat niet werkt. Langzaam verkeer was er vandaag in elk geval niet in de IJtunnel. Er was helemaal geen verkeer."}
+  ]
+}
