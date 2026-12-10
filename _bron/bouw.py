@@ -32,6 +32,9 @@ Elk artikel is één JSON-bestand in _bron/artikelen/ met deze velden:
   bron        alleen bij eigen onderzoek of exclusief nieuws van één medium (zoals "Via @..." in de caption):
               naam van het medium, bv. "AT5". Toont onderaan "Bron: AT5". Bij algemeen nieuws weglaten.
   bron_url    optioneel, link naar het bronartikel
+  bronnen     optioneel, lijst [{"naam": "menukaarten via menunu.nl", "url": "https://menunu.nl/amsterdam/koffie"}]:
+              één kleine regel "Bronnen: ..." onderaan het artikel. Voor Telbureau-data: noem de bron HIER,
+              niet droog in de tekst of in de eenheid (eigenaar, 10 dec: de grap van de thermosfles blijft heel).
   ingepland   optioneel true: het artikel staat klaar maar is nog NIET zichtbaar (geen pagina, niet op de
               homepagina, niet in sitemap of feed). De ronde van datum+tijd haalt het veld weg en bouwt.
               Zie tools/regie.md in de werkplaats.
@@ -427,7 +430,11 @@ def artikel_pagina(a, alle, vandaag):
         {"@type": "ListItem", "position": 3, "name": a["titel"]}]}
     extra = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n<script type="application/ld+json">{json.dumps(kruimel, ensure_ascii=False)}</script>'
     bron = ""
-    if a.get("bron"):
+    if a.get("bronnen"):  # lijst van {"naam": ..., "url": ...}: één rustige regel onderaan, zodat de tekst zelf de grap houdt
+        delen = [f"<a href='{esc(x['url'])}'>{esc(x['naam'])}</a>" if x.get("url") else esc(x["naam"]) for x in a["bronnen"]]
+        lijst = delen[0] if len(delen) == 1 else ", ".join(delen[:-1]) + " en " + delen[-1]
+        bron = f"<p class='src'>Bronnen: {lijst}.</p>"
+    elif a.get("bron"):
         b = f"<a href='{a['bron_url']}'>{esc(a['bron'])}</a>" if a.get("bron_url") else esc(a["bron"])
         bron = f"<p class='src'>Bron: {b}</p>"
     ig = ""

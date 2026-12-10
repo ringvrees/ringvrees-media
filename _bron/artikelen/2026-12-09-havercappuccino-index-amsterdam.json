@@ -17,7 +17,7 @@
       "p": "Een havercappuccino is binnen de ring geen drankje meer. Het is een maatstaf. Wie wil weten hoe een buurt ervoor staat, hoeft geen WOZ-waarde op te zoeken: kijk wat er op het krijtbord naast het woord ‘oat’ staat. Daarom deed het Ringvrees Telbureau na <a href=\"/nieuws/2026-12-02-bakfietsindex-amsterdam/\">de Bakfietsindex van vorige week</a> deze week wat niemand anders doet. We lazen menukaarten."
     },
     {
-      "p": "Heel veel menukaarten. We namen elke zaak binnen de ring die een gewone cappuccino op de kaart heeft staan en waarvan de kaart dit najaar online is gezet via menukaartensite menunu.nl. Dat waren er 263: koffiebars, lunchrooms, cafés, restaurants en een paar hotels. Per zaak telde de kleinste gewone cappuccino. Per buurt namen we de middelste prijs, zodat één hotelbar de hele buurt niet duurder maakt dan hij is. De buurt bepaalden we met de officiële wijkgrenzen van de gemeente."
+      "p": "Heel veel menukaarten. Het Telbureau schroefde de thermosfles open en las er 263: van elke zaak binnen de ring met een gewone cappuccino op de kaart. Koffiebars, lunchrooms, cafés, restaurants en een paar hotels. Per zaak telde de kleinste gewone cappuccino. Per buurt turfden we de middelste prijs, zodat één hotelbar de hele buurt niet duurder maakt dan hij is."
     },
     {
       "tussenkop": "Wat kost een cappuccino per buurt in Amsterdam?"
@@ -130,7 +130,7 @@
   "index": {
     "naam": "Havercappuccino-index",
     "nr": 2,
-    "eenheid": "middelste prijs van een gewone cappuccino per buurt, uit 263 menukaarten binnen de ring (menunu.nl, oktober tot december 2026)",
+    "eenheid": "wat een gewone cappuccino middenin kost, per buurt, gelezen op 263 menukaarten met de thermosfles binnen handbereik",
     "ranglijst": [
       [
         "De Pijp",
@@ -161,5 +161,19 @@
         "€ 3,75"
       ]
     ]
-  }
+  },
+  "bronnen": [
+    {
+      "naam": "menukaarten via menunu.nl",
+      "url": "https://menunu.nl/amsterdam/koffie"
+    },
+    {
+      "naam": "wijkgrenzen van de gemeente Amsterdam",
+      "url": "https://api.data.amsterdam.nl/v1/gebieden/wijken/"
+    },
+    {
+      "naam": "koffieprijzen in Nederland van Roamler",
+      "url": "https://www.roamler.com/how-coffee-prices-vary-across-the-netherlands/"
+    }
+  ]
 }

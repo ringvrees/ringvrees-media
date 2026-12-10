@@ -70,7 +70,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px}
 .share{display:flex;gap:12px;align-items:center;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:18px 0;margin:34px 0}
 .share b{font:700 16px/1.4 Inter;margin-right:auto;flex-basis:100%}
 .share a{border:2px solid var(--ink);padding:9px 14px;font:700 14px Inter;white-space:nowrap}
-.src{font:500 13px Inter;color:var(--mute)}
+.src,.body p.src{font:500 14px/1.5 Inter;color:var(--mute)}
 
 @media (max-width:820px){
   .hero{grid-template-columns:1fr;gap:20px;padding-top:24px}
@@ -364,12 +364,12 @@ html{scroll-padding-top:34px}
 .tb-rapport h2{font-size:36px;margin:10px 0 10px}
 .tb-eenheid{font:500 15px/1.5 Inter;color:var(--mute);margin-bottom:18px}
 .tb-balken{list-style:none}
-.tb-balken li{display:grid;grid-template-columns:26px 150px 1fr 54px;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font:700 15px Inter}
+.tb-balken li{display:grid;grid-template-columns:26px 150px 1fr max-content;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font:700 15px Inter}
 .tb-pl{color:var(--mute);font:800 13px Inter}
 .tb-bar{height:16px;background:rgba(17,16,18,.06)}
 .tb-bar i{display:block;height:100%;background:var(--ink)}
 .tb-balken .win .tb-bar i{background:var(--red)}
-.tb-c{font-size:26px;text-align:right;font-weight:400}
+.tb-c{font-size:26px;text-align:right;font-weight:400;white-space:nowrap}
 .tb-balken .win .tb-c{color:var(--red)}
 .tb-lees{display:inline-block;margin-top:20px;font:800 14px Inter;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid var(--red);padding-bottom:4px}
 .tb-leeg{font-size:34px;max-width:760px}
@@ -425,7 +425,7 @@ html{scroll-padding-top:34px}
 .tb-mee{grid-template-columns:1fr;padding:28px 24px}
 .tb-mee h2{font-size:32px}
 .tb-werk .tb-regel{font-size:24px}
-.tb-balken li{grid-template-columns:22px 118px 1fr 46px}
+.tb-balken li{grid-template-columns:22px 104px 1fr max-content}
 }
 @media (max-width:520px){.tb-werk-in{grid-template-columns:1fr}.tb-kop h1{font-size:48px}}
 .tb-balken li:last-child{border-bottom:none}
