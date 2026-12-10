@@ -482,13 +482,14 @@ def telbureau(alle, vandaag):
     cfg = json.loads((ROOT / "_bron" / "telbureau.json").read_text(encoding="utf-8"))
     komend = [k for k in cfg["kalender"] if k["naam"] not in namen and k["datum"] >= vandaag.isoformat()]
     buurten = {b for a in ix for b, _ in a["index"].get("ranglijst", [])}
-    getal = lambda x: float(str(x).replace(",", "."))
+    getal = lambda x: float(re.sub(r"[^0-9,.]", "", str(x)).replace(",", "."))
 
     def balken(a, n=7):
         rl = a["index"].get("ranglijst", [])[:n]
+        top = max((getal(c) for _, c in rl), default=1) or 1  # balk = waarde gedeeld door de hoogste (eenheid mag € of cijfer zijn)
         return "<ol class='tb-balken'>" + "".join(
             f"<li{' class=win' if i == 0 else ''}><span class='tb-pl'>{i + 1}</span><span class='tb-bu'>{esc(b)}</span>"
-            f"<span class='tb-bar'><i style='width:{getal(c) * 10:.0f}%'></i></span><span class='tb-c h'>{esc(c)}</span></li>"
+            f"<span class='tb-bar'><i style='width:{getal(c) / top * 100:.0f}%'></i></span><span class='tb-c h'>{esc(c)}</span></li>"
             for i, (b, c) in enumerate(rl)) + "</ol>"
 
     def datum_kort(d):
