@@ -252,7 +252,7 @@ WEER = """<div class="weer" id="weer" hidden><a class="wrap weer-in" href="/weer
   <span class="weer-ic" id="weerIc"></span>
   <div class="weer-kol"><span class="weer-k">Binnen de ring</span><span class="weer-t" id="weerT"></span><span class="weer-c" id="weerC"></span></div>
   <div class="weer-kol weer-uit"><span class="weer-k">Buiten de ring</span><span class="weer-t">—</span><span class="weer-c" id="weerU"></span></div>
-  <span class="weer-meer">Komende dagen →</span>
+  <span class="weer-meer">Komende dagen</span>
 </a></div>
 <script>(function(){
 var I={zon:'<circle cx="16" cy="16" r="6"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.8 6.8l2.8 2.8M22.4 22.4l2.8 2.8M6.8 25.2l2.8-2.8M22.4 9.6l2.8-2.8"/>',maan:'<path d="M22 20.5A9 9 0 0 1 11.5 8a9.5 9.5 0 1 0 10.5 12.5z"/>',zonwolk:'<circle cx="12" cy="11" r="4.5"/><path d="M12 2.5v2.2M3 11h2.2M5.6 4.6l1.6 1.6M18.4 4.6l-1.6 1.6M5.6 17.4l1.6-1.6"/><path fill="#F3EDE3" d="M12 27h11a4.6 4.6 0 0 0 0-9.2 6.4 6.4 0 0 0-12.3 1.5A3.9 3.9 0 0 0 12 27z"/>',maanwolk:'<path d="M16.5 13A6.5 6.5 0 0 1 8.8 4.2a7 7 0 1 0 7.7 8.8z"/><path fill="#F3EDE3" d="M12 27h11a4.6 4.6 0 0 0 0-9.2 6.4 6.4 0 0 0-12.3 1.5A3.9 3.9 0 0 0 12 27z"/>',wolk:'<path d="M9 24h14a5 5 0 0 0 0-10 7 7 0 0 0-13.5 1.5A4.3 4.3 0 0 0 9 24z"/>',motregen:'<path d="M9 19h14a5 5 0 0 0 0-10 7 7 0 0 0-13.5 1.5A4.3 4.3 0 0 0 9 19z"/><path d="M11.5 23.5l-.6 1.6M16.5 23.5l-.6 1.6M21.5 23.5l-.6 1.6M14 27.5l-.5 1.2M19 27.5l-.5 1.2"/>',regen:'<path d="M9 19h14a5 5 0 0 0 0-10 7 7 0 0 0-13.5 1.5A4.3 4.3 0 0 0 9 19z"/><path d="M11 23l-1.5 4M16 23l-1.5 4M21 23l-1.5 4"/>',bui:'<circle cx="11" cy="9.5" r="4"/><path d="M11 2v2M3.5 9.5h2M5.7 4.2l1.4 1.4M16.3 4.2l-1.4 1.4"/><path fill="#F3EDE3" d="M11 22h12a4.6 4.6 0 0 0 0-9.2 6.4 6.4 0 0 0-12.3 1.5A3.9 3.9 0 0 0 11 22z"/><path d="M13 25l-1.2 3M18 25l-1.2 3M23 25l-1.2 3"/>',mist:'<path d="M5 12h22M8 17h19M5 22h22M9 27h15"/>',sneeuw:'<path d="M9 19h14a5 5 0 0 0 0-10 7 7 0 0 0-13.5 1.5A4.3 4.3 0 0 0 9 19z"/><path d="M11 24v.1M16 26v.1M21 24v.1M13.5 28.5v.1M18.5 28.5v.1"/>',onweer:'<path d="M9 18h14a5 5 0 0 0 0-10 7 7 0 0 0-13.5 1.5A4.3 4.3 0 0 0 9 18z"/><path d="M17 20l-3 5h4l-3 5"/>',wind:'<path d="M4 12h14a3.5 3.5 0 1 0-3.5-3.5M4 17h20a3.5 3.5 0 1 1-3.5 3.5M4 22h9"/>'};
@@ -268,7 +268,7 @@ document.getElementById("weerT").textContent=Math.round(c.temperature_2m)+"°";d
 def band(tekst):
     return f"""<section class="band"><div class="wrap">
   <div class="h">{tekst}</div>
-  <a href="{IG}">Volg @ringvrees →</a>
+  <a href="{IG}">Volg @ringvrees<span class="pijl">&nbsp;→</span></a>
 </div></section>"""
 
 
@@ -292,8 +292,9 @@ def blok(b):
     if "tabel" in b:
         t = b["tabel"]
         k = "".join(f"<th>{esc(x)}</th>" for x in t["kop"])
-        r = "".join("<tr>" + "".join(f"<td>{esc(x)}</td>" for x in rij) + "</tr>" for rij in t["rijen"])
-        return f"<div class='tabelwrap'><table><thead><tr>{k}</tr></thead><tbody>{r}</tbody></table></div>"
+        r = "".join("<tr>" + "".join(f"<td data-label='{esc(t['kop'][i]) if i < len(t['kop']) else ''}'>{esc(x)}</td>" for i, x in enumerate(rij)) + "</tr>" for rij in t["rijen"])
+        breed = " class='breed'" if len(t["kop"]) >= 4 else ""
+        return f"<div class='tabelwrap'><table{breed}><thead><tr>{k}</tr></thead><tbody>{r}</tbody></table></div>"
     if "interview" in b:
         iv = b["interview"]
         return (f"<div class='iv-kop'><span class='kick'>Interview</span><h2 class='h'>{esc(iv['wie'])}</h2>"
@@ -380,7 +381,7 @@ if('IntersectionObserver'in window){var o=new IntersectionObserver(function(e){i
 
 DEF = ('<aside class="def"><b>ringvrees</b> <i>(de; v.)</i> de aanhoudende angst om de Amsterdamse ring A10 te verlaten. '
        'Komt vooral voor bij mensen die alles wat ze nodig hebben op fietsafstand hebben. '
-       '<a href="/nieuws/symptomen-van-ringvrees/">Wat is ringvrees? Herken de symptomen →</a></aside>')
+       '<a href="/nieuws/symptomen-van-ringvrees/">Wat is ringvrees? Herken de symptomen</a></aside>')
 
 
 def google_titel(titel):
@@ -462,7 +463,7 @@ def tb_badge(a):
     if not ix:
         return ""
     return (f"<a class='tb-badge' href='/telbureau/'><span class='tb-b-merk'>Het Ringvrees Telbureau</span>"
-            f"<b>Meting nr. {ix['nr']:02d}</b><span class='tb-b-uit'>Volkomen onwetenschappelijk · alle indexen →</span></a>")
+            f"<b>Meting nr. {ix['nr']:02d}</b><span class='tb-b-uit'>Volkomen onwetenschappelijk · alle indexen</span></a>")
 
 
 TB_ICONEN = {
@@ -507,7 +508,7 @@ def telbureau(alle, vandaag):
       <a href="{url_van(a)}"><h2 class="h">{esc(a['titel'])}</h2></a>
       <p class="tb-eenheid">Eenheid: {esc(r['eenheid'])}</p>
       {balken(a)}
-      <a class="tb-lees" href="{url_van(a)}">Lees het meetrapport →</a>
+      <a class="tb-lees" href="{url_van(a)}">Lees het meetrapport</a>
     </div>
   </div>
 </section>""")
@@ -580,6 +581,17 @@ def dubbele_kopfotos(alle):
         print("\n".join(fout)); _sys.exit(1)
 
 
+def archief(alle, vandaag):
+    """/archief/: alle nieuwsberichten per dag, zodat de homepage alleen de laatste week toont."""
+    nieuws = [a for a in alle if a["type"] == "nieuws"]
+    html = (kop("Alle artikelen | Ringvrees", "Alle satirische nieuwsberichten van Ringvrees over Amsterdam, per dag.", "/archief/")
+            + balk(vandaag) + "<main class='wrap'><div class='sec'><h1 class='h'>Alle artikelen</h1><span class='meta'>Per dag, het nieuwste eerst</span></div>"
+            + eerder(nieuws) + "</main>" + band("Liever ook nooit de ring uit?<br>Volg het nieuws waar je het al leest.") + VOET)
+    d = ROOT / "archief"; d.mkdir(exist_ok=True)
+    (d / "index.html").write_text(html, encoding="utf-8")
+    return ["/archief/"]
+
+
 def home(alle, vandaag):
     nieuws = [a for a in alle if a["type"] == "nieuws"]
     tijdloos = [a for a in alle if a["type"] == "tijdloos"]
@@ -597,7 +609,12 @@ def home(alle, vandaag):
         delen.append("<div class='alleen-breed'><div class='grid kop3' id='nieuws'>"
                      + "".join(kaart(a, kort=True) for a in nieuws[1:4]) + "</div></div>")
         # mobiel: alles na het hoofdartikel in de lijst; op desktop staan de eerste drie al als kaart
-        delen.append(eerder(nieuws[1:], dubbel=3))
+        grens = (vandaag - datetime.timedelta(days=6)).isoformat()
+        recent = [a for a in nieuws[1:] if a["datum"] >= grens]
+        delen.append(eerder(recent, dubbel=3))
+        ouder = len(nieuws) - 1 - len(recent)
+        if ouder > 0:
+            delen.append(f"<p class='naar-archief'><a href='/archief/'>Al het eerdere nieuws van binnen de ring</a></p>")
     if tijdloos:
         delen.append("<div class='sec' id='handboek'><h2 class='h'>Handboek</h2><span class='meta'>Alles wat je moet weten binnen de A10</span></div><div class='grid'>"
                      + "".join(kaart(a) for a in tijdloos) + "</div>")
@@ -861,7 +878,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(artikel_pagina(a, alle, vandaag), encoding="utf-8")
     dubbele_kopfotos(alle)
-    extra = rubrieken(alle, vandaag) + telbureau(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
+    extra = archief(alle, vandaag) + rubrieken(alle, vandaag) + telbureau(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
     beelden = {url_van(a): [a["beeld"]] for a in alle}
     beelden["/"] = [a["beeld"] for a in alle[:10]]
     pagina_404(vandaag)

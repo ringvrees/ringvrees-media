@@ -9,7 +9,7 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#E1251B",
+  "background_color": "#D02119",
   "theme_color": "#111012",
   "categories": ["news", "entertainment"],
   "icons": [

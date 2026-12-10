@@ -19,7 +19,7 @@ def _html(a):
 .paneel{{position:absolute;left:0;top:0;width:680px;height:630px;background:#F2ECE1;padding:48px 56px;display:flex;flex-direction:column;justify-content:space-between;color:#111012}}
 .paneel::after{{content:"";position:absolute;right:-1px;top:0;bottom:0;width:6px;background:#111012}}
 .logo{{font:900 22px Int;letter-spacing:.22em}}
-.kick{{display:inline-block;background:#E1251B;color:#fff;font:900 18px Int;letter-spacing:.16em;padding:7px 12px;text-transform:uppercase}}
+.kick{{display:inline-block;background:#D02119;color:#fff;font:900 18px Int;letter-spacing:.16em;padding:7px 12px;text-transform:uppercase}}
 h1{{font:400 54px/1.04 DMS;text-wrap:balance;margin-top:20px}}.voet{{font:600 17px Int;color:#6d665c;letter-spacing:.04em}}
 </style></head><body><img class=foto style="{passend}" src="{foto.as_uri()}"><div class=paneel><div class=logo>RINGVREES</div>
 <div id=midden><span class=kick>{e(a['rubriek'])}</span><h1 id=kop>{e(a['titel'])}</h1></div>

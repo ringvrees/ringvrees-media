@@ -5,7 +5,7 @@
    Geen cookies, geen tracking: alles blijft op het toestel van de lezer.
    Pushmeldingen: OneSignal draait mee in deze service worker (alleen gebruikt in de app op een telefoon). */
 try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (fout) { /* zonder OneSignal blijft offline lezen werken */ }
-const VERSIE = "rv-3";
+const VERSIE = "rv-4";
 const PAGINAS = VERSIE + "-paginas";
 const STATISCH = VERSIE + "-statisch";
 const BEELD = VERSIE + "-beeld";
