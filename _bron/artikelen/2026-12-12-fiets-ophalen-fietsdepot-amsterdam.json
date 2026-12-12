@@ -1,0 +1,85 @@
+{
+ "slug": "2026-12-12-fiets-ophalen-fietsdepot-amsterdam",
+ "datum": "2026-12-12",
+ "tijd": "11:00",
+ "type": "tijdloos",
+ "rubriek": "Gids",
+ "titel": "Hoe haal je je fiets terug bij het Fietsdepot in Amsterdam? Een gids voor wie de ring uit durft",
+ "seo_titel": "Fietsdepot Amsterdam: fiets terughalen",
+ "seo_beschrijving": "Fiets weggehaald in Amsterdam? Zo vind je hem terug: online zoeken, adres en openingstijden van het Fietsdepot, wat het kost en wat je meeneemt.",
+ "lede": "Is je fiets weg en heb je geen slot op de stoep gevonden, dan staat hij waarschijnlijk in het Fietsdepot aan de Bornhout. Het is de enige keer dat de gemeente je fiets de ring uit brengt zonder dat je erom vroeg.",
+ "beeld": "/img/artikelen/2026-12-12-fiets-ophalen-fietsdepot-amsterdam.jpg",
+ "beeld_alt": "Besneeuwde fietsen tegen een brugleuning aan een Amsterdamse gracht in de avond, met verlichte grachtenpanden en een fietser in beweging",
+ "beeld_bron": "Foto: redcharlie via Unsplash",
+ "doorstuur": "Stuur door naar die vriend die zijn fiets 'heel even' voor het station zette, in oktober",
+ "blokken": [
+  {
+   "p": "Je loopt naar buiten en het hek is leeg. Geen slot op de stoep, geen doorgeknipte ketting. Alleen een stukje straat waar gisteren nog je fiets stond. Voor je aangifte doet of een nieuwe koopt, is er een grote kans dat de gemeente hem heeft meegenomen. Zo krijg je hem terug."
+  },
+  {
+   "tussenkop": "Waarom haalt de gemeente Amsterdam fietsen weg?"
+  },
+  {
+   "p": "Handhavers nemen fietsen mee die staan waar het niet mag, die te lang in een gemeentelijke stalling staan of die er zo verwaarloosd bij staan dat ze als weesfiets gelden. Wrakken gaan zonder waarschuwing direct weg. Het gaat om grote aantallen: in 2023 kwamen er volgens de gemeente zo'n 70.000 fietsen binnen in het depot, tegen 63.000 een jaar eerder."
+  },
+  {
+   "tussenkop": "Hoe weet je of je fiets in het Fietsdepot staat?"
+  },
+  {
+   "p": "Zoek op <a href='https://www.verlorenofgevonden.nl' rel='noopener'>verlorenofgevonden.nl</a> op merk, kleur en type. Het kan een paar werkdagen duren voor een weggehaalde fiets online staat, dus staat hij er vandaag niet tussen, kijk morgen nog eens. Het helpt als je je framenummer weet. Dat weet niemand, maar het helpt wel."
+  },
+  {
+   "tussenkop": "Waar is het Fietsdepot in Amsterdam en wanneer is het open?"
+  },
+  {
+   "p": "Het Fietsdepot zit aan de Bornhout 8 in het Westelijk Havengebied, een paar kilometer voorbij station Sloterdijk. Dat is buiten de A10. Wie aan <a href='/nieuws/symptomen-van-ringvrees/'>ringvrees</a> lijdt, staat eerst voor een moeilijk besluit. Hoeveel is die fiets je eigenlijk waard?"
+  },
+  {
+   "lijst": [
+    "Maandag tot en met vrijdag: 12.00 tot 16.30 uur",
+    "Zaterdag: 9.00 tot 12.30 uur (na 11.00 uur kan het een uur wachten zijn)",
+    "Zondag: dicht",
+    "Op feestdagen dicht of korter open"
+   ],
+   "vinkjes": false
+  },
+  {
+   "p": "Een afspraak is niet nodig. Het depot is daarmee de enige plek in deze stad waar je zonder inschrijving of loting naar binnen mag."
+  },
+  {
+   "tussenkop": "Wat kost het om je fiets op te halen bij het Fietsdepot?"
+  },
+  {
+   "tabel": {
+    "kop": ["", "Kosten"],
+    "rijen": [
+     ["Zelf ophalen", "26 euro"],
+     ["Laten bezorgen (via 14 020)", "46 euro"],
+     ["Extra als hij uit een gemeentelijke stalling kwam", "35 euro"]
+    ]
+   }
+  },
+  {
+   "p": "Haal je een fiets op die uit een stalling is weggehaald, dan ben je samen 61 euro kwijt. Ongeveer wat die fiets op Marktplaats nog opbrengt. Wie in Amsterdam woont kent het principe: je betaalt de volle prijs om terug te krijgen wat al van jou was."
+  },
+  {
+   "tussenkop": "Wat moet je meenemen naar het Fietsdepot?"
+  },
+  {
+   "p": "Neem een geldig identiteitsbewijs mee, je fietssleutel en een pinpas of creditcard. Bewijs dat de fiets van jou is helpt ook, zoals een aankoopbon of het framenummer. Contant betalen kan niet. Europa wil dat <a href='/nieuws/2026-12-10-europa-verplicht-contant-geld-amsterdam-pin-only/'>winkels weer contant geld aannemen</a>, maar het depot ligt zo ver buiten de ring dat dat nieuws er nog niet is aangekomen."
+  },
+  {
+   "tussenkop": "Hoe lang bewaart het Fietsdepot je fiets?"
+  },
+  {
+   "p": "Vier weken. Een verwaarloosde fiets twee weken. Daarna mag de gemeente hem verkopen, weggeven of laten vernietigen. Fietsen die nog goed zijn gaan vaak naar maatschappelijke projecten. Volgens de gemeente haalt minder dan 30 procent van de eigenaren hun fiets ooit op. Binnen de ring noemen we dat geen verlies maar een verhuizing naar de buitenwijk."
+  },
+  {
+   "p": "De tijden en tarieven kunnen veranderen, dus check vlak voor je gaat de site van de gemeente of bel 14 020. Nog één advies. Ga bij een vriend achterop. Terug fietsen jullie naast elkaar, voor het eerst in weken."
+  }
+ ],
+ "bronnen": [
+  {"naam": "Gemeente Amsterdam, Bike City: aantallen Fietsdepot", "url": "https://bikecity.amsterdam.nl/en/tens-of-thousands-of-incorrectly-parked-bicycles-in-amsterdams-fietsdepot/"},
+  {"naam": "Gemeente Amsterdam: fiets ophalen bij het Fietsdepot", "url": "https://www.amsterdam.nl/verkeer-vervoer/fiets/fiets-ophalen-fietsdepot/"}
+ ]
+}
