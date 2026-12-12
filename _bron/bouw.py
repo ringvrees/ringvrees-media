@@ -350,7 +350,9 @@ def img(a, sizes, attrs):
     # ?v=<inhoudshash>: verandert alleen als de foto verandert, zodat de app een vervangen foto niet uit zijn opslag blijft tonen
     bron = ROOT / a['beeld'].lstrip("/")
     h = hashlib.md5(bron.read_bytes()).hexdigest()[:8] if bron.exists() else "0"
-    tag = f"<img src=\"{a['beeld']}?v={h}\" alt=\"{esc(a['beeld_alt'])}\" width=\"1600\" height=\"900\" {attrs}>"
+    fx, fy = (a.get("beeld_focus") or [0.5, 0.5])
+    pos = f' style="object-position:{fx*100:.0f}% {fy*100:.0f}%"' if a.get("beeld_focus") else ""
+    tag = f"<img src=\"{a['beeld']}?v={h}\" alt=\"{esc(a['beeld_alt'])}\" width=\"1600\" height=\"900\"{pos} {attrs}>"
     if not v.exists():
         return tag
     b = f"/img/artikelen/v/{a['slug']}"
@@ -417,8 +419,8 @@ def artikel_pagina(a, alle, vandaag):
     url = url_van(a)
     tijd = a.get("tijd") or "12:00"
     pub = datetime.datetime.fromisoformat(f"{a['datum']}T{tijd}").replace(tzinfo=ZoneInfo("Europe/Amsterdam")).isoformat()
-    ld = {"@context": "https://schema.org", "@type": ["NewsArticle", "SatiricalArticle"], "headline": a["titel"][:110],
-          "description": a["lede"], "image": [SITE + a["beeld"]] + [SITE + f"/img/artikelen/r/{a['slug']}-{r}.jpg" for r in ("4x3", "1x1") if (ROOT / "img" / "artikelen" / "r" / f"{a['slug']}-{r}.jpg").exists()], "datePublished": pub, "dateModified": (a.get("bijgewerkt") + "T12:00:00+01:00") if a.get("bijgewerkt") else pub,
+    ld = {"@context": "https://schema.org", "@type": ["NewsArticle", "SatiricalArticle"], "headline": (a["titel"] if len(a["titel"]) <= 110 else a["titel"][:110].rsplit(" ", 1)[0]),
+          "description": a["lede"], "image": [SITE + a["beeld"]] + [SITE + f"/img/artikelen/r/{a['slug']}-{r}.jpg" for r in ("4x3", "1x1") if (ROOT / "img" / "artikelen" / "r" / f"{a['slug']}-{r}.jpg").exists()], "datePublished": pub, "dateModified": datetime.datetime.fromisoformat(a["bijgewerkt"] + "T12:00").replace(tzinfo=ZoneInfo("Europe/Amsterdam")).isoformat() if a.get("bijgewerkt") else pub,
           "inLanguage": "nl-NL", "genre": "satire", "articleSection": a["rubriek"], "url": SITE + url,
           "mainEntityOfPage": SITE + url, "isAccessibleForFree": True,
           "contentLocation": {"@type": "Place", "name": "Amsterdam"},
@@ -648,7 +650,7 @@ def eerder(items, dubbel=0):
             mob = " alleen-mobiel" if all(j < dubbel for j in dagen[dag]) else ""
             uit.append(f"<h3 class='e-dag{mob}'>{nl_datum(datetime.date.fromisoformat(dag), True)}</h3><ul class='e-lijst{mob}'>")
         mob = " class='alleen-mobiel'" if i < dubbel else ""
-        uit.append(f"""<li{mob}><a class="e-img" href="{url_van(a)}"><img src="{a['beeld']}" alt="{esc(a['beeld_alt'])}" width="1600" height="900" loading="lazy" decoding="async"></a>
+        uit.append(f"""<li{mob}><a class="e-img" href="{url_van(a)}">{img(a, "160px", 'loading="lazy" decoding="async"')}</a>
   <div><a class="kick" href="{rubriek_url(a['rubriek'])}">{esc(a['rubriek'])}</a>
   <a class="e-t" href="{url_van(a)}">{esc(a['titel'])}</a>
   <div class="meta">{a.get('tijd', '')}</div></div></li>""")
@@ -729,7 +731,7 @@ def pagina_404(vandaag):
     inhoud = """<section class="wrap" style="padding:70px 24px 80px;max-width:760px">
   <span class="kick">Fout 404</span>
   <h1 class="h" style="font-size:52px;margin:18px 0 16px">Deze pagina ligt buiten de ring</h1>
-  <p style="font:500 19px/1.55 Inter;color:#2b2a2e;margin-bottom:28px">Wij gaan er ook niet heen. Misschien is de link verhuisd, misschien heeft hij nooit bestaan. Hoe dan ook: binnen de ring is genoeg te lezen.</p>
+  <p style="font:500 19px/1.55 Inter;color:#111012;margin-bottom:28px">Wij gaan er ook niet heen. Misschien is de link verhuisd, misschien heeft hij nooit bestaan. Hoe dan ook: binnen de ring is genoeg te lezen.</p>
   <p style="display:flex;gap:12px;flex-wrap:wrap"><a class="kick" style="font-size:14px;padding:12px 16px" href="/">Terug naar het nieuws →</a><a class="kick" style="font-size:14px;padding:12px 16px;background:var(--ink)" href="/test/#vragen">Doe de ringvrees-test →</a></p>
 </section>"""
     html = kop("Pagina niet gevonden | Ringvrees", "Deze pagina ligt buiten de ring.", "/404.html",
@@ -742,7 +744,7 @@ def pagina_offline(vandaag):
     inhoud = """<section class="wrap" style="padding:70px 24px 80px;max-width:760px">
   <span class="kick">Geen verbinding</span>
   <h1 class="h" style="font-size:52px;margin:18px 0 16px">Je staat buiten de ring</h1>
-  <p style="font:500 19px/1.55 Inter;color:#2b2a2e;margin-bottom:28px">Tenminste, zo voelt het: er is geen internet. Waarschijnlijk zit je in de IJtunnel of op de pont naar Noord. Stukken die je eerder las kun je gewoon openen. Zodra je weer bereik hebt, is het nieuws er ook weer.</p>
+  <p style="font:500 19px/1.55 Inter;color:#111012;margin-bottom:28px">Tenminste, zo voelt het: er is geen internet. Waarschijnlijk zit je in de IJtunnel of op de pont naar Noord. Stukken die je eerder las kun je gewoon openen. Zodra je weer bereik hebt, is het nieuws er ook weer.</p>
   <p style="display:flex;gap:12px;flex-wrap:wrap"><a class="kick" style="font-size:14px;padding:12px 16px" href="/" onclick="event.preventDefault();location.reload()">Probeer opnieuw →</a></p>
 </section>"""
     d = ROOT / "offline"; d.mkdir(exist_ok=True)
@@ -822,7 +824,7 @@ KOMMA_EN = re.compile(r"[,;]\s+en\b|\ben\s*,", re.I)
 
 
 def komma_check(alle):
-    """Huisregel: nooit een komma voor of na 'en'. Meldt overtredingen, maar bouwt gewoon door."""
+    """Huisregel: nooit een komma voor of na 'en'. Een overtreding is een FOUT: de bouw stopt voordat er iets geschreven is."""
     fouten = []
     def tekst(x):
         if isinstance(x, str): yield x
@@ -837,8 +839,40 @@ def komma_check(alle):
                 for m in KOMMA_EN.finditer(schoon):
                     fouten.append(f"{a['slug']}: ...{schoon[max(0, m.start()-40):m.end()+25]}...")
     if fouten:
-        print("LET OP: komma voor of na 'en' gevonden. Herschrijf deze zinnen in het artikel:")
+        print("FOUT: komma voor of na 'en' gevonden. Herschrijf deze zinnen in het artikel:")
         for f in fouten: print("  -", f)
+        _sys.exit(1)
+
+
+VANAF = "2026-12-13"  # eisen die niet met terugwerkende kracht gelden (oudere artikelen worden apart aangevuld)
+
+
+def controle(alle):
+    """Alle harde eisen, vóór er iets geschreven wordt. Eén FOUT = de bouw stopt en er gaat niets half live."""
+    fout = []
+    rub = json.loads((ROOT / "_bron" / "rubrieken.json").read_text(encoding="utf-8"))
+    for a in alle:
+        s = a.get("slug", "?")
+        if a.get("type") not in ("nieuws", "tijdloos"):
+            fout.append(f"{s}: type moet 'nieuws' of 'tijdloos' zijn")
+        if a.get("tijd") and not re.fullmatch(r"\d\d:\d\d", a["tijd"]):
+            fout.append(f"{s}: tijd moet de vorm UU:MM hebben")
+        if a.get("rubriek") not in rub:
+            fout.append(f"{s}: rubriek '{a.get('rubriek')}' staat niet in _bron/rubrieken.json (voeg hem toe met intro en omschrijving)")
+        if a.get("beeld_focus") is not None:
+            f = a["beeld_focus"]
+            if not (isinstance(f, list) and len(f) == 2 and all(isinstance(x, (int, float)) and 0 <= x <= 1 for x in f)):
+                fout.append(f"{s}: beeld_focus moet [x, y] zijn met getallen tussen 0 en 1")
+        if a.get("datum", "") >= VANAF:
+            b = a.get("bronnen")
+            if not (isinstance(b, list) and b and all(isinstance(x, dict) and x.get("naam") and x.get("url") for x in b)):
+                fout.append(f"{s}: veld 'bronnen' ontbreekt of is leeg (lijst met naam en url, hoofdbron eerst)")
+            if len(a.get("titel", "")) > 100:
+                fout.append(f"{s}: kop is {len(a['titel'])} tekens, maximaal 100")
+    if fout:
+        print("FOUT: de bouw stopt, er is niets geschreven:")
+        for f in fout: print("  -", f)
+        _sys.exit(1)
 
 
 def nieuws_sitemap(alle):
@@ -869,23 +903,24 @@ def main():
     alle = [a for a in alle if not a.get("ingepland")]
     import sys; sys.path.insert(0, str(ROOT / "_bron")); import beeld
     for a in alle:
-        beeld.maak(a["slug"], a.get("beeld_bron", "").startswith("Foto"))
-    try:
-        DEEL.maak_alle(alle)
-    except Exception as fout:
-        print("deelbeeld overgeslagen:", fout)
+        beeld.maak(a["slug"], a.get("beeld_bron", "").startswith("Foto"), a.get("beeld_focus"))
     for a in alle:
         for veld in ("slug", "datum", "type", "rubriek", "titel", "lede", "beeld", "beeld_alt", "blokken"):
             assert veld in a, f"{a.get('slug')}: veld {veld} ontbreekt"
         assert (ROOT / a["beeld"].lstrip("/")).exists(), f"{a['slug']}: beeld {a['beeld']} bestaat niet"
+    controle(alle)
     komma_check(alle)
+    dubbele_kopfotos(alle)
+    try:
+        DEEL.maak_alle(alle)
+    except Exception as fout:
+        print("deelbeeld overgeslagen:", fout)
     alle.sort(key=lambda a: (a["datum"], a.get("tijd", "17:00")), reverse=True)
     (ROOT / "index.html").write_text(home(alle, vandaag), encoding="utf-8")
     for a in alle:
         d = ROOT / "nieuws" / a["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(artikel_pagina(a, alle, vandaag), encoding="utf-8")
-    dubbele_kopfotos(alle)
     extra = archief(alle, vandaag) + rubrieken(alle, vandaag) + telbureau(alle, vandaag) + over(vandaag) + test_pagina(vandaag) + afstand_pagina(vandaag) + weer_pagina(vandaag)
     beelden = {url_van(a): [a["beeld"]] for a in alle}
     beelden["/"] = [a["beeld"] for a in alle[:10]]
