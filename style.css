@@ -481,3 +481,7 @@ table.breed td:nth-child(n+4)::before{content:attr(data-label) ": ";font-weight:
 @media (max-width:959px){.sw-uit{display:none}}
 .strip-weer[hidden]{display:none}
 .sw-vraag{display:inline-block;width:20px;height:20px;vertical-align:-5px;margin-right:.45em}
+
+/* kop tussen tablet en desktop: niets tegen elkaar, Doe de test op één regel */
+.nav .ig{white-space:nowrap}
+@media (min-width:821px) and (max-width:959px){.nav{gap:16px;font-size:13px;letter-spacing:.05em}.logo{font-size:20px;letter-spacing:.16em}.nav .ig{padding:9px 12px}}
