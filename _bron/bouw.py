@@ -251,7 +251,7 @@ window.ringvreesMeld=function(){
 """
 
 
-STRIPWEER = '<a class="strip-weer" id="stripW" href="/weer/" hidden><span class="sw-ic" id="stripIc"></span><span id="stripT"></span> binnen de ring<span class="sw-uit">Buiten de ring: <span id="stripU"></span></span></a>'
+STRIPWEER = '<a class="strip-weer" id="stripW" href="/weer/" hidden><span class="sw-ic" id="stripIc"></span><span id="stripT"></span> binnen de ring<span class="sw-uit"><svg class="sw-vraag" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="onbekend"><path d="M8 26h16a6 6 0 0 0 0-12 8 8 0 0 0-15.4 1.8A5.2 5.2 0 0 0 8 26z"/><path d="M13.6 16.4a2.4 2.4 0 1 1 3.3 2.2c-.6.3-.9.7-.9 1.3"/><path d="M16 23v.1"/></svg>buiten de ring</span></a>'
 
 WEER = """<div class="weer" id="weer" hidden><a class="wrap weer-in" href="/weer/">
   <span class="weer-ic" id="weerIc"></span>
@@ -269,7 +269,7 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=52.37&longitude=4.89&curr
 document.getElementById("weerIc").innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+I[w[1]]+'</svg>';
 document.getElementById("weerT").textContent=Math.round(c.temperature_2m)+"°";document.getElementById("weerC").textContent=w[0];document.getElementById("weerU").textContent=w[3];
 var d=j.daily,n=["zo","ma","di","wo","do","vr","za"],h="";if(d&&d.time){for(var i=1;i<Math.min(6,d.time.length);i++){var ic=kies(d.weather_code[i],1,0);h+='<span class="weer-dag"><span class="weer-dn">'+n[new Date(d.time[i]+"T12:00").getDay()]+'</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[ic]+'</svg><span class="weer-dt">'+Math.round(d.temperature_2m_max[i])+'°</span></span>';}}document.getElementById("weerD").innerHTML=h;
-var sw=document.getElementById("stripW");if(sw){document.getElementById("stripIc").innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[w[1]]+'</svg>';document.getElementById("stripT").textContent=Math.round(c.temperature_2m)+"°";document.getElementById("stripIc").title=w[0];document.getElementById("stripU").textContent=w[3].toLowerCase();sw.hidden=false;}
+var sw=document.getElementById("stripW");if(sw){document.getElementById("stripIc").innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[w[1]]+'</svg>';document.getElementById("stripT").textContent=Math.round(c.temperature_2m)+"°";document.getElementById("stripIc").title=w[0];sw.hidden=false;}
 document.getElementById("weer").hidden=false;}).catch(function(){});
 })();</script>"""
 
