@@ -485,3 +485,44 @@ table.breed td:nth-child(n+4)::before{content:attr(data-label) ": ";font-weight:
 /* kop tussen tablet en desktop: niets tegen elkaar, Doe de test op één regel */
 .nav .ig{white-space:nowrap}
 @media (min-width:821px) and (max-width:959px){.nav{gap:16px;font-size:13px;letter-spacing:.05em}.logo{font-size:20px;letter-spacing:.16em}.nav .ig{padding:9px 12px}}
+
+/* De Buitenringer: lichte versie van de Telbureau-pagina */
+.br-kop{}
+.br-kop .wrap{padding-top:48px;padding-bottom:40px}
+.br-merk{color:var(--red)}
+.br-kop h1{font-size:64px;line-height:1;margin:16px 0 16px;max-width:760px}
+.br-intro{font:400 18px/1.55 Inter;max-width:640px;margin:0;color:var(--ink)}
+.br-teller{display:grid;grid-template-columns:repeat(3,1fr);margin:36px 0 0;border-top:1px solid var(--line)}
+.br-teller div{padding:18px 18px 0 0}
+.br-teller div+div{padding-left:22px;border-left:1px solid var(--line)}
+.br-teller dt{font-size:52px;line-height:1}
+.br-teller div:first-child dt{color:var(--red)}
+.br-teller dd{margin:8px 0 0;font:700 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.br{padding-top:48px;padding-bottom:16px}
+.br > section{margin-bottom:56px}
+.br-plek{margin:0 0 8px;font:800 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.br-t{font-size:34px;line-height:1.1;margin:0 0 12px}
+.br-t:hover{text-decoration:underline;text-underline-offset:4px}
+.br-lede{font:400 17px/1.55 Inter;margin:0}
+.br-lees{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font:700 15px Inter;border-bottom:2px solid var(--red)}
+.br-lijst{list-style:none;margin:0;padding:0}
+.br-lijst li{display:grid;grid-template-columns:160px 1fr;gap:20px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.br-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.br-lt{display:block;font:400 21px/1.2 "DM Serif Display",Georgia,serif;margin-bottom:6px}
+.br-v{font-size:28px;line-height:1.2;margin:0 0 10px;max-width:760px}
+.br-tip{font:400 16px/1.55 Inter;margin:0;color:var(--mute)}
+.br-tip a{color:var(--ink);border-bottom:2px solid var(--red)}
+@media (max-width:820px){
+  .br-kop .wrap{padding-top:32px;padding-bottom:28px}
+  .br-kop h1{font-size:40px}
+  .br-intro{font-size:16px}
+  .br-teller{grid-template-columns:1fr 1fr}
+  .br-teller div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:18px}
+  .br-teller dt{font-size:40px}
+  .br-t{font-size:27px}
+  .br-lijst li{grid-template-columns:112px 1fr;gap:14px}
+  .br-lt{font-size:18px}
+  .br-v{font-size:23px}
+  .br .tb-sec{flex-direction:column;align-items:flex-start;gap:4px}
+  .br .tb-sec > *{white-space:nowrap}
+}

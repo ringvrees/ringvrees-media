@@ -807,6 +807,9 @@ def rubrieken(alle, vandaag):
     for r, arts in per.items():
         if r == "Telbureau":
             continue
+        if r == "Buitenringer":
+            buitenringer(arts, vandaag)
+            continue
         d = ROOT / "rubriek" / rslug(r); d.mkdir(parents=True, exist_ok=True)
         grid = "<div class='grid'>" + "".join(kaart(a) for a in arts) + "</div>"
         info = RUBRIEKEN.get(r, {})
@@ -824,6 +827,66 @@ def rubrieken(alle, vandaag):
         seo_titel="Alle rubrieken: satirisch nieuws uit Amsterdam | Ringvrees",
         seo_beschrijving=f"Alle rubrieken van Ringvrees op een rij: {opsomming}. Satirisch nieuws uit Amsterdam, gezien van binnen de ring A10."[:158]), encoding="utf-8")
     return ["/rubrieken/"] + [rubriek_url(r) for r in per if r != "Telbureau"]
+
+
+RING_PUNTEN = [tuple(map(float, p)) for p in re.findall(r"\[(5\d\.\d+),\s*(4\.\d+)\]", (ROOT / "ringcheck.js").read_text(encoding="utf-8").split("var RING=")[-1].split("];")[0])]
+
+
+def km_buiten_ring(lat, lon):
+    """Hemelsbreed tot het dichtstbijzijnde punt van de A10, zoals de Ringcheck rekent."""
+    import math
+    def km(a1, o1, a2, o2):
+        r = math.pi / 180
+        x = (o2 - o1) * r * math.cos((a1 + a2) / 2 * r); y = (a2 - a1) * r
+        return math.hypot(x, y) * 6371
+    return min(km(lat, lon, a, o) for a, o in RING_PUNTEN)
+
+
+def buitenringer(arts, vandaag):
+    """/rubriek/buitenringer/: de lichte landingspagina van de reeks, met de kilometerteller."""
+    arts = sorted(arts, key=lambda a: (a["datum"], a.get("tijd", "")), reverse=True)
+    for a in arts:
+        p = a.get("plek")
+        a["_km"] = round(km_buiten_ring(p["lat"], p["lon"])) if p else None
+    gemeten = [a for a in arts if a["_km"] is not None]
+    totaal = sum(a["_km"] for a in gemeten)
+    verst = max(gemeten, key=lambda a: a["_km"]) if gemeten else None
+    n = len(arts)
+    zondag = vandaag + datetime.timedelta(days=(6 - vandaag.weekday()) % 7 or 7)
+    plek = lambda a: (f"{esc(a['plek']['naam'])} · {a['_km']} km buiten de ring" if a["_km"] is not None else "Ergens buiten de ring")
+    l = arts[0]
+    delen = [f"""<section class="br-laatst">
+  <div class="tb-sec"><span class="tb-label">Laatste aflevering</span><span class="meta">{nl_datum(datetime.date.fromisoformat(l['datum']), True)}</span></div>
+  <div class="tb-laatst-in">
+    <a class="tb-foto" href="{url_van(l)}">{img(l, "(max-width:820px) 100vw, 520px", 'loading="lazy" decoding="async"')}</a>
+    <div>
+      <p class="br-plek">{plek(l)}</p>
+      <a href="{url_van(l)}"><h2 class="h br-t">{esc(l['titel'])}</h2></a>
+      <p class="br-lede">{esc(l['lede'])}</p>
+      <a class="br-lees" href="{url_van(l)}">Lees het bericht</a>
+    </div>
+  </div>
+</section>"""]
+    if n > 1:
+        delen.append("<section><div class='tb-sec'><span class='tb-label'>Alle afleveringen</span><span class='meta'>Van dichtbij tot ver weg</span></div><ul class='br-lijst'>" + "".join(
+            f"""<li><a class="br-img" href="{url_van(a)}">{img(a, "160px", 'loading="lazy" decoding="async"')}</a><div><p class="br-plek">{plek(a)}</p>
+  <a class="br-lt" href="{url_van(a)}">{esc(a['titel'])}</a><span class="meta">{nl_datum(datetime.date.fromisoformat(a['datum']))}</span></div></li>""" for a in arts[1:]) + "</ul></section>")
+    delen.append(f"""<section class="br-volgende"><div class="tb-sec"><span class="tb-label">Volgende aflevering</span><span class="meta">Elke zondag om 11:00</span></div>
+<p class="br-v h">{nl_datum(zondag, True)}, 11:00. Bestemming: wat Nederland dan bezighoudt. In elk geval niet hier.</p>
+<p class="br-tip">Moet de Buitenringer ergens heen? <a id="brt" href="/over/#contact">Tip een bestemming</a>, dan stapt hij met tegenzin op de trein.</p></section>
+<script>(function(){{var a=document.getElementById("brt"),e="hallo"+"@"+["ringvrees","nl"].join(".");a.href="mai"+"lto:"+e+"?subject=Tip%20voor%20de%20Buitenringer";}})();</script>""")
+    info = RUBRIEKEN.get("Buitenringer", {})
+    d = ROOT / "rubriek" / "buitenringer"; d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(kop("De Buitenringer: groot nieuws van buiten, bekeken van binnen | Ringvrees",
+        info.get("omschrijving", "De Buitenringer: elke zondag het grote Nederlandse nieuws, satirisch bekeken door onze correspondent buiten de Amsterdamse ring."),
+        "/rubriek/buitenringer/", l["beeld"]) + balk(vandaag) + f"""
+<section class="br-kop"><div class="wrap">
+  <span class="tb-label br-merk">De Buitenringer</span>
+  <h1 class="h">Hij gaat de ring uit, zodat u dat niet hoeft.</h1>
+  <p class="br-intro">{esc(info.get("intro", ""))}</p>
+  <dl class="br-teller"><div><dt class="h">{totaal}</dt><dd>km buiten de ring</dd></div><div><dt class="h">{n}</dt><dd>{'aflevering' if n == 1 else 'afleveringen'}</dd></div><div><dt class="h">{esc(verst['plek']['naam']) if verst else '–'}</dt><dd>verste plek tot nu toe</dd></div></dl>
+</div></section>
+<main class="wrap br">{''.join(delen)}</main>""" + band("Liever ook nooit de ring uit?<br>Volg het nieuws waar je het al leest.") + VOET, encoding="utf-8")
 
 
 KOMMA_EN = re.compile(r"[,;]\s+en\b|\ben\s*,", re.I)

@@ -79,5 +79,10 @@
    "naam": "Omroep Zeeland via NOS",
    "url": "https://nos.nl/l/2643614"
   }
- ]
+ ],
+ "plek": {
+  "naam": "Hoofdplaat",
+  "lon": 3.66194,
+  "lat": 51.36944
+ }
 }
