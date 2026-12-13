@@ -124,7 +124,7 @@ def balk(vandaag, home=False):
     logo = '<a class="logo" href="/">RINGVREES</a>'
     if home:
         logo = '<h1 style="margin:0;font-size:inherit;font-weight:inherit;line-height:inherit">' + logo + '</h1>'
-    return f"""<div class="strip"><div class="wrap"><span>{nl_datum(vandaag, True)}</span><span><button class="sat-knop" type="button" onclick="document.getElementById('verklaring').showModal()"><b>Satire</b></button> · Nieuws van binnen de A10</span></div></div>
+    return f"""<div class="strip"><div class="wrap"><span>{nl_datum(vandaag, True)}{STRIPWEER if home else ""}</span><span><button class="sat-knop" type="button" onclick="document.getElementById('verklaring').showModal()"><b>Satire</b></button> · Nieuws van binnen de A10</span></div></div>
 <dialog id="verklaring" class="verklaring" onclick="if(event.target===this)this.close()"><div class="vk-in">
   <div class="vk-stempel">Officiële verklaring</div>
   <p class="vk-kop">Alles op Ringvrees is satire.*</p>
@@ -251,6 +251,8 @@ window.ringvreesMeld=function(){
 """
 
 
+STRIPWEER = '<a class="strip-weer" id="stripW" href="/weer/" hidden><span class="sw-ic" id="stripIc"></span><span id="stripT"></span> binnen de ring<span class="sw-uit">Buiten de ring: <span id="stripU"></span></span></a>'
+
 WEER = """<div class="weer" id="weer" hidden><a class="wrap weer-in" href="/weer/">
   <span class="weer-ic" id="weerIc"></span>
   <div class="weer-kol"><span class="weer-k">Binnen de ring</span><span class="weer-t" id="weerT"></span><span class="weer-c" id="weerC"></span></div>
@@ -267,6 +269,7 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=52.37&longitude=4.89&curr
 document.getElementById("weerIc").innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+I[w[1]]+'</svg>';
 document.getElementById("weerT").textContent=Math.round(c.temperature_2m)+"°";document.getElementById("weerC").textContent=w[0];document.getElementById("weerU").textContent=w[3];
 var d=j.daily,n=["zo","ma","di","wo","do","vr","za"],h="";if(d&&d.time){for(var i=1;i<Math.min(6,d.time.length);i++){var ic=kies(d.weather_code[i],1,0);h+='<span class="weer-dag"><span class="weer-dn">'+n[new Date(d.time[i]+"T12:00").getDay()]+'</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[ic]+'</svg><span class="weer-dt">'+Math.round(d.temperature_2m_max[i])+'°</span></span>';}}document.getElementById("weerD").innerHTML=h;
+var sw=document.getElementById("stripW");if(sw){document.getElementById("stripIc").innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[w[1]]+'</svg>';document.getElementById("stripT").textContent=Math.round(c.temperature_2m)+"°";document.getElementById("stripIc").title=w[0];document.getElementById("stripU").textContent=w[3].toLowerCase();sw.hidden=false;}
 document.getElementById("weer").hidden=false;}).catch(function(){});
 })();</script>"""
 
