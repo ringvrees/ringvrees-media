@@ -1,0 +1,41 @@
+{
+ "slug": "2026-12-13-trein-amsterdam-enschede-rechtstreeks",
+ "datum": "2026-12-13",
+ "tijd": "11:00",
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "Weer een rechtstreekse trein naar Enschede: rechtstreeks terug kan pas de volgende ochtend",
+ "seo_titel": "Rechtstreekse trein Amsterdam–Enschede keert terug",
+ "lede": "Vanaf morgen rijdt er weer een intercity zonder overstap van Amsterdam Centraal naar Enschede. Wie om 16:59 instapt, kan rechtstreeks terug met de trein van 05:59. Die vertrekt uit Enschede.",
+ "seo_beschrijving": "Na twintig jaar rijdt de IC19 weer zonder overstap tussen Amsterdam Centraal en Enschede, maar alleen in de spits en vooral één kant op.",
+ "beeld": "/img/artikelen/2026-12-13-trein-amsterdam-enschede-rechtstreeks.jpg",
+ "beeld_alt": "Een gele intercity rijdt de overkapping van Amsterdam Centraal binnen terwijl reizigers op het perron wachten",
+ "beeld_bron": "Foto: Graddes via Unsplash",
+ "beeld_focus": [0.38, 0.55],
+ "doorstuur": "Stuur door naar die vriend uit Twente die al twintig jaar zegt dat Amsterdam zo lastig te bereiken is",
+ "blokken": [
+  {"p": "Amsterdam Centraal, kwart voor vijf op een dinsdagmiddag. Op het bord staat voor het eerst sinds twintig jaar weer een intercity die zonder overstap naar Enschede rijdt. Met de nieuwe dienstregeling, die vandaag ingaat, keert de IC19 terug. De eerste ritten zijn morgen, want de trein rijdt alleen op werkdagen."},
+  {"p": "De reis duurt in totaal twee uur, meldt Treinreiziger.nl. Dat scheelt tien tot twintig minuten vergeleken met de route met een overstap. Volgens de Enschedese wethouder Marc Teutelink hebben zijn gemeente en de regio Twente jarenlang voor de verbinding gelobbyd, schrijft AT5. Hij wil zich ook blijven inzetten voor een rechtstreekse trein naar Schiphol."},
+  {"tussenkop": "Hoe laat rijdt de rechtstreekse trein naar Enschede?"},
+  {"p": "Er rijden vier ritten per werkdag. Twee 's ochtends vanuit Enschede naar Amsterdam en twee 's middags vanuit Amsterdam naar Enschede."},
+  {"tabel": {"kop": ["Vertrek", "Van", "Naar"], "rijen": [
+   ["05:59", "Enschede", "Amsterdam"],
+   ["06:59", "Enschede", "Amsterdam"],
+   ["16:59", "Amsterdam", "Enschede"],
+   ["18:59", "Amsterdam", "Enschede"]
+  ]}},
+  {"p": "Wie het rooster leest, ziet meteen hoe NS naar Nederland kijkt. 's Ochtends wil iedereen naar Amsterdam. 's Avonds wil iedereen er weer weg. Binnen de ring lezen we dat als een compliment met een vertrektijd."},
+  {"tussenkop": "Een retourtje met overnachting"},
+  {"p": "Voor de Amsterdammer die zelf naar Twente wil, werkt de dienstregeling iets anders. Stap je om 16:59 in, dan ben je rond zevenen in Enschede. De eerstvolgende rechtstreekse trein terug vertrekt de volgende ochtend om 05:59. Wie dinsdag rechtstreeks heen gaat, komt woensdag rechtstreeks thuis."},
+  {"p": "Je kunt natuurlijk ook gewoon overstappen. Dat doe je dan precies zoals de afgelopen twintig jaar."},
+  {"p": "De tijdwinst is overzichtelijk. Tien tot twintig minuten is ongeveer wat je op Centraal kwijt bent om vanuit de fietskelder bij het juiste perron te komen. Het verschil is dat je ze nu zittend terugwint, twee uur lang op dezelfde stoel."},
+  {"p": "Ook vanaf vandaag heeft elke trein in Nederland een <a href=\"/nieuws/2026-12-09-trein-lijnnummer-amsterdam/\">eigen lijnnummer</a>. Daardoor heet de verbinding meteen IC19. Twintig jaar weg zijn en terugkomen met een nummer: zo voelt elk bezoek aan het gemeenteloket."},
+  {"tussenkop": "Wat zegt Twente?"},
+  {"p": "In Enschede is men blij. De verbinding moet de regio dichter bij de Randstad brengen. Aan deze kant van de A10 zien we het vooral als bevestiging dat de wereld naar ons toe komt. Om 05:59 al. Vrijwillig."},
+  {"p": "Rechtstreeks naar Twente kan dus weer. Rechtstreeks naar huis duurt een nachtje."}
+ ],
+ "bronnen": [
+  {"naam": "Treinreiziger.nl", "url": "https://www.treinreiziger.nl/de-nieuwe-ns-dienstregeling-2027-wat-verandert-er-op-het-spoor/"},
+  {"naam": "AT5 via NH Nieuws", "url": "https://www.nhnieuws.nl/nieuws/366067/rechtstreekse-trein-amsterdam-enschede-keert-terug"}
+ ]
+}
