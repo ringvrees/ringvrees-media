@@ -1,14 +1,18 @@
 {
  "/": [
-  "dbceae34ff08",
+  "2354066a59bc",
   "2026-12-14"
  ],
  "/archief/": [
-  "5188a4ffa93f",
+  "fe8b9a50c611",
   "2026-12-14"
  ],
  "/rubrieken/": [
-  "ed1315e3469b",
+  "2869c1685451",
+  "2026-12-14"
+ ],
+ "/rubriek/stad/": [
+  "fe03c661b5cc",
   "2026-12-14"
  ],
  "/rubriek/klachtenkaart/": [
@@ -25,10 +29,6 @@
  ],
  "/rubriek/gids/": [
   "e3ec3a379064",
-  "2026-12-14"
- ],
- "/rubriek/stad/": [
-  "a2f3e59e7710",
   "2026-12-14"
  ],
  "/rubriek/cultuur/": [
