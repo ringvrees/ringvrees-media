@@ -1,0 +1,103 @@
+{
+ "slug": "2026-12-15-goedkope-trein-parijs-een-uur",
+ "datum": "2026-12-15",
+ "tijd": "08:00",
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "Nieuwe goedkope trein Amsterdam-Parijs: wie dezelfde dag terug wil, krijgt precies een uur Parijs",
+ "seo_titel": "Goedkope trein Amsterdam-Parijs van GoVolta",
+ "lede": "Sinds maandag rijdt er vanaf Centraal een trein naar Parijs voor 19 euro. Hij doet er zeven uur over. Wie dezelfde dag terug wil, heeft in Parijs precies tijd voor één croissant.",
+ "beeld": "/img/artikelen/2026-12-15-goedkope-trein-parijs-een-uur.jpg",
+ "beeld_alt": "Amsterdam Centraal Station met zijn torens in de schemering, gezien over het water van het IJ",
+ "beeld_bron": "Foto: Chris Weiher via Unsplash",
+ "beeld_focus": [
+  0.5,
+  0.5
+ ],
+ "doorstuur": "Stuur door naar die collega die al drie jaar zegt dat hij 'echt een keer een dagje naar Parijs' gaat",
+ "blokken": [
+  {
+   "p": "Maandagochtend om 07.46 uur vertrok de eerste trein van GoVolta vanaf Amsterdam Centraal naar Parijs. Een kaartje kost vanaf 19 euro. Daarmee is de Eurostar niet langer de enige rechtstreekse trein tussen Amsterdam en de Franse hoofdstad, meldt NH Nieuws. Er is één verschil. De nieuwe trein doet er ongeveer zeven uur over. Dat is twee keer zo lang."
+  },
+  {
+   "p": "De trein komt rond 15.00 uur aan op Gare du Nord. De terugreis vertrekt om 16.00 uur en is rond 23.30 uur weer op Centraal. Wie het als dagtocht plant, kan dus precies uitrekenen hoeveel Parijs hij voor zijn geld krijgt."
+  },
+  {
+   "tabel": {
+    "kop": [
+     "Tijd",
+     "Jouw dagje Parijs"
+    ],
+    "rijen": [
+     [
+      "07.46",
+      "Vertrek Amsterdam Centraal"
+     ],
+     [
+      "ca. 15.00",
+      "Aankomst Gare du Nord"
+     ],
+     [
+      "15.00 tot 16.00",
+      "Parijs"
+     ],
+     [
+      "16.00",
+      "Vertrek terug"
+     ],
+     [
+      "ca. 23.30",
+      "Weer op Centraal"
+     ]
+    ]
+   }
+  },
+  {
+   "getal": "1",
+   "tekst": "uur Parijs zit er voor de dagjesmens tussen aankomst en vertrek. De rest van de dag zit je in de trein."
+  },
+  {
+   "tussenkop": "Zonder overstap naar Lage Zwaluwe"
+  },
+  {
+   "p": "Dat de reis zo lang duurt, komt door de route. De trein stopt in Haarlem, Den Haag HS, Rotterdam Centraal, Lage Zwaluwe, Roosendaal, Antwerpen Centraal, Gent-Sint-Pieters, Arras en Amiens. Brussel slaat hij over."
+  },
+  {
+   "p": "Daarmee schrijft GoVolta stilletjes geschiedenis. Voor het eerst kan een Amsterdammer zonder overstap naar Lage Zwaluwe. Wat hij daar moet, staat niet in de dienstregeling. Ook bijzonder: de trein is binnen een kwartier de ring uit, maar pas na zes uur in een stad waar je zonder Google Maps durft uit te stappen."
+  },
+  {
+   "p": "Tot en met 4 januari rijdt de trein elke dag, behalve met kerst en oud en nieuw. Van 5 januari tot en met 31 maart gaat hij op maandag, donderdag, vrijdag en zondag. Vanaf 1 april rijdt hij zes dagen per week. Het bedrijf wil later ook naar onder meer Keulen, Straatsburg, Frankfurt, Brugge, Basel en München."
+  },
+  {
+   "tussenkop": "Wat je met een uur Parijs doet"
+  },
+  {
+   "p": "De Eiffeltoren ligt een flink eind van Gare du Nord. Wie hem wil zien, moet dus kiezen: de toren of de trein terug. Wie voor de trein kiest, heeft een overzichtelijk programma:"
+  },
+  {
+   "lijst": [
+    "het station uit lopen",
+    "één croissant kopen",
+    "vaststellen dat Parijs ook grachten zou moeten hebben",
+    "het station weer in lopen"
+   ],
+   "vinkjes": false
+  },
+  {
+   "p": "Sinds maandag heeft Amsterdam ook <a href=\"/nieuws/2026-12-13-trein-amsterdam-enschede-rechtstreeks/\">een rechtstreekse trein naar Enschede</a>, waarmee je pas de volgende ochtend terug kunt. Parijs is dus het snellere dagje uit. Je hebt er een vol uur."
+  },
+  {
+   "p": "Binnen de ring is men vooral onder de indruk van de terugreis: zeven en een half uur in een trein waar niemand je fiets kan stelen."
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "NH Nieuws",
+   "url": "https://www.nhnieuws.nl/nieuws/366485/vanaf-vandaag-rijdt-goedkopere-trein-naar-parijs-maar-je-bent-wel-twee-keer-zo-lang-onderweg"
+  },
+  {
+   "naam": "AT5",
+   "url": "https://www.at5.nl/artikelen/241631/vanaf-vandaag-rijdt-goedkopere-trein-naar-parijs-maar-je-bent-wel-twee-keer-zo-lang-onderweg"
+  }
+ ]
+}
