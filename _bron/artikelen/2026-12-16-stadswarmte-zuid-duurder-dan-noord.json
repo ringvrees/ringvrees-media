@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-16-stadswarmte-zuid-duurder-dan-noord",
+ "datum": "2026-12-16",
+ "tijd": "19:00",
+ "type": "nieuws",
+ "rubriek": "Energie",
+ "titel": "Stadswarmte in Zuid duurder dan in Noord, waar de stad zijn douche warm stookt op afval",
+ "seo_titel": "Warmtenet Amsterdam 2027: Zuid duurder dan Noord",
+ "lede": "Wie in Zuid, Oost of Zuidoost aan het warmtenet hangt, betaalt vanaf 1 januari 56,50 euro per gigajoule. In Noord is dat 44,86 euro, want daar wordt de douche vooral warm gestookt met het restafval van de stad.",
+ "seo_beschrijving": "Stadswarmte wordt in 2027 duurder: 56,50 euro per gigajoule in Zuid, Oost en Zuidoost tegen 44,86 euro in West, Nieuw-West en Noord.",
+ "beeld": "/img/artikelen/2026-12-16-stadswarmte-zuid-duurder-dan-noord.jpg",
+ "beeld_alt": "Een oude witte radiator onder een raam met een houten kozijn tegen een betegelde muur",
+ "beeld_bron": "Foto: Julian Hochgesang via Unsplash",
+ "beeld_focus": [0.55, 0.6],
+ "doorstuur": "Stuur door naar die vriend in Oost die sinds oktober binnen zijn winterjas aanhoudt om de stadswarmte te sparen",
+ "bronnen": [
+  {"naam": "AT5", "url": "https://www.at5.nl/artikelen/241681/kosten-warmtenet-omhoog-groot-verschil-tarieven-amsterdam"},
+  {"naam": "NH Nieuws", "url": "https://www.nhnieuws.nl/nieuws/366569/kosten-warmtenet-omhoog-groot-verschil-tarieven-amsterdam"}
+ ],
+ "blokken": [
+  {"p": "In een portiekwoning in de Rivierenbuurt draait iemand vanavond de thermostaat een halve graad hoger. Aan de overkant van het IJ doet iemand precies hetzelfde. Vanaf 1 januari betaalt de eerste daar flink meer voor dan de tweede. Het verschil zit in wat er voor hen wordt verbrand."},
+  {"p": "Amsterdammers met stadswarmte gaan volgend jaar meer betalen voor verwarming en warm water, meldt AT5. Hoeveel meer hangt af van het stadsdeel. In Zuid, Oost en Zuidoost levert Vattenfall de warmte. Daar gaat het tarief naar 56,50 euro per gigajoule, een paar euro onder de 59,31 euro die de Autoriteit Consument & Markt als maximum toestaat. In West, Nieuw-West en Noord levert Westpoort Warmte, een bedrijf van Vattenfall en de gemeente samen. Daar stijgt het tarief met ongeveer 9,5 procent naar 44,86 euro."},
+  {"tussenkop": "Waarom is stadswarmte in Zuid duurder dan in Noord?"},
+  {"tabel": {"kop": ["", "Zuid, Oost, Zuidoost", "West, Nieuw-West, Noord"], "rijen": [["Leverancier", "Vattenfall", "Westpoort Warmte"], ["Tarief per GJ", "€ 56,50", "€ 44,86"], ["Warmte vooral uit", "gas en wat afval", "afvalverbranding"], ["10 GJ per jaar", "€ 565", "€ 448,60"]]}},
+  {"p": "Dat komt door de bron. In Zuid, Oost en Zuidoost komt de warmte onder meer uit gasgestookte elektriciteitscentrales en gasmotoren, met wat afvalverbranding erbij. In het westen en noorden komt de meeste warmte uit de afvalenergiecentrale in het Westelijk Havengebied. Daardoor hangt de prijs daar minder aan de gasprijs, zegt Westpoort Warmte zelf."},
+  {"p": "Voor het eerst levert weggooien Noord dus iets op. De vuilniszak die in Zuid naast de container belandt, houdt na een ritje naar de verbrandingsoven ergens anders een douche op temperatuur. Zuid betaalt de volle prijs voor zijn eigen warmte en zet de brandstof voor die van een ander keurig aan de stoep. Dat de Amsterdammer al <a href=\"/nieuws/2026-11-30-restafval-amsterdam-30-kilo-minder/\">dertig kilo minder restafval weggooit</a> dan tien jaar geleden, is voor Noord eigenlijk slecht nieuws."},
+  {"getal": "€ 116", "tekst": "betaalt een appartement met 10 gigajoule per jaar in Zuid meer dan hetzelfde appartement in Noord, alleen al aan het tarief per gigajoule (eigen rekensom, zonder vaste kosten)"},
+  {"tussenkop": "Hoeveel duurder wordt het warmtenet in 2027?"},
+  {"p": "Westpoort Warmte rekent zelf voor dat een appartement met 10 gigajoule per jaar 72 euro meer kwijt is dan dit jaar. Een grotere eengezinswoning met 30 gigajoule betaalt 150 euro extra. Wethouder Lian Heinhuis waarschuwde vorige week in de gemeenteraad al voor de stijging in de rest van de stad: 'Echt fors. Honderden euro's meer kunnen mensen gaan betalen.' Vattenfall noemt zijn prijs op de eigen site een 'eerlijk tarief' dat gebaseerd is op de werkelijke kosten."},
+  {"p": "In de stadsdeelcommissie van Zuidoost was Paul van Eerden van Bewoners Amsterdam Zuidoost dinsdag 'bijzonder teleurgesteld'. De wethouder heeft zelf geen maatregel klaarliggen en roept het kabinet op om te investeren in warmtenetten. Een eigen warmtenet zou de gemeente 7,6 miljard euro kosten. Ook dat wordt voorlopig niet verbrand."},
+  {"tussenkop": "Wat kun je in Zuid nog doen?"},
+  {"p": "Verhuizen naar Noord is een optie. <a href=\"/nieuws/2026-12-16-cbs-verhuizers-amsterdam-import/\">De helft van de verhuizers blijft volgens het CBS toch al binnen de stad</a>, dus het IJ oversteken is een kleine moeite. In de Rivierenbuurt kijkt men ondertussen met een nieuw soort jaloezie naar de overkant van het IJ. Daar staat de schoorsteen van de stad aan. Die is goedkoop."},
+  {"p": "In Zuid blijft één warmtebron betaalbaar: de trui. Die hangt tenminste niet aan de gasprijs."}
+ ]
+}
