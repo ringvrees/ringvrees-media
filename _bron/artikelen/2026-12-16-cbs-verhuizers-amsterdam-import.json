@@ -1,0 +1,37 @@
+{
+ "slug": "2026-12-16-cbs-verhuizers-amsterdam-import",
+ "datum": "2026-12-16",
+ "tijd": "08:00",
+ "type": "nieuws",
+ "rubriek": "Vastgoed",
+ "titel": "CBS: helft van de nieuwe Amsterdammers is import, de andere helft verhuisde twee straten verder",
+ "seo_titel": "Helft verhuizers in Amsterdam woonde er al (CBS)",
+ "lede": "Van alle mensen die vorig jaar in Amsterdam een nieuw adres kregen, woonde de helft al in Amsterdam. De grootste leverancier van Amsterdammers blijft Amsterdam zelf.",
+ "beeld": "/img/artikelen/2026-12-16-cbs-verhuizers-amsterdam-import.jpg",
+ "beeld_alt": "Drie Amsterdamse geveltoppen tegen een blauwe lucht, met hijsbalken waaraan bij een verhuizing de meubels naar binnen gaan",
+ "beeld_bron": "Foto: mana5280 via Unsplash",
+ "beeld_focus": [0.5, 0.45],
+ "doorstuur": "Stuur door naar die vriend die in tien jaar vier keer verhuisde en nooit verder kwam dan de overkant van de gracht",
+ "blokken": [
+  {"p": "Ergens in de Pijp draagt op dit moment iemand een boekenkast drie trappen af. Over een uur draagt hij hem drie trappen op, aan de overkant van de Ceintuurbaan. Volgens het CBS is hij daarmee een volkomen gemiddelde verhuizer."},
+  {"p": "Uit de verhuiscijfers van het Centraal Bureau voor de Statistiek over 2025 blijkt dat vorig jaar 182.328 mensen een nieuw adres in Amsterdam kregen. Van hen woonden er 90.309 al in de gemeente: bijna precies de helft. De rest kwam van buiten. Het ging om 41.216 mensen uit een andere Nederlandse gemeente plus 50.803 uit het buitenland. Het AD noemde die tweede helft maandag droog 'import'."},
+  {"tussenkop": "Waar komen nieuwe Amsterdammers vandaan?"},
+  {"tabel": {"kop": ["Vorig adres", "Personen", "Aandeel"], "rijen": [["Al in Amsterdam", "90.309", "49,5%"], ["Andere gemeente in Nederland", "41.216", "22,6%"], ["Buitenland", "50.803", "27,9%"]]}},
+  {"p": "Het woord import past goed bij een stad die zichzelf als exportproduct ziet. Wie hier komt wonen, wordt in de rij bij de bakker meteen gekeurd op herkomst. De binnenverhuizer kiest zijn nieuwe huis op de afstand tot diezelfde bakker."},
+  {"p": "Vergeleken met de rest van het land is de Amsterdammer opvallend honkvast. Landelijk kwam 47,5 procent van de binnenlandse verhuizers uit een andere gemeente. In Amsterdam was dat 31,3 procent. Een Amsterdamse sleutel geef je pas af als er twee straten verderop een nieuwe voor je klaarligt. Liefst met een balkon op het zuiden en een bakker op de hoek die je al kent."},
+  {"getal": "62.165", "tekst": "Amsterdammers vertrokken in 2025 naar een andere Nederlandse gemeente. Dat zijn er 20.949 meer dan er uit de rest van Nederland binnenkwamen."},
+  {"tussenkop": "Waar gaan de vertrekkers heen?"},
+  {"p": "Het buitenland van de vertrekkers ligt vaak verrassend dichtbij. Volgens dezelfde CBS-cijfers verhuisden vorig jaar 447 Amsterdammers naar Waterland, 241 naar Landsmeer en 215 naar Oostzaan. Emigratie waarbij je met de fiets nog op tijd bent voor de borrel in de Jordaan. In Landsmeer komt ruim driekwart van de nieuwe inwoners uit een andere gemeente. Daar is iedereen import, dus valt het niemand op."},
+  {"p": "Dat de stad toch groeit, komt door het buitenland. Amsterdam telde eind 2025 941.927 inwoners, 7.401 meer dan een jaar eerder. Zonder de 50.803 nieuwkomers van over de grens was de stad gekrompen. Zonder de 90.309 binnenverhuizers hadden de hijsbalken op de grachtenpanden een rustig jaar gehad."},
+  {"tussenkop": "Wat betekent dit voor de Amsterdammer?"},
+  {"p": "Weinig, behalve dat je nieuwe buurman grote kans heeft ook al ergens je buurman te zijn geweest. Het verklaart wel waarom de bezichtiging van een tweekamerwoning in Oost aanvoelt als een buurtborrel. Wie daarna toch tekent, ontdekt soms nog dat <a href=\"/nieuws/2026-12-09-erfpacht-nieuwbouw-hypotheek-grond/\">de grond onder het huis er niet bij zit</a>."},
+  {"p": "Het CBS telt overigens personen en geen huishoudens. Een stel dat samen van de Kinkerstraat naar de Jan Pieter Heijestraat verhuist, telt dus twee keer. Zo haalt Amsterdam elk jaar de aantallen van een volksverhuizing zonder dat iemand de ring uit hoeft."},
+  {"p": "Bij de meeste Amsterdammers hoeven de verhuisdozen ook niet ver. Ze gaan naar de overkant van de gracht en blijven daar tien jaar dicht."}
+ ],
+ "bronnen": [
+  {"naam": "CBS StatLine, verhuisde personen per gemeente", "url": "https://opendata.cbs.nl/#/CBS/nl/dataset/60048ned/table"},
+  {"naam": "CBS StatLine, bevolkingsontwikkeling per gemeente", "url": "https://opendata.cbs.nl/#/CBS/nl/dataset/37230ned/table"},
+  {"naam": "AD", "url": "https://www.ad.nl/amsterdam/verhuiscijfers-cbs-helft-van-de-verhuizers-in-amsterdam-is-import~a3dda47c4/"},
+  {"naam": "Groot-Waterland", "url": "https://groot-waterland.nl/2026/12/14/verhuizen/"}
+ ]
+}
