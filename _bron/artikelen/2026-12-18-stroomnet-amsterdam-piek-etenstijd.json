@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-18-stroomnet-amsterdam-piek-etenstijd",
+ "datum": "2026-12-18",
+ "tijd": "19:00",
+ "type": "nieuws",
+ "rubriek": "Energie",
+ "titel": "Stroomnet in Amsterdam om zes uur 47 procent drukker: de wasmachine moet tot negen uur wachten",
+ "seo_titel": "Stroomnet Amsterdam het drukst tussen 18.00 en 19.00 uur",
+ "lede": "Tussen zes en zeven uur 's avonds gaat er door de kabels van een Amsterdamse woonbuurt 47 procent meer stroom dan gemiddeld. De hele stad kookt tegelijk, terwijl de wasmachine op een halve meter van de kookplaat tot negen uur moet wachten.",
+ "seo_beschrijving": "Amsterdammers gebruiken tussen 18.00 en 19.00 uur de meeste stroom: in een woonbuurt 47 procent meer dan gemiddeld, blijkt uit cijfers van de netbeheerders.",
+ "beeld": "/img/artikelen/2026-12-18-stroomnet-amsterdam-piek-etenstijd.jpg",
+ "beeld_alt": "Grachtenpanden in de schemering met achter bijna elk raam het licht aan, met op de voorgrond een rondvaartboot vol kerstlampjes.",
+ "beeld_bron": "Foto: Sávio Félix via Unsplash",
+ "beeld_focus": [
+  0.45,
+  0.45
+ ],
+ "blokken": [
+  {
+   "p": "Om twee minuten voor zes is het in de gemiddelde Amsterdamse keuken nog stil. Om zes uur gaat de kookplaat aan, dan de afzuigkap, de airfryer en de laptop met het recept. Een minuut later doen de buren hetzelfde. Onder de straat voelen de kabels het meteen."
+  },
+  {
+   "p": "Inwoners van Amsterdam gebruiken tussen 18.00 en 19.00 uur de meeste stroom, meldt het AD op basis van cijfers van de netbeheerders over oktober 2025 tot en met september 2026. Op het drukste moment van die avondspits gaat er in een woonbuurt 47 procent meer stroom door de kabels dan gemiddeld op een dag. In welke buurt de piek het hoogst is, staat in het AD. Grote kans dat het de buurt is waar u net het water opzette."
+  },
+  {
+   "getal": "47%",
+   "tekst": "meer stroom door de kabels van een Amsterdamse woonbuurt op het drukste moment van de avondspits dan gemiddeld op een dag"
+  },
+  {
+   "tussenkop": "Waarom is het stroomnet om zes uur zo druk?"
+  },
+  {
+   "p": "Iedereen komt rond dezelfde tijd thuis en zet rond dezelfde tijd alles aan. Daarom loopt sinds 23 november een landelijke campagne van het ministerie van Economische Zaken en Klimaat die vraagt om de stroompiek tussen 16.00 en 21.00 uur te vermijden. Koken mag gewoon, net als tv kijken en het licht aandoen. De wasmachine, de droger en de vaatwasser gaan liefst vóór vier uur of na negen uur aan."
+  },
+  {
+   "p": "Dat advies is geschreven voor een huis met een bijkeuken. In een Amsterdamse benedenwoning staat de wasmachine onder het aanrecht, op een halve meter van de kookplaat. Hij kijkt de hele avond toe hoe er gekookt wordt en mag zelf pas om negen uur beginnen. Het is de enige bewoner van de stad met een avonddienst die hij niet zelf heeft gekozen."
+  },
+  {
+   "tussenkop": "Wat doen de netbeheerders eraan?"
+  },
+  {
+   "p": "De netbeheerders leggen dikkere kabels en bouwen extra stroomstations, schrijft de Rijksoverheid. Dat kost tijd. Intussen moeten bedrijven soms wachten op een nieuwe of zwaardere aansluiting en kunnen nieuwe woonwijken niet altijd op het net. Hoe lang werk onder en boven de straat in deze stad duurt, weten ze in West sinds <a href=\"/nieuws/2026-12-17-brug-108-de-clercqstraat-friet/\">brug 108</a>: wie op dikkere kabels wacht, kookt voorlopig gewoon om zes uur."
+  },
+  {
+   "p": "Hoe het voelt als het net er helemaal mee ophoudt, merkte West eind november al bij een <a href=\"/nieuws/2026-12-01-stroomstoring-west-generale-repetitie/\">stroomstoring</a>. Dat was een stuk stiller dan zes uur 's avonds."
+  },
+  {
+   "tussenkop": "Hoe ontloop je de piek binnen de ring?"
+  },
+  {
+   "lijst": [
+    "Kook om vijf uur. U zit dan nog steeds in de piek, maar wel vóór de buren.",
+    "Zet de vaatwasser na negen uur aan. De benedenburen horen dan eindelijk iets anders dan de buurman die zijn fiets naar boven sleept.",
+    "Bestel eten. Dan kookt een restaurant op een andere meter en fietst de bezorger op zijn eigen accu."
+   ],
+   "vinkjes": false
+  },
+  {
+   "p": "Dit artikel ging om 19.00 uur online, precies na het drukste uur van het net. U kunt het met een gerust hart lezen. Uw telefoon laadt u straks op, na negen uur."
+  }
+ ],
+ "doorstuur": "Stuur door naar die huisgenoot die elke avond om tien over zes de wasmachine aanzet, precies tussen de pasta en de airfryer",
+ "bron": "AD",
+ "bron_url": "https://www.ad.nl/amsterdam/stroomnet-in-amsterdam-is-rond-etenstijd-47-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a9587e97/",
+ "bronnen": [
+  {
+   "naam": "AD",
+   "url": "https://www.ad.nl/amsterdam/stroomnet-in-amsterdam-is-rond-etenstijd-47-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a9587e97/"
+  },
+  {
+   "naam": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/23/landelijke-campagne-nieuwe-energie-roept-nederlanders-op-stroompiek-te-vermijden"
+  }
+ ]
+}
