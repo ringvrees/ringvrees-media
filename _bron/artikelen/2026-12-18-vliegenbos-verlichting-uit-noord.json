@@ -1,0 +1,34 @@
+{
+ "slug": "2026-12-18-vliegenbos-verlichting-uit-noord",
+ "datum": "2026-12-18",
+ "tijd": "12:00",
+ "type": "nieuws",
+ "rubriek": "Stad",
+ "titel": "Lantaarns in het Vliegenbos gaan voorgoed uit: Noord krijgt wat de binnenstad nooit heeft",
+ "seo_titel": "Verlichting Vliegenbos in Noord blijft 's nachts uit",
+ "lede": "In het Vliegenbos in Noord blijven de lantaarns voortaan 's nachts uit, voor de planten en dieren. Het is het eerste stuk Amsterdam dat donker is omdat iemand dat zo bedoeld heeft en niet omdat er weer een fietslampje is gestolen.",
+ "seo_beschrijving": "De straatverlichting in het Vliegenbos in Amsterdam-Noord blijft na een proef van twee jaar tussen 23.00 en 05.00 uur uit. Ook tuinparken gaan op zwart.",
+ "beeld": "/img/artikelen/2026-12-18-vliegenbos-verlichting-uit-noord.jpg",
+ "beeld_alt": "Een brandende lantaarn aan een gracht in de binnenstad bij schemering, met grachtenpanden en fietsen erachter. Zo ziet het er in het Vliegenbos na elf uur dus niet meer uit.",
+ "beeld_bron": "Foto: flickch via Unsplash",
+ "beeld_focus": [0.3, 0.4],
+ "doorstuur": "Stuur door naar die vriend in Noord die 's avonds altijd 'nog even door het bos' naar huis fietst en nu een lampje moet kopen dat niet gestolen wordt",
+ "bronnen": [
+  {"naam": "NH Nieuws", "url": "https://www.nhnieuws.nl/nieuws/366654/verlichting-in-vliegenbos-permanent-uit-na-proef-gemeente"},
+  {"naam": "AT5", "url": "https://www.at5.nl/artikelen/241708/verlichting-in-vliegenbos-permanent-uit-na-proef-gemeente"},
+  {"naam": "NH Nieuws (tuinparken)", "url": "https://www.nhnieuws.nl/nieuws/366578/gemeente-amsterdam-schakelt-verlichting-uit-tuinparken"},
+  {"naam": "Amsterdam Light Festival", "url": "https://amsterdamlightfestival.com/en/dates-hours"}
+ ],
+ "blokken": [
+  {"p": "Om elf uur 's avonds gaat in twee delen van Amsterdam tegelijk het licht uit. In de binnenstad doven de kunstwerken van het Light Festival, waar tot 17 januari elke avond rondvaartboten vol bezoekers langs varen. Aan de overkant van het IJ gaan de lantaarns in het Vliegenbos uit. Het verschil: het Vliegenbos doet het voor de planten en dieren. En daar komt geen boot langs."},
+  {"p": "De straatverlichting in het bos in Noord blijft voortaan tussen 23.00 en 05.00 uur uit, meldt NH Nieuws. De lantaarns gingen ruim twee jaar geleden als proef op zwart, omdat er planten en dieren uit het bos verdwenen. Volgens de gemeente heeft het donker een positief effect op de natuur. De gevolgen voor de sociale veiligheid bleken beperkt. Het stadsdeel noemt het Vliegenbos een van de eerste plekken in de stad die bewust donker zijn."},
+  {"tussenkop": "Waarom gaat de verlichting in het Vliegenbos uit?"},
+  {"p": "Volgens stadsdeel Noord is veel kunstlicht niet goed voor mens en dier. Het is ook niet gezond voor het bioritme. Het bos is daarmee het zeldzaamste wat Amsterdam te bieden heeft: een plek waar het 's nachts gewoon nacht is. In de binnenstad betalen mensen een kaartje om naar licht te kijken. In Noord krijg je het donker er gratis bij, zonder audiotour."},
+  {"p": "Dat het stadsdeel zelf zegt dat het besluit 'niet lichtzinnig' is genomen, is waarschijnlijk de beste woordgrap die een Amsterdams bestuur in jaren heeft gemaakt. Wij gaan ervan uit dat het per ongeluk was."},
+  {"tabel": {"kop": ["", "Light Festival", "Vliegenbos"], "rijen": [["Licht aan", "16.30 tot 23.00 uur", "tot 23.00 uur"], ["Licht uit", "23.00 uur", "23.00 uur"], ["Toegang", "kaartje voor de boot", "gratis"], ["Publiek", "toeristen", "planten en dieren"]]}},
+  {"tussenkop": "Gaan ook de tuinparken in Noord op zwart?"},
+  {"p": "Ja, als proef. Sinds begin deze maand is de verlichting in de tuinparken De Molen, Buikslotermeer en Wijkergouw tussen 18.00 en 23.00 uur half aan. Daarna is het tot vijf uur helemaal donker. 'Tuinparken hebben geen bewoners,' legt de gemeente uit. Wat daar 's nachts wel rondscharrelt telt kennelijk niet mee. Dat betaalt ook geen erfpacht."},
+  {"p": "Noord zegt de proef goed te volgen en ook naar omwonenden te luisteren die zich zorgen maken over de veiligheid. Op recreatieve parken gaat het licht voorlopig niet uit. Noord blijft wel het stadsdeel dat de stad het eerst laat zien hoe het anders kan, net als bij <a href=\"/nieuws/2026-12-16-stadswarmte-zuid-duurder-dan-noord/\">de stadswarmte</a>, waar Noord warm douchet op het afval van de rest."},
+  {"p": "Een binnenstad die zichzelf elke winter met kunstlicht verkoopt, leert dus van een bos waar ze in 2022 voor het eerst in dertig jaar op grote schaal bomen plantten. Wie na elf uur nog door het Vliegenbos fietst, ziet voor het eerst in jaren de sterren boven Amsterdam. Of in elk geval de bouwlampen van het Hamerkwartier."}
+ ]
+}
