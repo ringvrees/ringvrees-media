@@ -1,0 +1,102 @@
+{
+ "slug": "2026-12-22-niemand-22660-lege-woningen",
+ "datum": "2026-12-22",
+ "tijd": "12:00",
+ "type": "nieuws",
+ "rubriek": "Vastgoed",
+ "titel": "Niemand vindt nog een woning in Amsterdam: hij heeft er nu 22.660",
+ "seo_titel": "22.660 lege woningen in Amsterdam",
+ "lede": "Volgens het CBS stonden op 1 januari 22.660 woningen in Amsterdam leeg, het hoogste aantal sinds 2020. Niemand staat er ingeschreven. Dat maakt hem de succesvolste woningzoeker van de stad.",
+ "seo_beschrijving": "In Amsterdam stonden op 1 januari 2026 volgens het CBS 22.660 woningen leeg. In Grachtengordel-West is het ruim een op de negen.",
+ "beeld": "/img/artikelen/2026-12-22-niemand-22660-lege-woningen.jpg",
+ "beeld_alt": "Rij grachtenpanden aan het Damrak in Amsterdam in het donker, met verlichte ramen naast donkere ramen",
+ "beeld_bron": "Foto: Max van den Oetelaar via Unsplash",
+ "beeld_focus": [
+  0.4,
+  0.45
+ ],
+ "doorstuur": "Stuur door naar die vriend die bij elke bezichtiging een motivatiebrief met foto van zijn kat inlevert",
+ "bronnen": [
+  {
+   "naam": "CBS, Landelijke Monitor Leegstand 2026",
+   "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/48/landelijke-monitor-leegstand-2026"
+  },
+  {
+   "naam": "AD",
+   "url": "https://www.ad.nl/amsterdam/voor-het-tweede-jaar-op-rij-iets-meer-leegstaande-woningen-in-amsterdam~ae711d8c/"
+  },
+  {
+   "naam": "NH Nieuws",
+   "url": "https://www.nhnieuws.nl/nieuws/338757/leegstand-woning-verkort-van-460-naar-157-dagen-door-nieuwe-regels-gemeente-amsterdam"
+  },
+  {
+   "naam": "Leegstandverordening Amsterdam",
+   "url": "https://lokaleregelgeving.overheid.nl/CVDR684070/"
+  }
+ ],
+ "blokken": [
+  {
+   "p": "Hij schreef nooit een motivatiebrief. Hij stuurde geen vrolijke foto mee, beloofde de verhuurder geen rust en vroeg ook niet of de kat mee mocht. Toch heeft Niemand in Amsterdam 22.660 adressen op zijn naam."
+  },
+  {
+   "p": "Het cijfer komt uit de Landelijke Monitor Leegstand van het CBS. Op 1 januari 2026 stond 5 procent van de onderzochte Amsterdamse woningen administratief leeg. In heel Nederland is dat 2 procent. Het aantal steeg voor het tweede jaar op rij, meldt het AD. Administratief leeg wil zeggen dat er volgens de registers geen bewoner staat ingeschreven, geen bedrijf zit en ook geen ander gebruik bekend is. Het CBS heeft niet aangebeld. Er had toch Niemand opengedaan."
+  },
+  {
+   "tussenkop": "Niemand houdt van de gracht"
+  },
+  {
+   "p": "Smaak heeft hij. In Grachtengordel-West staan 510 van de 4.360 woningen leeg, ruim een op de negen. De buren zijn dol op hem. Hij verbouwt niet, zet zijn bakfiets nooit voor jouw deur en is het op elke VvE-vergadering met iedereen eens."
+  },
+  {
+   "tabel": {
+    "kop": [
+     "Wijk",
+     "Lege woningen",
+     "Aandeel"
+    ],
+    "rijen": [
+     [
+      "Grachtengordel-West",
+      "510",
+      "12%"
+     ],
+     [
+      "Grachtengordel-Zuid",
+      "380",
+      "11%"
+     ],
+     [
+      "Museumkwartier",
+      "620",
+      "9%"
+     ],
+     [
+      "Willemspark",
+      "250",
+      "9%"
+     ],
+     [
+      "Heel Amsterdam",
+      "22.660",
+      "5%"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "De hoogste percentages liggen buiten het centrum: 26 procent in IJburg-Oost en 19 procent in Sloterdijk-West. Bijna geen van die woningen stond een jaar eerder ook al leeg. Aan de gracht is dat anders. Van de 510 lege woningen in Grachtengordel-West waren er 300 een jaar eerder ook al leeg. Daar is Niemand echt geworteld."
+  },
+  {
+   "tussenkop": "Bij Niemand brandt gewoon licht"
+  },
+  {
+   "p": "In de hele stad stonden 8.160 woningen een jaar eerder ook al leeg. Voor die groep keek het CBS naar het energieverbruik. Op 5.550 adressen ging er zoveel gas of stroom doorheen dat ze na die correctie niet meer als leeg meetellen. Er blijven 2.610 woningen over. Op al die andere adressen zet Niemand dus koffie, draait hij een wasje en kijkt hij tot laat series. Voor <a href=\"/nieuws/2026-12-18-stroomnet-amsterdam-piek-etenstijd/\">de stroompiek rond etenstijd</a> zochten we nog een verdachte."
+  },
+  {
+   "p": "Eigenaren moeten een lege woning na zes maanden bij de gemeente melden. Binnen twee maanden volgt dan een leegstandoverleg. Wie niet meldt riskeert een boete. Bij de evaluatie in 2024 waren er drie uitgedeeld. Wel stond een woning sinds de strengere regels van 2023 gemiddeld 157 dagen leeg, tegen 460 dagen daarvoor. Niemand moet tegenwoordig dus vaker verhuizen. Ook dat hoort bij wonen in Amsterdam."
+  },
+  {
+   "p": "Loop je met kerst over de Herengracht, zwaai dan gerust even naar binnen. Niemand zwaait terug."
+  }
+ ]
+}
