@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-23-a10-zuid-schuift-vijf-meter-op",
+ "datum": "2026-12-23",
+ "tijd": "08:00",
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "Binnen de ring is vol: Amsterdam schuift de A10 komende zomer vijf meter op",
+ "seo_titel": "A10 Zuid in 2027 weken dicht en vijf meter verlegd",
+ "lede": "De A10 Zuid gaat in 2027 weer wekenlang dicht, waarvan drie weken achter elkaar in juli. In die tijd verhuist de snelweg een paar meter naar buiten en komt er zomaar grond bij binnen de ring.",
+ "seo_beschrijving": "De A10 Zuid gaat in 2027 wekenlang dicht voor Zuidasdok: drie weken in juli, twee in augustus en twee in oktober. De snelweg schuift ongeveer vijf meter op.",
+ "beeld": "/img/artikelen/2026-12-23-a10-zuid-schuift-vijf-meter-op.jpg",
+ "beeld_focus": [
+  0.5,
+  0.5
+ ],
+ "beeld_alt": "De A10 Zuid over de Amstel in Amsterdam van bovenaf, met de sporen van trein en metro tussen de twee rijbanen",
+ "beeld_bron": "Foto: Lennart Schulz via Unsplash",
+ "doorstuur": "Stuur door naar die vriend in Buitenveldert die al jaren zegt dat hij bijna binnen de ring woont",
+ "blokken": [
+  {
+   "p": "Er zijn steden die uitbreiden met een nieuwe wijk. Amsterdam pakt de ring zelf op en legt hem een stukje verderop weer neer."
+  },
+  {
+   "p": "Dat gebeurt bij de Zuidas. Daar begint in 2027 de bouw van de tunnel waar de A10 Zuid straks doorheen moet. Tussen de snelweg en de kantoren is te weinig plek voor een bouwplaats. Daarom schuift de weg over een lengte van een kilometer ongeveer vijf meter op, richting de sporen van trein en metro. Vooral de binnenring is aan de beurt, de rijbaan richting Schiphol. Die ligt aan de stadskant en gaat dus naar buiten."
+  },
+  {
+   "tussenkop": "Vijfduizend vierkante meter erbij"
+  },
+  {
+   "p": "Reken even mee. Een kilometer lang en vijf meter breed: dat is 5.000 vierkante meter die straks binnen de ring ligt en nu nog snelweg heet. Haaks ingeparkeerd passen er precies 400 auto's op. De eerste bewoner van Zuid heeft vermoedelijk al gevraagd of dat met een vergunning kan."
+  },
+  {
+   "getal": "5.000 m²",
+   "tekst": "extra binnen de ring, als je een kilometer snelweg vijf meter opschuift (eigen berekening)"
+  },
+  {
+   "p": "Wie er wil gaan wonen, moet nog even geduld hebben. De strook wordt eerst jarenlang bouwput. Daarmee is hij vanaf dag één volledig ingeburgerd."
+  },
+  {
+   "tussenkop": "Wanneer is de A10 Zuid dicht in 2027?"
+  },
+  {
+   "p": "Een snelweg til je niet op terwijl er mensen overheen rijden. Zuidasdok, het project achter de verbouwing, plant het werk daarom zoveel mogelijk in vakanties en lange weekenden. Dan is het rustiger op de weg. De grote afsluitingen op een rij, zoals AT5 ze meldt:"
+  },
+  {
+   "lijst": [
+    "<b>Juli:</b> binnenring drie weken dicht, richting de A4, Schiphol en Rotterdam.",
+    "<b>Augustus:</b> buitenring twee weken dicht, richting de A1 en de A2.",
+    "<b>Laatste twee weken van oktober:</b> weer dicht richting de A1 en de A2.",
+    "<b>Meivakantie:</b> ook dan wordt er veel gewerkt."
+   ]
+  },
+  {
+   "p": "In juli gaat naar verwachting ook <a href=\"/nieuws/2026-12-07-ijtunnel-dicht-langzaam-verkeer/\">de IJtunnel</a> dicht, voor bijna anderhalf jaar. De Arenatunnel is dan al sinds juni gesloten. Volgens de organisatie zijn de afsluitingen 'zorgvuldig afgestemd' met andere projecten in de regio. Dat klopt: ze beginnen vrijwel tegelijk."
+  },
+  {
+   "p": "De trein biedt beperkt uitkomst. Vanaf 1 augustus zijn op station Zuid negen maanden lang twee van de vier sporen in gebruik, omdat de stationspassage een breder dak krijgt."
+  },
+  {
+   "tussenkop": "Drie weken zonder uitgang"
+  },
+  {
+   "p": "Voor wie last heeft van <a href=\"/nieuws/symptomen-van-ringvrees/\">ringvrees</a> breekt een mooie zomer aan. Drie weken lang hoef je niet meer uit te leggen waarom je die verjaardag in Hoofddorp overslaat. Je had zó graag gewild."
+  },
+  {
+   "p": "De tunnel moet in 2035 klaar zijn. Dan verdwijnt de A10 bij de Zuidas ruim een kilometer lang onder de grond en is de rand van de beschaving daar met het blote oog niet meer te zien. Neem voor de zekerheid een kaart mee."
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Zuidas.nl",
+   "url": "https://zuidas.nl/en/blog/2025/06/20/moving-the-a10-zuid-for-the-construction-of-a-tunnel/"
+  },
+  {
+   "naam": "AT5",
+   "url": "https://www.at5.nl/artikelen/241821/a10-zuid-volgend-jaar-weer-wekenlang-dicht-zelfs-voor-periode-van-drie-weken"
+  },
+  {
+   "naam": "Rijkswaterstaat",
+   "url": "https://www.rijkswaterstaat.nl/wegen/projectenoverzicht/a10-zuidzuidasdok-betere-bereikbaarheid-amsterdam-en-noordelijke-randstad/planning"
+  }
+ ]
+}
