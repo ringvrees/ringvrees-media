@@ -1,0 +1,41 @@
+{
+ "slug": "2026-12-23-elektrische-ponten-geheim-bedrag",
+ "datum": "2026-12-23",
+ "tijd": "19:00",
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "Scheepswerven mogen beslist niet weten dat Amsterdam veel meer betaalt voor vier ponten",
+ "seo_titel": "Elektrische ponten Amsterdam op zijn vroegst eind 2030",
+ "lede": "De gemeenteraad trekt extra geld uit voor vier elektrische ponten over het IJ. Hoeveel is strikt geheim, om de onderhandelingen niet te schaden. Dat het 'aanzienlijk' meer is, staat gewoon in het besluit.",
+ "seo_beschrijving": "Amsterdam trekt extra geld uit voor vier elektrische ponten over het IJ. Het bedrag is geheim, een bouwer is er nog niet. De eerste vaart eind 2030 of begin 2031.",
+ "beeld": "/img/artikelen/2026-12-23-elektrische-ponten-geheim-bedrag.jpg",
+ "beeld_alt": "Een roze beschilderde pont vol passagiers vaart over het IJ in Amsterdam, met de woontorens van Overhoeks in Noord op de achtergrond",
+ "beeld_bron": "Foto: Fons Heijnsbroek via Unsplash",
+ "beeld_focus": [0.5, 0.65],
+ "doorstuur": "Stuur door naar die vriend die op Marktplaats 'bieden vanaf' leest en meteen zijn hoogste bod noemt",
+ "blokken": [
+  {"p": "Ergens in het stadhuis ligt een geheime financiële bijlage. Er staat een bedrag in dat geen enkele scheepswerf mag zien. Een werf die weet wat de stad te besteden heeft, zou zijn prijs daar weleens op kunnen afstemmen."},
+  {"p": "Het gaat om vier elektrische ponten tussen Centraal Station en Noord. Daar was al 33,94 miljoen euro voor gereserveerd. Dat bleek te weinig. De gemeenteraad stemde daarom in met extra geld, meldt AT5. Hoeveel precies houdt de gemeente voor zich. In het raadsbesluit staat alleen dat de kosten 'aanzienlijk hoger zijn dan voorzien'."},
+  {"getal": "€ ██,██", "tekst": "miljoen legt Amsterdam bij voor vier elektrische ponten. Het bedrag is geheim, het woord 'aanzienlijk' niet."},
+  {"p": "Op de Albert Cuyp heet dat afdingen met je portemonnee open. Je zegt niets, je kijkt streng en intussen telt de koopman mee."},
+  {"tussenkop": "Waarom zijn er nog geen elektrische ponten?"},
+  {"p": "De vier hadden er in 2024 al moeten zijn. Er meldde zich alleen geen werf die aan de eisen kon voldoen. Een pont ligt maar kort aan de kant en moet in die tijd genoeg stroom kunnen laden. Ook de bouw bleek duurder dan verwacht. Gevraagd werd een boot die nooit stilligt en altijd aan de stekker hangt."},
+  {"p": "Er komen ook twee laadstations bij, op de Buiksloterweg en het IJplein, schrijft GVB Veren in zijn jaarverslag. Het zijn vermoedelijk de enige laadplekken in de stad waar niemand zijn auto drie dagen laat staan."},
+  {"tussenkop": "Wanneer vaart de eerste elektrische pont?"},
+  {"lijst": [
+    "<b>Plan uit 2022:</b> vanaf 2024.",
+    "<b>Jaarverslag over 2025:</b> begin 2029.",
+    "<b>Nu:</b> eind 2030 of begin 2031, als alles volgens plan verloopt."
+  ]},
+  {"p": "Een bouwer is er nog niet. De woordvoerder van wethouder Moeskops heeft er alle vertrouwen in dat de ponten op tijd komen. Dat kan ook moeilijk misgaan, want 'op tijd' vaart in dit project al jaren netjes mee."},
+  {"tussenkop": "Blind bieden, maar dan op een boot"},
+  {"p": "Deel de eerste 33,94 miljoen door vier en je komt op bijna 8,5 miljoen euro per pont. Dat was dus de vraagprijs. Wie weleens een huis heeft gezocht en <a href=\"/nieuws/2026-12-16-overbiedindex-amsterdam/\">de Overbiedindex</a> kent, weet wat er daarna komt: een gesloten envelop, een onbekend bedrag erboven en een makelaar die zegt dat er veel belangstelling is. Dat laatste ontbreekt hier nog."},
+  {"p": "Aan passagiers ligt het niet. In 2025 werden er zo'n 29 miljoen ritten over het IJ gemaakt. De teller was geregeld stuk en het kunnen er ook 28 of 30 miljoen zijn. Dat getal is dan weer openbaar."},
+  {"p": "Voor de reiziger verandert er voorlopig niets. <a href=\"/nieuws/de-pont-naar-noord-amsterdam/\">De pont naar Noord</a> blijft gratis en is in een minuut of vijf aan de overkant. Zijn elektrische opvolger doet er tot nu toe zeven jaar over."}
+ ],
+ "bronnen": [
+  {"naam": "AT5", "url": "https://www.at5.nl/artikelen/241837/vanaf-2030-moeten-4-ponten-elektrisch-varen-maar-een-bouwer-vinden-is-nog-niet-gelukt"},
+  {"naam": "GVB Veren, Jaarverslag 2025", "url": "https://over.gvb.nl/content/uploads/2026/05/Jaarverslag-2025-8.pdf"},
+  {"naam": "IamExpat", "url": "https://www.iamexpat.nl/lifestyle/lifestyle-news/amsterdam-introduce-four-new-electric-ferries-2024"}
+ ]
+}
