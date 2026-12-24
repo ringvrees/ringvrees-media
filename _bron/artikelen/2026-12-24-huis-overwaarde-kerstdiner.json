@@ -1,0 +1,36 @@
+{
+ "slug": "2026-12-24-huis-overwaarde-kerstdiner",
+ "datum": "2026-12-24",
+ "tijd": "12:00",
+ "type": "nieuws",
+ "rubriek": "Vastgoed",
+ "titel": "Amsterdams huis verdient 226.000 euro met stilstaan en eist vanavond het hoofd van de tafel",
+ "seo_titel": "Huis in Amsterdam: 226.000 euro overwaarde",
+ "lede": "Een koophuis in Amsterdam is gemiddeld 226.000 euro meer waard dan de eigenaar ervoor betaalde. Vanavond schuift de best verdienende van het gezin aan. Hij neemt de muren mee.",
+ "seo_beschrijving": "Een koopwoning in Amsterdam heeft volgens Calcasa gemiddeld 226.000 euro overwaarde. Samen zijn ze goed voor 28,5 miljard euro.",
+ "beeld": "/img/artikelen/2026-12-24-huis-overwaarde-kerstdiner.jpg",
+ "beeld_alt": "Smal bakstenen grachtenpand met klokgevel en hoge ramen in Amsterdam",
+ "beeld_bron": "Foto: Jorgen Hendriksen via Unsplash",
+ "beeld_focus": [0.48, 0.5],
+ "doorstuur": "Stuur door naar die oom die elk kerstdiner vertelt wat hij in 1993 voor zijn huis betaalde",
+ "bronnen": [
+  {"naam": "Calcasa, WOX Kwartaalbericht derde kwartaal 2026", "url": "https://calcasa.nl/onderzoek/2026-q3-wox-kwartaalbericht/"},
+  {"naam": "AD", "url": "https://www.ad.nl/amsterdam/gemiddeld-226-000-euro-overwaarde-op-een-huis-in-amsterdam~abe95d29/"},
+  {"naam": "Calcasa, WOX Kwartaalbericht derde kwartaal 2024", "url": "https://bouwenuitvoering.nl/wp-content/uploads/2024/11/Calcasa_WOX_2024K3.pdf"}
+ ],
+ "blokken": [
+  {"p": "Het heeft dit jaar geen dag gewerkt. Het nam nooit de telefoon op, sloeg elke borrel over en liet twee keer de regen binnen. Toch bracht niemand in het gezin zoveel geld in als het huis."},
+  {"p": "Onderzoeksbureau Calcasa vergeleek de huidige waarde van koopwoningen met de prijs bij de laatste verkoop. In Amsterdam scheelt dat gemiddeld 226.000 euro. Het gaat om bijna 126.000 woningen die sinds 1 januari 1993 minstens één keer zijn verkocht. Samen zijn ze goed voor 28,5 miljard euro aan overwaarde. Geen andere gemeente komt daaraan."},
+  {"tussenkop": "De langste zitter krijgt het grootste stuk"},
+  {"p": "Aan tafel geldt een strenge rangorde. Een Nederlandse woning die in 1993 voor het laatst werd verkocht staat gemiddeld bijna 446.000 euro in de plus. Wie dit jaar pas kocht zit op 11.000 euro en mag de borden afruimen."},
+  {"tabel": {"kop": ["Laatst gekocht in", "Gemiddelde overwaarde (heel Nederland)"], "rijen": [["1993", "€ 446.000"], ["2008", "€ 258.000"], ["2024", "€ 73.000"], ["2025", "€ 31.000"], ["2026", "€ 11.000"]]}},
+  {"p": "Ook opvallend is het energielabel. Woningen met label G hebben landelijk de hoogste overwaarde, bijna 196.000 euro. Bij label A is dat ongeveer 184.000. Volgens Calcasa komt dat doordat slecht geïsoleerde huizen vaak ouder zijn en langer geleden zijn gekocht. Houd je vanavond bij het voorgerecht je jas aan, dan zit je dus bij geld."},
+  {"tussenkop": "De familie uit Haarlem is er ook"},
+  {"p": "Per woning is Amsterdam niet de rijkste gast. Haarlem komt gemiddeld op 278.000 euro en Utrecht op 277.000. Bloemendaal voert de lijst aan met 476.000 en had al gegeten. Almere zit op 213.000 euro, maar 13.000 minder dan wij. Dat gesprek voeren we na het toetje, als de kaarsen uit zijn."},
+  {"p": "Er is nog iets waar het huis liever niet over begint. Bij de vorige meting, twee jaar geleden, kwam Calcasa voor Amsterdam uit op 281.000 euro. Landelijk bleef het gemiddelde in die tijd gelijk op 220.000. Pas gekochte woningen drukken zo'n gemiddelde, legt het bureau uit. Er ging dus 55.000 euro af zonder dat er ook maar één huis van zijn plek kwam. De rest van de familie heeft daar een verbouwing voor nodig. <a href=\"/nieuws/2026-12-23-bouwhekindex-amsterdam/\">In het Museumkwartier</a> weten ze daar alles van."},
+  {"tussenkop": "Rijk tot aan de voordeur"},
+  {"p": "Echt op tafel ligt het geld niet. Overwaarde is het verschil tussen twee prijzen. Wie het bedrag op zijn rekening wil zien, moet meestal eerst verkopen. Dan heb je 226.000 euro en sta je op kerstavond buiten."},
+  {"p": "Calcasa rekende ook uit wat er gebeurt als het misgaat. Dalen de prijzen elk jaar met 10 procent, dan is de gemiddelde overwaarde in Nederland in 2031 verdampt. Bij 3 procent per jaar duurt het tot 2045. Het huis hoorde het aan, kraakte even en vroeg of er nog aardappelen waren."},
+  {"p": "Afwassen doet het niet. Daar heeft het bewoners voor."}
+ ]
+}
