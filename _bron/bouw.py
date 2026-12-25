@@ -375,7 +375,7 @@ def editie(alle, vandaag):
     nr = (vandaag - eerste).days + 1
     return f"""<div class="editie"><div class="wrap">
   <p class="ed-naam">Ringvrees</p>
-  <div class="ed-regel"><span>Vers om 08:00 · 12:00 · 19:00</span><span class="ed-nr">Editie nr. {nr}</span><span>Oplage: alleen binnen de A10</span></div>
+  <div class="ed-regel"><span>Vers om 12:00 · 17:00</span><span class="ed-nr">Editie nr. {nr}</span><span>Oplage: alleen binnen de A10</span></div>
 </div></div>"""
 
 
@@ -539,7 +539,7 @@ def telbureau(alle, vandaag):
   <span class="tb-kl">Laatste: {esc(a['index']['ranglijst'][-1][0])} {esc(a['index']['ranglijst'][-1][1])}</span>
   <span class="meta">{nl_datum(datetime.date.fromisoformat(a['datum']))} {a['datum'][:4]}</span></a>""" for a in ix) + "</div></section>")
     if komend:
-        delen.append("<section><div class='tb-sec'><span class='tb-label'>Meetkalender</span><span class='meta'>Elke woensdag om 12:00</span></div><ol class='tb-kalender'>" + "".join(
+        delen.append("<section><div class='tb-sec'><span class='tb-label'>Meetkalender</span><span class='meta'>Binnenkort</span></div><ol class='tb-kalender'>" + "".join(
             f"""<li{' class="geheim"' if k.get('geheim') else ''}><div class="tb-datum">{datum_kort(k['datum'])}</div><div><p class="tb-kn h">{esc((k.get('geheim') or k)['naam'])}</p><p class="tb-vraag">{esc((k.get('geheim') or k)['vraag'])}</p></div>
   <div class="tb-instr"><span>Instrument</span><b>{esc((k.get('geheim') or k)['instrument'])}</b></div><span class="tb-status">{'Topgeheim' if k.get('geheim') else 'In voorbereiding'}</span></li>""" for k in komend[:6]) + "</ol></section>")
     werk = [("Turflijst", "We staan er zelf bij. Om 08:20 bij het schoolhek, om 07:45 bij de pont, op het drukste moment van de dag."),
@@ -555,17 +555,17 @@ def telbureau(alle, vandaag):
 <script>(function(){var a=document.getElementById("tbm"),e="hallo"+"@"+["ringvrees","nl"].join(".");a.href="mai"+"lto:"+e+"?subject=Tip%20voor%20het%20Telbureau";})();</script>""")
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Het Ringvrees Telbureau", "url": SITE + "/telbureau/",
           "inLanguage": "nl-NL", "genre": "satire", "isPartOf": {"@id": SITE + "/#site"}, "publisher": ORG,
-          "description": "Het satirische meetinstituut van Ringvrees: elke woensdag een nieuwe index over Amsterdam binnen de ring.",
+          "description": "Het satirische meetinstituut van Ringvrees, met indexen over Amsterdam binnen de ring.",
           "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + url_van(a), "name": a["index"]["naam"]} for i, a in enumerate(ix)]}}
     extra = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     n = len(ix)
     html = (kop("Het Ringvrees Telbureau: de indexen van Amsterdam | Ringvrees",
-                "Het Ringvrees Telbureau telt wat niemand telt: bakfietsen, havercappuccino's, bouwhekken en wachtrijen in Amsterdam. Elke woensdag een nieuwe index.",
+                "Het Ringvrees Telbureau telt wat niemand telt: bakfietsen, havercappuccino's, bouwhekken en wachtrijen in Amsterdam. Echte cijfers, onwetenschappelijke conclusies.",
                 "/telbureau/", ix[0]["beeld"] if ix else None, extra) + balk(vandaag) + f"""
 <section class="tb-kop"><div class="wrap tb-kop-in">
   <div class="tb-merk"><span>Het Ringvrees Telbureau</span><span>Opgericht 2026 · Gevestigd binnen de A10</span></div>
   <h1 class="h">Wij tellen wat niemand telt.</h1>
-  <p class="tb-lede">Het CBS telt inwoners, banen en huizen. Wij tellen bakfietsen, havercappuccino’s en bouwhekken. Elke woensdag om 12:00 publiceert het Telbureau een nieuwe index, gemeten binnen de ring met een turflijst, een stopwatch en een thermosfles.</p>
+  <p class="tb-lede">Het CBS telt inwoners, banen en huizen. Wij tellen bakfietsen, havercappuccino’s en bouwhekken. Zodra er iets opvallends uitkomt, publiceert het Telbureau een nieuwe index, gemeten binnen de ring met een turflijst, een stopwatch en een thermosfles.</p>
   <div class="tb-stempel">Volkomen<br>onweten&shy;schappelijk</div>
   <dl class="tb-cijfers"><div><dt class="h">{n}</dt><dd>{'index' if n == 1 else 'indexen'} gepubliceerd</dd></div><div><dt class="h">{len(buurten)}</dt><dd>buurten gemeten</dd></div><div><dt class="h">0</dt><dd>keer buiten de ring geweest</dd></div><div><dt class="h">{max(1, n)}</dt><dd>{'thermosfles' if max(1, n) == 1 else 'thermosflessen'} leeggedronken</dd></div></dl>
 </div></section>
