@@ -1,0 +1,44 @@
+{
+ "slug": "2026-12-25-linnaeusstraat-gouden-afsluiting",
+ "datum": "2026-12-25",
+ "tijd": "19:00",
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "Linnaeusstraat wint prijs voor afsluiting van het jaar en verdedigt de titel vanaf 4 januari",
+ "seo_titel": "Linnaeusstraat wint de Gouden Afsluiting 2026",
+ "lede": "AT5 heeft de Gouden Afsluiting 2026 uitgereikt aan de Linnaeusstraat in Oost. De winnaar is net halfopen, maar over tien dagen gaat het volgende stuk alweer uit elkaar. Zo blijf je aan de top.",
+ "seo_beschrijving": "De Linnaeusstraat in Amsterdam-Oost wint de Gouden Afsluiting 2026 van AT5. Vanaf 4 januari begint de volgende fase, het werk duurt tot december 2027.",
+ "beeld": "/img/artikelen/2026-12-25-linnaeusstraat-gouden-afsluiting.jpg",
+ "beeld_alt": "Een Amsterdamse winkelstraat ligt over de volle breedte open, met een graafmachine tussen het zand en de bouwhekken (niet de Linnaeusstraat)",
+ "beeld_bron": "Foto: Marek Lumi via Unsplash",
+ "beeld_focus": [0.45, 0.45],
+ "doorstuur": "Stuur door naar die vriendin bij het Oosterpark die al sinds februari zegt dat het bijna klaar is en feliciteer haar met haar straat",
+ "blokken": [
+  {"p": "De uitreiking was op een bouwplaats, bij het kerstontbijt in de keet. Er was een prijs en er was een oliebol. Een rode loper was zonder vergunning toch niet gelukt."},
+  {"p": "De Gouden Afsluiting bestaat echt. Het AT5-programma Het Verkeer geeft hem aan een project met veel impact op de buurt en de stad, waar de makers het vaakst op bezoek gingen. In de Linnaeusstraat waren ze dit jaar zes keer. Er zijn Amsterdammers die hun ouders minder zien."},
+  {"tussenkop": "Waarom wint de Linnaeusstraat?"},
+  {"p": "In februari begon de complete vernieuwing van de straat. Er kwamen nieuwe trambanen, haltes en asfalt. Onder de grond vonden de werkers oude gasleidingen, riolen, waterleidingen en telecomkabels die er al jaren lagen. Een gemiddelde Amsterdammer had er een kelderappartement van gemaakt."},
+  {"p": "Eén smet kleeft er aan de zege. De kruising met de Wijttenbachstraat ging in oktober twee maanden eerder open dan gepland. Voor een prijs met het woord afsluiting erin is dat een gedurfde keuze. Het stuk tussen het Oosterpark en de Polderweg is inmiddels ook klaar. Sinds 18 december kan iedereen er weer door."},
+  {"getal": "6 keer", "tekst": "kwam Het Verkeer in 2026 langs in de Linnaeusstraat. Dat is ongeveer eens per zeven weken, vaker dan de meeste vrienden die net buiten de ring zijn gaan wonen."},
+  {"tussenkop": "Hoelang duurt het werk nog?"},
+  {"p": "Rusten op lauweren is er niet bij. Op 4 januari begint het stuk vanaf de Polderweg tot aan de Ringdijk, waar de Oetewalerbrug ligt. Daar gaat opnieuw alles uit de grond. Dat deel moet eind juli af zijn. Vanaf 30 april doet ook het begin van de Middenweg mee en die gaat door tot en met december 2027. De titel blijft dus in de familie."},
+  {"tussenkop": "Wie maakt kans op de Gouden Afsluiting 2027?"},
+  {"p": "AT5 noemt geen andere genomineerden. Ringvrees stelde daarom zelf een lijst op. De concurrentie is dit jaar moordend:"},
+  {"lijst": [
+   "<b>A10 Zuid:</b> in juli drie weken dicht richting Schiphol. Kort, maar met internationale uitstraling.",
+   "<b>Surinameplein:</b> op de schop tot en met 3 oktober 2027. Een rotonde waar je omheen moet: het talent zat er altijd al in.",
+   "<b>Brug 108 in de De Clercqstraat:</b> dicht tot begin maart. Verdient na jaren werk een oeuvreprijs.",
+   "<b>IJtunnel:</b> gaat naar verwachting in juli dicht, voor bijna anderhalf jaar. Kan daardoor twee edities achter elkaar winnen."
+  ]},
+  {"p": "Over <a href=\"/nieuws/2026-12-23-a10-zuid-schuift-vijf-meter-op/\">de A10 Zuid</a> en <a href=\"/nieuws/2026-12-17-brug-108-de-clercqstraat-friet/\">brug 108</a> schreven we al eerder. Van die laatste kreeg de buurt gratis friet. In Oost hebben ze nu een prijs, dus daar wordt in West nog over nagepraat."},
+  {"p": "Het Verkeer wordt overigens mede mogelijk gemaakt door de gemeente Amsterdam. De afsluitingen ook."}
+ ],
+ "bronnen": [
+  {"naam": "AT5, Het Verkeer", "url": "https://www.at5.nl/artikelen/241780/linnaeusstraat-wint-de-gouden-afsluiting-2026-keihard-gebuffeld-met-zn-allen"},
+  {"naam": "AT5", "url": "https://www.at5.nl/artikelen/241417/werkzaamheden-linnaeusstraat-schuiven-op-de-volgende-fase-start-op-4-januari"},
+  {"naam": "Gemeente Amsterdam", "url": "https://www.amsterdam.nl/eerste-2-delen-onderhoud-linnaeusstraat-op-18-december-klaar"},
+  {"naam": "AT5, A10 Zuid", "url": "https://www.at5.nl/artikelen/241821/a10-zuid-volgend-jaar-weer-wekenlang-dicht-zelfs-voor-periode-van-drie-weken"},
+  {"naam": "Gemeente Amsterdam, Surinameplein", "url": "https://www.amsterdam.nl/projecten/surinameplein/"},
+  {"naam": "AT5, brug 108", "url": "https://www.at5.nl/artikelen/241562/update-werkzaamheden-brug-de-clercqstraat-in-maart-weer-klaar-voor-gebruik"}
+ ]
+}
