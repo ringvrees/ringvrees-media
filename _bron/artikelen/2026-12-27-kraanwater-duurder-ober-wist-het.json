@@ -1,0 +1,39 @@
+{
+ "slug": "2026-12-27-kraanwater-duurder-ober-wist-het",
+ "datum": "2026-12-27",
+ "tijd": "12:00",
+ "ingepland": true,
+ "type": "nieuws",
+ "rubriek": "Stad",
+ "titel": "Kraanwater in Amsterdam wordt 23 procent duurder: de ober keek al jaren alsof hij het wist",
+ "seo_titel": "Kraanwater in Amsterdam 23 procent duurder in 2027",
+ "lede": "Duizend liter Amsterdams kraanwater kost vanaf vrijdag € 1,45. Nu is dat nog € 1,18. Voor iedereen die in een restaurant weleens om een karafje vroeg, valt er nu iets op zijn plek.",
+ "seo_beschrijving": "Drinkwater van Waternet kost vanaf 1 januari 2027 in Amsterdam € 1,45 per duizend liter, 23 procent meer. Dit betekent het voor je rekening en je karaf.",
+ "beeld": "/img/artikelen/2026-12-27-kraanwater-duurder-ober-wist-het.jpg",
+ "beeld_alt": "Volle terrassen langs een gracht in Amsterdam, met gestreepte luifels, fietsen en gasten aan tafeltjes",
+ "beeld_bron": "Foto: Fons Heijnsbroek via Unsplash",
+ "beeld_focus": [0.6, 0.55],
+ "doorstuur": "Stuur door naar je vriendin die bij elk etentje 'doe maar gewoon kraanwater' zegt en dan drie karaffen drinkt",
+ "blokken": [
+  {"p": "Iedereen kent de blik. Je zit met z'n vieren aan een tafeltje voor twee, de kaart gaat dicht en iemand vraagt om een karafje kraanwater. De ober knikt, maar zijn ogen knikken niet mee."},
+  {"p": "Die blik krijgt nu een onderbouwing. Vanaf vrijdag 1 januari rekent Waternet in Amsterdam € 1,45 voor duizend liter drinkwater. Tot en met oudejaarsdag is het nog € 1,18. Dat is een stijging van 23 procent."},
+  {"tussenkop": "Wat kost een karaf kraanwater?"},
+  {"p": "Een karaf van een liter kost straks 0,145 cent, zonder belasting. In 2026 was het 0,118 cent. Wie de verhoging netjes wil verdelen over vier personen, heeft een munt nodig die niet bestaat. Een Tikkie sturen kan ook, maar dan ben je je vrienden kwijt."},
+  {"p": "Koninklijke Horeca Nederland zag het aankomen. ‘Water is niet gratis. Water kost geld’, zei een woordvoerder in 2018 al tegen NH Nieuws. Een glas kostte een zaak volgens een berekening uit die tijd ongeveer 73 cent, inclusief huur en personeel. Van dat bedrag is vanaf vrijdag nog geen halve tiende cent echt water. De rest is afwas, een blaadje munt en zelfbeheersing."},
+  {"getal": "1.847", "tekst": "liter kraanwater krijg je voor de prijs van één cappuccino van € 4,00, met alle belasting erbij. Daar kun je tweeënhalf jaar lang elke dag twee liter van drinken."},
+  {"p": "Die vier euro komt uit <a href=\"/nieuws/2026-12-09-havercappuccino-index-amsterdam/\">onze eigen telling van 263 menukaarten</a>. Over de prijs van die cappuccino kijkt trouwens niemand moeilijk."},
+  {"tussenkop": "Waarom wordt drinkwater duurder?"},
+  {"p": "Waternet moet blijven investeren, schrijft het bedrijf. Er zijn meer mensen die water nodig hebben, de bronnen moeten beter beschermd worden tegen vervuiling en leidingen gaan niet eeuwig mee. Winst maken mag een drinkwaterbedrijf niet."},
+  {"p": "Ook de belasting op leidingwater stijgt, van 43,7 naar 53,7 cent per duizend liter. Bij een verbruik van honderdduizend liter per jaar komt de hele rekening uit op ongeveer € 314. Dat is bijna € 39 meer dan in 2026. In 2025 en 2026 daalden de tarieven juist, dus vergeleken met 2024 betaalt zo'n huishouden volgens Waternet maar zo'n 3 procent meer."},
+  {"p": "Er is ook een meevaller. De vaste kosten gaan omlaag, met precies € 1,45 per jaar. Daar koop je dan weer duizend liter water van."},
+  {"tussenkop": "In 1853 was het een cent per emmer"},
+  {"p": "Amsterdam betaalt al 173 jaar voor water. Op 12 december 1853 werd bij de Haarlemmerpoort voor het eerst duinwater verkocht, voor 1 cent per emmer. Hoe groot die emmer was, vermeldt Waternet niet en het ging nog om een guldencent. Een emmer van tien liter kost vanaf vrijdag 1,45 cent."},
+  {"p": "Bij de Haarlemmerpoort stond in 1853 dus al iemand die geld vroeg voor water. Hoe hij erbij keek, is helaas niet bewaard gebleven."}
+ ],
+ "bronnen": [
+  {"naam": "Waternet, kosten drinkwater", "url": "https://www.waternet.nl/service-en-contact/drinkwater/kosten/"},
+  {"naam": "Waternet, tarieven met watermeter", "url": "https://www.waternet.nl/service-en-contact/drinkwater/kosten/met-watermeter/"},
+  {"naam": "NOS", "url": "https://nos.nl/artikel/2645452-dit-verandert-in-2027-kraanwater-duurder-jeugdloon-omhoog-einde-saldering-en-meer"},
+  {"naam": "NH Nieuws (2018)", "url": "https://www.nhnieuws.nl/nieuws/228993/kraanwater"}
+ ]
+}
