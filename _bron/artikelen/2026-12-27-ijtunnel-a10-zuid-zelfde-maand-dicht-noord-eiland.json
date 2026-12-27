@@ -1,0 +1,39 @@
+{
+ "slug": "2026-12-27-ijtunnel-a10-zuid-zelfde-maand-dicht-noord-eiland",
+ "datum": "2026-12-27",
+ "tijd": "17:00",
+ "ingepland": true,
+ "type": "nieuws",
+ "rubriek": "Verkeer",
+ "titel": "IJtunnel en A10 Zuid gaan dezelfde maand dicht: Noord bereidt zich voor op bestaan als eiland",
+ "seo_titel": "IJtunnel en A10 Zuid dicht in juli 2027",
+ "lede": "In juli 2027 sluit de IJtunnel naar verwachting voor zestien maanden. Automobilisten worden omgeleid via de A10. Die gaat aan de zuidkant in dezelfde maand drie weken dicht.",
+ "seo_beschrijving": "De IJtunnel gaat volgens de planning van 1 juli 2027 tot 1 november 2028 dicht. In juli is ook de A10 Zuid richting Schiphol drie weken afgesloten.",
+ "beeld": "/img/artikelen/2026-12-27-ijtunnel-a10-zuid-zelfde-maand-dicht-noord-eiland.jpg",
+ "beeld_alt": "Een blauw-witte pont vaart over het IJ in Amsterdam onder een bewolkte lucht",
+ "beeld_bron": "Foto: Nikolai Kolosov via Unsplash",
+ "beeld_focus": [0.5, 0.55],
+ "doorstuur": "Stuur door naar je vriend in Noord die altijd zegt dat hij met de auto binnen tien minuten in de stad staat",
+ "blokken": [
+  {"p": "Een eiland herken je aan drie dingen. Er zit water omheen, er vaart een boot naartoe en de bewoners beginnen elk gesprek met hoe laat de laatste terugging. Amsterdam-Noord had er al twee. In juli komt de derde erbij."},
+  {"p": "Volgens de planning van de gemeente gaat de IJtunnel op 1 juli 2027 dicht voor groot onderhoud. Op 1 november 2028 moet het werk klaar zijn. Al die tijd mag er geen gewoon verkeer door, ook de bus niet. Alleen nood- en hulpdiensten kunnen er nog in."},
+  {"tussenkop": "Hoe moet het verkeer dan rijden?"},
+  {"p": "De gemeente heeft daar een route voor. Automobilisten worden omgeleid via de A10. Dat is een prima weg, op een klein detail na: in juli is de binnenring van de A10 Zuid drie weken afgesloten, richting Schiphol en Rotterdam. Daar wordt de snelweg een paar meter verlegd voor <a href=\"/nieuws/2026-12-23-a10-zuid-schuift-vijf-meter-op/\">de bouw van de Zuidasdok-tunnel</a>."},
+  {"p": "Zuidasdok laat weten dat de afsluitingen ‘zorgvuldig zijn afgestemd’ met andere projecten in de regio. Dat moet een fijne vergadering zijn geweest. Iedereen had zijn agenda bij zich en niemand keek op die van de buurman."},
+  {"tussenkop": "Wat gaat er in 2027 allemaal dicht?"},
+  {"lijst": ["<b>Juni:</b> de Arenatunnel, zeven maanden lang.", "<b>Juli:</b> de IJtunnel, tot november 2028.", "<b>Ook juli:</b> de A10 Zuid richting Schiphol, drie weken.", "<b>Augustus:</b> de A10 Zuid de andere kant op, twee weken.", "<b>Eind oktober:</b> de A10 Zuid nog een keer, weer twee weken."]},
+  {"p": "Alle data zijn plannen en kunnen nog schuiven. Bij de IJtunnel spreekt NH Nieuws voorlopig van ‘waarschijnlijk’, in Amsterdam het meest precieze tijdstip dat er bestaat."},
+  {"getal": "16", "tekst": "maanden blijft de IJtunnel volgens de planning dicht. Een kind dat in juli in Noord geboren wordt, kan eerder lopen dan door de tunnel."},
+  {"tussenkop": "Het plan van het stadsbestuur"},
+  {"p": "Wethouder Elise Moeskops van Mobiliteit noemde in de gemeenteraad een gedegen plan, met een extra pont, goede informatie en een oproep aan Amsterdammers om wat vaker thuis te werken. Daarnaast is er nog een vierde maatregel. ‘Het wordt tijdens de sluiting van de IJtunnel wel ook met zijn allen hopen dat er niet ergens in de stad een groot incident gebeurt’, zei ze."},
+  {"p": "Helemaal los raakt Noord niet. De metro heeft een eigen buis onder het IJ, de ponten varen en aan de oost- en westkant van de ring liggen nog twee tunnels. Voor de rest van de stad verandert er vooral iets in het hoofd. Een verjaardag aan de overkant was altijd al een onderneming. Nu mag je er een tussenstop bij plannen."},
+  {"p": "Op eilanden gaat het leven na een tijdje vanzelf trager. Men groet elkaar, men kijkt naar het water en men weet precies wie er van de overkant komt. Dat zijn de mensen met een rolkoffer die vragen of er hier ook ergens een supermarkt zit."}
+ ],
+ "bronnen": [
+  {"naam": "NH Nieuws", "url": "https://www.nhnieuws.nl/nieuws/366321"},
+  {"naam": "NH Nieuws / AT5", "url": "https://www.nhnieuws.nl/nieuws/366809"},
+  {"naam": "Rodi Amsterdam-Noord", "url": "https://www.rodi.nl/amsterdam-noord/nieuws/512094/ij-tunnel-van-juli-2027-tot-november-2028-dicht-wegens-onderhoud"},
+  {"naam": "Gemeente Amsterdam", "url": "https://www.amsterdam.nl/projecten/ij-tunnel/"},
+  {"naam": "Amsterdamsdagblad", "url": "https://www.amsterdamsdagblad.nl/regio/zuidasdok-gaat-in-2027-volop-door"}
+ ]
+}
