@@ -22,7 +22,8 @@ Elk artikel is één JSON-bestand in _bron/artikelen/ met deze velden:
                 {"getal": "388", "tekst": "uur zaten ..."}
                 {"lijst": ["item", ...], "vinkjes": true/false}
                 {"tabel": {"kop": ["", "GTA VI", "Amsterdam"], "rijen": [["Bouwtijd","8 jaar","15 jaar"], ...]}}
-                {"beeld": "/img/artikelen/x.jpg", "alt": "..."}
+                {"beeld": "/img/artikelen/x.jpg", "alt": "..."}   (knipselbeeld: /img/artikelen/g/<slug>-1.webp, gemaakt met
+                                                    tools/artikelgraphic.py in de werkplaats)
   doorstuur   de doorstuur-regel uit de caption (bv. "Stuur door naar ...")
   seo_titel   optioneel, eigen <title> voor Google (max ~60 tekens); anders "<titel> | Ringvrees"
   seo_beschrijving optioneel, eigen meta description (max ~155 tekens); anders de lede
@@ -315,7 +316,12 @@ def blok(b):
         return f"<p class='iv-a'>{wie}{b['antwoord']}</p>"
     if "beeld" in b:
         bijschrift = f"<figcaption>{esc(b['onderschrift'])}</figcaption>" if b.get("onderschrift") else ""
-        return f"<figure><img src='{b['beeld']}' alt='{esc(b.get('alt', ''))}' loading='lazy'>{bijschrift}</figure>"
+        maat = ""
+        if b["beeld"].startswith("/img/artikelen/g/"):  # knipselbeeld: maat meegeven, dan verspringt de tekst niet tijdens het laden
+            from PIL import Image
+            with Image.open(ROOT / b["beeld"].lstrip("/")) as im:
+                maat = f" width='{im.width}' height='{im.height}' style='height:auto'"
+        return f"<figure><img src='{b['beeld']}' alt='{esc(b.get('alt', ''))}' loading='lazy'{maat}>{bijschrift}</figure>"
     raise ValueError(f"onbekend blok: {b}")
 
 
