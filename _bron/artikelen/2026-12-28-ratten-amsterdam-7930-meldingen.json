@@ -1,0 +1,137 @@
+{
+ "slug": "2026-12-28-ratten-amsterdam-7930-meldingen",
+ "datum": "2026-12-28",
+ "tijd": "17:00",
+ "ingepland": true,
+ "type": "nieuws",
+ "rubriek": "Stad",
+ "titel": "In Amsterdam is dit jaar 7.930 keer een rat gemeld: de meeste hadden niet gereserveerd",
+ "seo_titel": "Ratten in Amsterdam: 7.930 meldingen in 2026",
+ "lede": "Gemiddeld 22 keer per dag kreeg de gemeente dit jaar een melding over een rat. Zelf krijg je voor vrijdag alleen nog een tafel om 17:15.",
+ "seo_beschrijving": "In 2026 kreeg de gemeente Amsterdam 7.930 meldingen over ratten, 22 per dag. Zuid staat bovenaan met 2.129. Bekijk de aantallen per stadsdeel.",
+ "beeld": "/img/artikelen/2026-12-28-ratten-amsterdam-7930-meldingen.jpg",
+ "beeld_alt": "Glasbak met een getekende vogel aan de Plantage Middenlaan in Amsterdam, met fietsen ernaast",
+ "beeld_bron": "Foto: Fons Heijnsbroek via Unsplash",
+ "beeld_focus": [
+  0.5,
+  0.45
+ ],
+ "doorstuur": "Stuur door naar de vriend die altijd het restaurant kiest, met de tekst 'vrijdag koken we thuis'",
+ "blokken": [
+  {
+   "p": "De rat belt niet van tevoren. Hij hoeft geen creditcard achter te laten, krijgt geen bevestigingsmail en heeft nog nooit te horen gekregen dat er alleen om 17:15 iets vrij is, tot kwart voor zeven. Toch vindt hij in Amsterdam altijd een plek."
+  },
+  {
+   "p": "Van 1 januari tot en met 26 december kwamen er bij de gemeente 7.930 meldingen over ratten binnen. Dat is ongeveer één melding per 65 minuten, dag en nacht. Er zijn vrienden van wie je minder hoort."
+  },
+  {
+   "beeld": "/img/artikelen/g/2026-12-28-ratten-amsterdam-7930-meldingen-1.webp",
+   "alt": "Collage: een rat zit in een kuipstoel aan een restauranttafeltje met een karaf water en een kaartje waar Gereserveerd op staat"
+  },
+  {
+   "p": "Over de openbare ruimte ging het 4.262 keer. De andere 3.668 meldingen gingen over een woning of tuin. Daar bieden stellen met twee salarissen en een persoonlijke brief aan de verkoper al jaren tevergeefs op. De rat sloeg de bezichtiging over."
+  },
+  {
+   "tussenkop": "Waar in Amsterdam worden de meeste ratten gemeld?"
+  },
+  {
+   "p": "Zuid staat bovenaan met 2.129 meldingen, gevolgd door West met 1.688. Ook een rat let blijkbaar op de buurt."
+  },
+  {
+   "tabel": {
+    "kop": [
+     "Stadsdeel",
+     "Gemeld",
+     "Volgens de makelaar"
+    ],
+    "rijen": [
+     [
+      "Zuid",
+      "2.129",
+      "Gewilde locatie"
+     ],
+     [
+      "West",
+      "1.688",
+      "Bruisend"
+     ],
+     [
+      "Centrum",
+      "979",
+      "Alles op loopafstand"
+     ],
+     [
+      "Nieuw-West",
+      "902",
+      "Verrassend ruim"
+     ],
+     [
+      "Oost",
+      "900",
+      "Groen en toch centraal"
+     ],
+     [
+      "Noord",
+      "669",
+      "Zo aan de overkant"
+     ],
+     [
+      "Zuidoost",
+      "552",
+      "Metro om de hoek"
+     ],
+     [
+      "Weesp",
+      "90",
+      "Rustig gelegen"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Bij 21 meldingen staat geen stadsdeel. Die zoeken nog."
+  },
+  {
+   "p": "De wijk met de meeste meldingen is Landlust in West: 305. Daarna volgen de Stadionbuurt met 259, de Scheldebuurt met 245 en de Jordaan met 236. Dat de Jordaan pas vierde is, ligt daar gevoelig."
+  },
+  {
+   "p": "Een melding is trouwens nog geen rat. Zien vijf buren dezelfde rat, dan kan dat vijf meldingen opleveren en een avond lang onrust in de buurtapp. Hoeveel ratten er echt rondlopen, valt hier dus niet uit af te leiden. Ze schrijven zich ook nergens in."
+  },
+  {
+   "tussenkop": "De drukste dag was 21 juli"
+  },
+  {
+   "p": "Op dinsdag 21 juli kwamen er 57 meldingen binnen, meer dan op elke andere dag dit jaar. De halve grachtengordel zat toen in Frankrijk. Wie achterbleef, had de stad bijna voor zichzelf."
+  },
+  {
+   "beeld": "/img/artikelen/g/2026-12-28-ratten-amsterdam-7930-meldingen-2.webp",
+   "alt": "Collage: een rat zit in een strandstoel naast een bord met 21 juli, 57 meldingen"
+  },
+  {
+   "tussenkop": "Hoe zit het met ongedierte in de horeca?"
+  },
+  {
+   "p": "Op de NVWA-lijst van 30 november staan 57 zaken in Amsterdam, Weesp niet meegeteld, waar de ongediertewering bij de inspectie niet voldeed. Dat het er net zoveel zijn als het aantal meldingen op 21 juli, is toeval. Zo'n oordeel kan tot drie maanden na de eerste inspectie blijven staan, dus het zegt niet hoe het er vandaag is. Ongedierte kan bovendien ook een muis of een kakkerlak zijn."
+  },
+  {
+   "p": "In 2025 sloot de NVWA in Amsterdam 20 winkels en horecazaken met spoed vanwege plaagdieren. Meestal gaat het bij zulke sluitingen om muizen. Een muis haalt alleen zelden de kop."
+  },
+  {
+   "p": "Vrijdag is het 1 januari en begint de telling weer bij nul. Wil je die avond zelf uit eten, dan is er om 17:15 vast nog iets vrij. Tot kwart voor zeven."
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Gemeente Amsterdam, meldingen openbare ruimte",
+   "url": "https://api.data.amsterdam.nl/v1/meldingen/meldingen"
+  },
+  {
+   "naam": "NVWA, inspectieresultaten horeca",
+   "url": "https://www.nvwa.nl/documenten/voedselveiligheid/inspectieresultaten-horecagelegenheden/publicaties/inspectieresultaten-voedselveiligheid-horeca"
+  },
+  {
+   "naam": "NVWA, spoedsluitingen",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/01/03/opnieuw-stijging-spoedsluitingen-door-nvwa-vanwege-plaagdieren"
+  }
+ ]
+}
