@@ -2,6 +2,7 @@
  "slug": "2026-11-28-parkeervergunning-aanvragen-amsterdam",
  "datum": "2026-11-28",
  "tijd": "11:00",
+ "bijgewerkt": "2026-12-28",
  "type": "tijdloos",
  "rubriek": "Gids",
  "titel": "Hoe vraag je een parkeervergunning aan in Amsterdam? Een gids voor wie nog hoop heeft",
@@ -38,13 +39,13 @@
    "tussenkop": "Wat kost een parkeervergunning in Amsterdam?"
   },
   {
-   "p": "Dat hangt af van je buurt. In het duurste deel van het centrum betaal je nu 677 euro per jaar voor de eerste vergunning. De gemeente wil daar vanaf 2027 857 euro van maken. De gemeenteraad stemt er in december over. Gaat het door, dan betaal je het nieuwe bedrag bij je volgende verlenging. Daarbovenop komt 3,57 procent indexatie."
+   "p": "Dat hangt af van je buurt. In het duurste deel van het centrum betaal je in 2026 nog 677 euro per jaar voor de eerste vergunning. Vanaf 1 januari 2027 is dat 882 euro, met de indexatie van 3,57 procent erin. De gemeenteraad stelde dat op 10 december vast. Heb je al een vergunning, dan betaal je het nieuwe bedrag bij je volgende verlenging."
   },
   {
    "tabel": {
     "kop": [
      "Gebied",
-     "Extra per maand vanaf 2027 (voorstel)"
+     "Extra per maand vanaf 2027 (zonder indexatie)"
     ],
     "rijen": [
      [
@@ -61,14 +62,14 @@
      ],
      [
       "Noord, Zuidoost, delen van Nieuw-West",
-      "uitgesteld (alleen indexatie)"
+      "alleen indexatie"
      ]
     ]
    }
   },
   {
-   "getal": "€ 857",
-   "tekst": "per jaar voor een vergunning in het duurste deel van het centrum, als de raad instemt. Dat is ongeveer 2,35 euro per dag voor het recht om rondjes te rijden."
+   "getal": "€ 882",
+   "tekst": "per jaar voor een vergunning in het duurste deel van het centrum vanaf 2027. Dat is ongeveer 2,42 euro per dag voor het recht om rondjes te rijden."
   },
   {
    "p": "Een vergunning is overigens geen parkeerplek. Hij geeft je alleen het recht om in je eigen buurt te zoeken."
