@@ -58,7 +58,7 @@ IG = "https://www.instagram.com/ringvrees/"
 FB = "https://www.facebook.com/Ringvrees"
 ORG = {"@type": "NewsMediaOrganization", "publishingPrinciples": "https://ringvrees.nl/over/#werkwijze", "correctionsPolicy": "https://ringvrees.nl/over/#contact", "masthead": "https://ringvrees.nl/over/#redactie", "name": "Ringvrees", "alternateName": ["@ringvrees", "Ringvrees.nl"],
        "url": "https://ringvrees.nl/", "logo": {"@type": "ImageObject", "url": "https://ringvrees.nl/icon-512.png", "width": 512, "height": 512},
-       "description": "Satirisch nieuwsplatform uit Amsterdam. Dagelijks echt Amsterdams nieuws, maar dan zoals het écht voelt binnen de ring A10.",
+       "description": "Satirisch nieuwsplatform uit Amsterdam. Dagelijks echt Amsterdams nieuws, maar dan zoals het écht voelt binnen de A10.",
        "email": "hallo@ringvrees.nl", "areaServed": "Amsterdam", "sameAs": [IG, FB]}
 
 
@@ -623,7 +623,7 @@ def home(alle, vandaag):
            "description": "Satirisch nieuws uit Amsterdam, zoals het écht voelt binnen de A10."}]}
     extra = f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     delen = [kop("Ringvrees – Satirisch nieuws uit Amsterdam, binnen de A10",
-                 "Ringvrees brengt dagelijks satirisch nieuws uit Amsterdam: gebaseerd op echt nieuws, maar dan zoals het écht voelt binnen de ring A10.",
+                 "Ringvrees brengt dagelijks satirisch nieuws uit Amsterdam: gebaseerd op echt nieuws, maar dan zoals het écht voelt binnen de A10.",
                  "/", None, extra), balk(vandaag, home=True), WEER, "<main class='wrap'>"]
     if nieuws:
         delen.append(kaart(nieuws[0], groot=True))
@@ -690,7 +690,7 @@ def over(vandaag):
 <article class="art">
   <span class="kick">Over ons</span>
   <h1 class="h">Wat is Ringvrees?</h1>
-  <p class="lede">Ringvrees is satirisch nieuws uit Amsterdam. Elke dag echt Amsterdams nieuws, maar dan zoals het écht voelt binnen de ring A10.</p>
+  <p class="lede">Ringvrees is satirisch nieuws uit Amsterdam. Elke dag echt Amsterdams nieuws, maar dan zoals het écht voelt binnen de A10.</p>
 </article>
 <article class="art body">
   <h2 class="h">Het woord</h2>
@@ -698,7 +698,7 @@ def over(vandaag):
   <p>Herkent u zichzelf? Lees dan <a href="/nieuws/symptomen-van-ringvrees/">de bijsluiter met alle symptomen</a>.</p>
   <h2 class="h" id="werkwijze">Het platform</h2>
   <p>Ringvrees neemt elke dag het grootste Amsterdamse nieuws en vertelt het zoals het binnen de A10 voelt. Elk nieuwsstuk begint bij echt Amsterdams nieuws. We schrijven alles in eigen woorden, nemen geen teksten over en gebruiken alleen rechtenvrije foto’s. De rest is satire. Verzonnen bronnen zijn altijd anoniem en echte mensen leggen we nooit woorden in de mond.</p>
-  <p>Je vindt Ringvrees op <a href="{IG}">Instagram (@ringvrees)</a>, op <a href="{FB}">Facebook</a> en hier op ringvrees.nl, met elke dag nieuwe verhalen.</p>
+  <p>Je vindt Ringvrees op <a href="{IG}">Instagram (@ringvrees)</a>, op <a href="{FB}">Facebook</a>, <a href="https://www.tiktok.com/@ringvrees">TikTok</a>, <a href="https://www.youtube.com/@ringvrees">YouTube</a> en hier op ringvrees.nl, met elke dag nieuwe verhalen.</p>
   <h2 class="h" id="redactie">De redactie</h2>
   <p>Ringvrees wordt gemaakt door een kleine redactie die vergadert in een bakfiets ergens aan de gracht, veilig binnen de ring. In de bak passen precies drie redacteuren, dus groter dan dit worden we nooit. Elke ochtend begint met koffie van het tentje op de hoek en de vraag of iemand vandaag écht naar Noord moet. Het antwoord is altijd nee, maar voor de zekerheid volgen we de dienstregeling van de pont alsof het beurskoersen zijn. Onze verslaggevers komen nooit verder dan de A10 en een trip naar Sloterdijk geldt als dienstreis met gevarentoeslag. Alles wat we schrijven gaat langs een eindredacteur die Amstelveen nog steeds een verzonnen plaats noemt. Wel zo netjes: bij nieuws van één medium zetten we de bron eronder.</p>
   <p>Gemaakt met hulp van software, eindredactie Ringvrees.</p>
@@ -825,10 +825,10 @@ def rubrieken(alle, vandaag):
         d = ROOT / "rubriek" / rslug(r); d.mkdir(parents=True, exist_ok=True)
         grid = "<div class='grid'>" + "".join(kaart(a) for a in arts) + "</div>"
         info = RUBRIEKEN.get(r, {})
-        intro = info.get("intro") or f"Alle artikelen van Ringvrees in de rubriek {r}: echt Amsterdams nieuws, maar dan zoals het voelt binnen de ring A10."
+        intro = info.get("intro") or f"Alle artikelen van Ringvrees in de rubriek {r}: echt Amsterdams nieuws, maar dan zoals het voelt binnen de A10."
         (d / "index.html").write_text(lijst_pagina(r, intro, rubriek_url(r), grid, vandaag,
             seo_titel=f"{r}: satirisch nieuws uit Amsterdam | Ringvrees",
-            seo_beschrijving=info.get("omschrijving") or f"Alle artikelen van Ringvrees in de rubriek {r}: echt Amsterdams nieuws, maar dan zoals het voelt binnen de ring A10. Droog, flauw en elke dag nieuw."), encoding="utf-8")
+            seo_beschrijving=info.get("omschrijving") or f"Alle artikelen van Ringvrees in de rubriek {r}: echt Amsterdams nieuws, maar dan zoals het voelt binnen de A10. Droog, flauw en elke dag nieuw."), encoding="utf-8")
     tegels = "<div class='rubrieken'>" + "".join(
         f"<a href='{rubriek_url(r)}'><span class='kick'>{esc(r)}</span><b>{len(v)} {'artikel' if len(v) == 1 else 'artikelen'}</b></a>"
         for r, v in sorted(per.items(), key=lambda x: (-len(x[1]), x[0]))) + "</div>"
