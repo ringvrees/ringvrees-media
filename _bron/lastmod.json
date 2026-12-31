@@ -1,14 +1,18 @@
 {
  "/": [
-  "b862049392a4",
+  "9bed90133b58",
   "2026-12-31"
  ],
  "/archief/": [
-  "8da8d5542123",
+  "6e85152b298a",
   "2026-12-31"
  ],
  "/rubrieken/": [
-  "ab1256de9ea7",
+  "15ed0c338b98",
+  "2026-12-31"
+ ],
+ "/rubriek/cultuur/": [
+  "796fef95cbbd",
   "2026-12-31"
  ],
  "/rubriek/stad/": [
@@ -34,10 +38,6 @@
  "/rubriek/buitenringer/": [
   "9e8efd45ccd2",
   "2026-12-27"
- ],
- "/rubriek/cultuur/": [
-  "f602dccc547f",
-  "2026-12-19"
  ],
  "/rubriek/gids/": [
   "0f47cbb05d9f",
