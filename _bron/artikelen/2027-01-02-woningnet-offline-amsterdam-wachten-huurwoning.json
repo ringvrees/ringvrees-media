@@ -1,0 +1,89 @@
+{
+ "slug": "2027-01-02-woningnet-offline-amsterdam-wachten-huurwoning",
+ "datum": "2027-01-02",
+ "tijd": "17:00",
+ "ingepland": true,
+ "type": "nieuws",
+ "rubriek": "Vastgoed",
+ "titel": "Na jaren wachten op een woning wacht Amsterdam nu op WoningNet",
+ "seo_titel": "WoningNet Amsterdam offline: dit is er bekend",
+ "lede": "WoningNet haalde op 1 januari uit voorzorg zijn eigen site offline. Wie in Amsterdam op een woning wacht, wacht nu eerst op de website waarop je mag wachten.",
+ "seo_beschrijving": "WoningNet is uit voorzorg offline na verdachte activiteiten en cyberaanvallen. Wat er bekend is en hoe het zit met je zoekpunten in Amsterdam.",
+ "beeld": "/img/artikelen/2027-01-02-woningnet-offline-amsterdam-wachten-huurwoning.jpg",
+ "beeld_alt": "Bakstenen woonhuizen in een Amsterdamse straat, met houten voordeuren, een boom en een bakfiets op de stoep",
+ "beeld_bron": "Foto: Ruslan Bardash via Unsplash",
+ "beeld_focus": [
+  0.42,
+  0.5
+ ],
+ "doorstuur": "Stuur door naar de vriendin die elke dag op een woning reageert, met de tekst 'vandaag heb je vrij'",
+ "blokken": [
+  {
+   "p": "Reageren op een woning is in Amsterdam een huishoudelijke taak, ergens tussen de vaatwasser en de planten. Je opent WoningNet, bekijkt een tweekamerflat, drukt op de knop 'Reageer' en gaat verder met je avond. Op de eerste dag van het jaar viel de knop weg. De rest van de avond is er nog."
+  },
+  {
+   "p": "WoningNet heeft de site zelf van internet gehaald. 'Onze website is uit voorzorg tijdelijk offline', staat er op de pagina. De aanleiding zijn volgens het bedrijf 'verdachte activiteiten en meerdere cyberaanvallen'. Inloggen, het aanbod bekijken en reageren kan zolang niet. Ook de sites voor Utrecht en Amersfoort liggen eruit."
+  },
+  {
+   "p": "Een datum voor de terugkeer ontbreekt. WoningNet belooft het 'zo snel en veilig mogelijk' te doen. Over gegevens of aflopende advertenties zegt het niets. Daarmee zit de site in hetzelfde schuitje als zijn bezoekers: netjes aangemeld en geen idee wanneer het iets wordt."
+  },
+  {
+   "beeld": "/img/artikelen/g/2027-01-02-woningnet-offline-amsterdam-wachten-huurwoning-1.webp",
+   "alt": "Collage: een laptop met de tekst 'tijdelijk offline' zit op een krukje, tussen een wachtende vrouw en een plant. Op een kaartje staat: wacht op herstel"
+  },
+  {
+   "tussenkop": "Vier keer drukken voor één punt"
+  },
+  {
+   "p": "Die knop doet meer dan hoop geven. Voor <a href=\"/nieuws/2026-12-08-buitenveldert-nieuwbouw-geen-sociale-huur/\">sociale huur</a> tellen in Amsterdam ook zoekpunten mee. Reageer je minstens vier keer per maand op een passende woning, dan krijg je er een punt bij, tot hooguit dertig. Met één tot drie reacties blijft je stand gelijk. Een hele maand niets doen kost een punt."
+  },
+  {
+   "p": "Zo staat het in de huisvestingsverordening van de gemeente. Januari is net begonnen, dus hierdoor is nog niemand een punt kwijt. Na vandaag heeft januari nog 29 dagen. Vier keer drukken moet dan lukken, zodra er weer iets te drukken valt."
+  },
+  {
+   "beeld": "/img/artikelen/g/2027-01-02-woningnet-offline-amsterdam-wachten-huurwoning-2.webp",
+   "alt": "Collage: een vrouw wijst naar een bord met de tekst 'Huis gezien?', de rode knop 'Reageer' is eraf gevallen en ligt op de grond. Op een kaartje staat: 4 keer, 1 punt"
+  },
+  {
+   "tussenkop": "Gemiddeld 9,9 jaar ervaring"
+  },
+  {
+   "p": "Volgens de Amsterdamse woningcorporaties waren er in 2025 ruim 185.000 mensen actief op zoek. Wie een sociale woning kreeg, stond gemiddeld 9,9 jaar ingeschreven en had 29,8 punten. Urgentie en loting tellen daarin niet mee."
+  },
+  {
+   "p": "Omgerekend is dat ruim 3.600 dagen. Een dag zonder website verdwijnt daarin achter de komma. Geen enkele andere site heeft bezoekers die zo goed op een pauze zijn voorbereid."
+  },
+  {
+   "p": "In de grachtengordel heeft intussen niemand iets gemerkt. Daar krijg je een huis nog op de ouderwetse manier, van je ouders."
+  },
+  {
+   "p": "Kijk morgen gerust nog eens op WoningNet. Overmorgen ook. Zo deed je het toch al."
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "AT5",
+   "url": "https://www.at5.nl/artikelen/241943/woningnet-amsterdam-offline-cyberaanvallen"
+  },
+  {
+   "naam": "WoningNet DAK",
+   "url": "https://amsterdam.mijndak.nl"
+  },
+  {
+   "naam": "NUL20",
+   "url": "https://www.nul20.nl/dossiers/dashboard-amsterdamse-woningcorporaties"
+  },
+  {
+   "naam": "AFWC Jaarbericht 2026",
+   "url": "https://nul20.nl/sites/default/files/bijlages/AFWC%20Infographic_Jaarbericht%202026.pdf"
+  },
+  {
+   "naam": "Huisvestingsverordening Amsterdam 2024",
+   "url": "https://lokaleregelgeving.overheid.nl/CVDR706038"
+  },
+  {
+   "naam": "DatalekRadar",
+   "url": "https://datalekradar.nl/incident/Woningnet"
+  }
+ ]
+}
