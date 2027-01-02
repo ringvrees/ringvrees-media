@@ -7,8 +7,8 @@
  "rubriek": "Vastgoed",
  "titel": "Na jaren wachten op een woning wacht Amsterdam nu op WoningNet",
  "seo_titel": "WoningNet Amsterdam offline: dit is er bekend",
- "lede": "WoningNet haalde op 1 januari uit voorzorg zijn eigen site offline. Wie in Amsterdam op een woning wacht, wacht nu eerst op de website waarop je mag wachten.",
- "seo_beschrijving": "WoningNet is uit voorzorg offline na verdachte activiteiten en cyberaanvallen. Wat er bekend is en hoe het zit met je zoekpunten in Amsterdam.",
+ "lede": "WoningNet haalde op 1 januari uit voorzorg zijn eigen site offline. Wie in Amsterdam op een woning wacht, wacht nu eerst op de website waarop je mag wachten. Sparen voor een koophuis kan intussen ook niet bij elke bank.",
+ "seo_beschrijving": "WoningNet is uit voorzorg offline na cyberaanvallen. Ook Rabobank, NIBC en ASN Bank zetten iets dicht. Wat er bekend is voor Amsterdam.",
  "beeld": "/img/artikelen/2027-01-02-woningnet-offline-amsterdam-wachten-huurwoning.jpg",
  "beeld_alt": "Bakstenen woonhuizen in een Amsterdamse straat, met houten voordeuren, een boom en een bakfiets op de stoep",
  "beeld_bron": "Foto: Ruslan Bardash via Unsplash",
@@ -51,10 +51,22 @@
    "p": "Volgens de Amsterdamse woningcorporaties waren er in 2025 ruim 185.000 mensen actief op zoek. Wie een sociale woning kreeg, stond gemiddeld 9,9 jaar ingeschreven en had 29,8 punten. Urgentie en loting tellen daarin niet mee."
   },
   {
-   "p": "Omgerekend is dat ruim 3.600 dagen. Een dag zonder website verdwijnt daarin achter de komma. Geen enkele andere site heeft bezoekers die zo goed op een pauze zijn voorbereid."
+   "p": "Omgerekend is dat ruim 3.600 dagen. Een dag zonder website verdwijnt daarin achter de komma."
   },
   {
-   "p": "In de grachtengordel heeft intussen niemand iets gemerkt. Daar krijg je een huis nog op de ouderwetse manier, van je ouders."
+   "p": "In de grachtengordel merkt men van WoningNet niets. Daar krijg je een huis nog op de ouderwetse manier, van je ouders."
+  },
+  {
+   "tussenkop": "De ophaalbrug is omhoog"
+  },
+  {
+   "p": "Dan maar sparen voor een koophuis? Ook dat kan nu niet overal. Een spaarrekening openen of wijzigen gaat bij de Rabobank voorlopig niet. NIBC haalde de hele website offline en spaarders kunnen er niet inloggen. Ayvens Bank boekt weer over, al duurt het mogelijk langer dan normaal. De banken noemen het voorzorg vanwege cyberdreiging."
+  },
+  {
+   "p": "ASN Bank neemt even geen nieuwe klanten aan en vergeleek dat met een ophaalbrug die omhooggaat. In Amsterdam snapt iedereen dat meteen. De brug gaat altijd open als jij eraan komt fietsen."
+  },
+  {
+   "p": "Serieuzer is het bij BNG Bank, waar 95 procent van de gemeenten bankiert. Die werkt in elk geval tot maandag beperkt. Zo’n 500 Amsterdamse dak- en thuislozen kregen daardoor hun leefgeld later. Op 29 december had iedereen het alsnog. De Nederlandsche Bank ziet bij de banken nog geen gezamenlijke oorzaak. Of WoningNet ermee te maken heeft, is niet bekend."
   },
   {
    "p": "Kijk morgen gerust nog eens op WoningNet. Overmorgen ook. Zo deed je het toch al."
@@ -84,6 +96,30 @@
   {
    "naam": "DatalekRadar",
    "url": "https://datalekradar.nl/incident/Woningnet"
+  },
+  {
+   "naam": "NOS, Rabobank",
+   "url": "https://nos.nl/l/2646070"
+  },
+  {
+   "naam": "NOS, NIBC",
+   "url": "https://nos.nl/artikel/2646033"
+  },
+  {
+   "naam": "NOS, ASN Bank",
+   "url": "https://nos.nl/l/2645947"
+  },
+  {
+   "naam": "NOS, BNG Bank",
+   "url": "https://nos.nl/l/2645994"
+  },
+  {
+   "naam": "Ayvens Bank",
+   "url": "https://www.ayvensbank.nl"
+  },
+  {
+   "naam": "AT5, leefgeld",
+   "url": "https://www.at5.nl/artikelen/241892"
   }
  ]
 }
